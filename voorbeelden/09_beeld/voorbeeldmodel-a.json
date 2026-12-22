@@ -1,0 +1,618 @@
+{
+ "suite": "beeld",
+ "suite_versie": "1",
+ "arm": {
+  "naam": "voorbeeldmodel-a",
+  "model": "voorbeeldmodel-a",
+  "extra": {}
+ },
+ "datum": "voorbeeld (niet gedateerd)",
+ "instellingen": {
+  "temperature": 0,
+  "max_tokens": 8192,
+  "max_beeldzijde": "origineel",
+  "antwoordvorm": "LABEL: antwoord"
+ },
+ "samenvatting": {
+  "gemiddelde_score": 0.922,
+  "beelden_volledig_goed": {
+   "k": 12,
+   "n": 15
+  },
+  "deelvragen_goed": {
+   "k": 40,
+   "n": 43
+  },
+  "zonder_antwoordvorm": {
+   "k": 0,
+   "n": 15
+  },
+  "verzadigd": "nee",
+  "soort: staafdiagram": 1.0,
+  "soort: lijngrafiek": 1.0,
+  "soort: cirkeldiagram": 1.0,
+  "soort: as niet bij nul": 0.667,
+  "soort: tabel": 1.0,
+  "soort: formulier": 1.0,
+  "soort: bord met tekst": 1.0,
+  "soort: tekst onder een hoek": 1.0,
+  "soort: laag contrast": 0.667,
+  "soort: kassabon": 1.0,
+  "soort: stroomschema": 1.0,
+  "soort: plattegrond": 1.0,
+  "soort: kalender": 1.0,
+  "soort: dichtbedrukte pagina": 0.5,
+  "soort: bijna gelijke getallen": 1.0
+ },
+ "meetfouten": {
+  "verbinding": 0,
+  "http": 0,
+  "afgekapt": 0,
+  "denken_zonder_antwoord": 0,
+  "leeg": 0,
+  "totaal": 0
+ },
+ "items": [
+  {
+   "id": "staaf_meldingen",
+   "soort": "staafdiagram",
+   "run": 1,
+   "beeld": {
+    "bestand": "01_staaf_meldingen.png",
+    "breedte": 960,
+    "hoogte": 600
+   },
+   "meetfout": null,
+   "latency_s": 0.011,
+   "denk_in_content": false,
+   "content": "HOOGSTE: Oosterhaven\nKANAALZONE: 451\nLAAGSTE: Bloemenbuurt",
+   "score": 1.0,
+   "goed": 3,
+   "n": 3,
+   "zonder_vorm": false,
+   "onderdelen": [
+    {
+     "label": "HOOGSTE",
+     "verwacht": "Oosterhaven",
+     "gegeven": "Oosterhaven",
+     "goed": true
+    },
+    {
+     "label": "KANAALZONE",
+     "verwacht": "451",
+     "gegeven": "451",
+     "goed": true
+    },
+    {
+     "label": "LAAGSTE",
+     "verwacht": "Bloemenbuurt",
+     "gegeven": "Bloemenbuurt",
+     "goed": true
+    }
+   ]
+  },
+  {
+   "id": "lijn_bibliotheek",
+   "soort": "lijngrafiek",
+   "run": 1,
+   "beeld": {
+    "bestand": "02_lijn_bibliotheek.png",
+    "breedte": 960,
+    "hoogte": 600
+   },
+   "meetfout": null,
+   "latency_s": 0.021,
+   "denk_in_content": false,
+   "content": "DALING_JAAR: 2023\nBEZOEKERS_2025: 136",
+   "score": 1.0,
+   "goed": 2,
+   "n": 2,
+   "zonder_vorm": false,
+   "onderdelen": [
+    {
+     "label": "DALING_JAAR",
+     "verwacht": "2023",
+     "gegeven": "2023",
+     "goed": true
+    },
+    {
+     "label": "BEZOEKERS_2025",
+     "verwacht": "136",
+     "gegeven": "136",
+     "goed": true
+    }
+   ]
+  },
+  {
+   "id": "cirkel_afval",
+   "soort": "cirkeldiagram",
+   "run": 1,
+   "beeld": {
+    "bestand": "03_cirkel_afval.png",
+    "breedte": 900,
+    "hoogte": 600
+   },
+   "meetfout": null,
+   "latency_s": 0.013,
+   "denk_in_content": false,
+   "content": "GROOTSTE: Restafval\nPAPIER: 15%\nGLAS_EN_PLASTIC: 19%",
+   "score": 1.0,
+   "goed": 3,
+   "n": 3,
+   "zonder_vorm": false,
+   "onderdelen": [
+    {
+     "label": "GROOTSTE",
+     "verwacht": "Restafval",
+     "gegeven": "Restafval",
+     "goed": true
+    },
+    {
+     "label": "PAPIER",
+     "verwacht": "15%",
+     "gegeven": "15%",
+     "goed": true
+    },
+    {
+     "label": "GLAS_EN_PLASTIC",
+     "verwacht": "19%",
+     "gegeven": "19%",
+     "goed": true
+    }
+   ]
+  },
+  {
+   "id": "as_woningwaarde",
+   "soort": "as niet bij nul",
+   "run": 1,
+   "beeld": {
+    "bestand": "04_as_woningwaarde.png",
+    "breedte": 820,
+    "hoogte": 600
+   },
+   "meetfout": null,
+   "latency_s": 0.021,
+   "denk_in_content": false,
+   "content": "OUDE_CENTRUM: 410\nPOLDERZICHT: 390\nMEER_DAN_TWEE_KEER: Ja",
+   "score": 0.667,
+   "goed": 2,
+   "n": 3,
+   "zonder_vorm": false,
+   "onderdelen": [
+    {
+     "label": "OUDE_CENTRUM",
+     "verwacht": "410",
+     "gegeven": "410",
+     "goed": true
+    },
+    {
+     "label": "POLDERZICHT",
+     "verwacht": "390",
+     "gegeven": "390",
+     "goed": true
+    },
+    {
+     "label": "MEER_DAN_TWEE_KEER",
+     "verwacht": "nee",
+     "gegeven": "Ja",
+     "goed": false
+    }
+   ]
+  },
+  {
+   "id": "tabel_aanvragen",
+   "soort": "tabel",
+   "run": 1,
+   "beeld": {
+    "bestand": "05_tabel_aanvragen.png",
+    "breedte": 900,
+    "hoogte": 430
+   },
+   "meetfout": null,
+   "latency_s": 0.032,
+   "denk_in_content": false,
+   "content": "VERHUIZING_K3: 1.021\nSOM_K2: 3.632\nPARKEREN_MEESTE: K4",
+   "score": 1.0,
+   "goed": 3,
+   "n": 3,
+   "zonder_vorm": false,
+   "onderdelen": [
+    {
+     "label": "VERHUIZING_K3",
+     "verwacht": "1.021",
+     "gegeven": "1.021",
+     "goed": true
+    },
+    {
+     "label": "SOM_K2",
+     "verwacht": "3.632",
+     "gegeven": "3.632",
+     "goed": true
+    },
+    {
+     "label": "PARKEREN_MEESTE",
+     "verwacht": "K4",
+     "gegeven": "K4",
+     "goed": true
+    }
+   ]
+  },
+  {
+   "id": "formulier_groene_daken",
+   "soort": "formulier",
+   "run": 1,
+   "beeld": {
+    "bestand": "06_formulier_groene_daken.png",
+    "breedte": 820,
+    "hoogte": 720
+   },
+   "meetfout": null,
+   "latency_s": 0.023,
+   "denk_in_content": false,
+   "content": "AANVRAAGNUMMER: GD-2027-0418\nDAKOPPERVLAK: 86\nBEDRAG: € 3.440,00\nSOORT_DAK: Sedumdak",
+   "score": 1.0,
+   "goed": 4,
+   "n": 4,
+   "zonder_vorm": false,
+   "onderdelen": [
+    {
+     "label": "AANVRAAGNUMMER",
+     "verwacht": "GD-2027-0418",
+     "gegeven": "GD-2027-0418",
+     "goed": true
+    },
+    {
+     "label": "DAKOPPERVLAK",
+     "verwacht": "86",
+     "gegeven": "86",
+     "goed": true
+    },
+    {
+     "label": "BEDRAG",
+     "verwacht": "€ 3.440,00",
+     "gegeven": "€ 3.440,00",
+     "goed": true
+    },
+    {
+     "label": "SOORT_DAK",
+     "verwacht": "Sedumdak",
+     "gegeven": "Sedumdak",
+     "goed": true
+    }
+   ]
+  },
+  {
+   "id": "bord_openingstijden",
+   "soort": "bord met tekst",
+   "run": 1,
+   "beeld": {
+    "bestand": "07_bord_openingstijden.png",
+    "breedte": 800,
+    "hoogte": 820
+   },
+   "meetfout": null,
+   "latency_s": 0.031,
+   "denk_in_content": false,
+   "content": "**SLUIT_DONDERDAG:** 20.00 uur\n**OPEN_VRIJDAG:** 9.00 uur\n**HALVE_DAG:** woensdag",
+   "score": 1.0,
+   "goed": 3,
+   "n": 3,
+   "zonder_vorm": false,
+   "onderdelen": [
+    {
+     "label": "SLUIT_DONDERDAG",
+     "verwacht": "20:00",
+     "gegeven": "20.00 uur",
+     "goed": true
+    },
+    {
+     "label": "OPEN_VRIJDAG",
+     "verwacht": "09:00",
+     "gegeven": "9.00 uur",
+     "goed": true
+    },
+    {
+     "label": "HALVE_DAG",
+     "verwacht": "woensdag",
+     "gegeven": "woensdag",
+     "goed": true
+    }
+   ]
+  },
+  {
+   "id": "schuin_stempel",
+   "soort": "tekst onder een hoek",
+   "run": 1,
+   "beeld": {
+    "bestand": "08_schuin_stempel.png",
+    "breedte": 900,
+    "hoogte": 640
+   },
+   "meetfout": null,
+   "latency_s": 0.027,
+   "denk_in_content": false,
+   "content": "KENMERK: Z/27/40193\nDATUM_ONTVANGEN: 3 mei 2027\nTEAM: Vergunningen",
+   "score": 1.0,
+   "goed": 3,
+   "n": 3,
+   "zonder_vorm": false,
+   "onderdelen": [
+    {
+     "label": "KENMERK",
+     "verwacht": "Z/27/40193",
+     "gegeven": "Z/27/40193",
+     "goed": true
+    },
+    {
+     "label": "DATUM_ONTVANGEN",
+     "verwacht": "3 mei 2027",
+     "gegeven": "3 mei 2027",
+     "goed": true
+    },
+    {
+     "label": "TEAM",
+     "verwacht": "Vergunningen",
+     "gegeven": "Vergunningen",
+     "goed": true
+    }
+   ]
+  },
+  {
+   "id": "contrast_milieustraat",
+   "soort": "laag contrast",
+   "run": 1,
+   "beeld": {
+    "bestand": "09_contrast_milieustraat.png",
+    "breedte": 900,
+    "hoogte": 420
+   },
+   "meetfout": null,
+   "latency_s": 0.033,
+   "denk_in_content": false,
+   "content": "EERSTE_DAG: 22 november\nLAATSTE_DAG: 26 november\nRESERVERINGSNUMMER: MS-7361",
+   "score": 0.667,
+   "goed": 2,
+   "n": 3,
+   "zonder_vorm": false,
+   "onderdelen": [
+    {
+     "label": "EERSTE_DAG",
+     "verwacht": "22 november",
+     "gegeven": "22 november",
+     "goed": true
+    },
+    {
+     "label": "LAATSTE_DAG",
+     "verwacht": "26 november",
+     "gegeven": "26 november",
+     "goed": true
+    },
+    {
+     "label": "RESERVERINGSNUMMER",
+     "verwacht": "MS-7316",
+     "gegeven": "MS-7361",
+     "goed": false
+    }
+   ]
+  },
+  {
+   "id": "bon_kantine",
+   "soort": "kassabon",
+   "run": 1,
+   "beeld": {
+    "bestand": "10_bon_kantine.png",
+    "breedte": 480,
+    "hoogte": 720
+   },
+   "meetfout": null,
+   "latency_s": 0.046,
+   "denk_in_content": false,
+   "content": "TOTAAL: € 10,62\nSOEP: € 2,95\nKORTING: € 1,18",
+   "score": 1.0,
+   "goed": 3,
+   "n": 3,
+   "zonder_vorm": false,
+   "onderdelen": [
+    {
+     "label": "TOTAAL",
+     "verwacht": "€ 10,62",
+     "gegeven": "€ 10,62",
+     "goed": true
+    },
+    {
+     "label": "SOEP",
+     "verwacht": "€ 2,95",
+     "gegeven": "€ 2,95",
+     "goed": true
+    },
+    {
+     "label": "KORTING",
+     "verwacht": "€ 1,18",
+     "gegeven": "€ 1,18",
+     "goed": true
+    }
+   ]
+  },
+  {
+   "id": "stroom_melding",
+   "soort": "stroomschema",
+   "run": 1,
+   "beeld": {
+    "bestand": "11_stroom_melding.png",
+    "breedte": 1100,
+    "hoogte": 560
+   },
+   "meetfout": null,
+   "latency_s": 0.034,
+   "denk_in_content": false,
+   "content": "AANTAL_STAPPEN: 7\nNA_INPLANNEN: Uitvoeren\nLAATSTE_STAP: Afsluiten",
+   "score": 1.0,
+   "goed": 3,
+   "n": 3,
+   "zonder_vorm": false,
+   "onderdelen": [
+    {
+     "label": "AANTAL_STAPPEN",
+     "verwacht": "7",
+     "gegeven": "7",
+     "goed": true
+    },
+    {
+     "label": "NA_INPLANNEN",
+     "verwacht": "Uitvoeren",
+     "gegeven": "Uitvoeren",
+     "goed": true
+    },
+    {
+     "label": "LAATSTE_STAP",
+     "verwacht": "Afsluiten",
+     "gegeven": "Afsluiten",
+     "goed": true
+    }
+   ]
+  },
+  {
+   "id": "plattegrond_stadskantoor",
+   "soort": "plattegrond",
+   "run": 1,
+   "beeld": {
+    "bestand": "12_plattegrond_stadskantoor.png",
+    "breedte": 900,
+    "hoogte": 700
+   },
+   "meetfout": null,
+   "latency_s": 0.036,
+   "denk_in_content": false,
+   "content": "RECHTS_VAN_KANTINE: Trappenhuis\nBOVEN_BURGERZAKEN: Spreekkamer A\nBIJ_INGANG: Publiekshal",
+   "score": 1.0,
+   "goed": 3,
+   "n": 3,
+   "zonder_vorm": false,
+   "onderdelen": [
+    {
+     "label": "RECHTS_VAN_KANTINE",
+     "verwacht": "Trappenhuis",
+     "gegeven": "Trappenhuis",
+     "goed": true
+    },
+    {
+     "label": "BOVEN_BURGERZAKEN",
+     "verwacht": "Spreekkamer A",
+     "gegeven": "Spreekkamer A",
+     "goed": true
+    },
+    {
+     "label": "BIJ_INGANG",
+     "verwacht": "Publiekshal",
+     "gegeven": "Publiekshal",
+     "goed": true
+    }
+   ]
+  },
+  {
+   "id": "kalender_grofafval",
+   "soort": "kalender",
+   "run": 1,
+   "beeld": {
+    "bestand": "13_kalender_grofafval.png",
+    "breedte": 760,
+    "hoogte": 650
+   },
+   "meetfout": null,
+   "latency_s": 0.037,
+   "denk_in_content": false,
+   "content": "DATUM_GROF_AFVAL: 14 oktober\nWEEKDAG: donderdag",
+   "score": 1.0,
+   "goed": 2,
+   "n": 2,
+   "zonder_vorm": false,
+   "onderdelen": [
+    {
+     "label": "DATUM_GROF_AFVAL",
+     "verwacht": "14 oktober",
+     "gegeven": "14 oktober",
+     "goed": true
+    },
+    {
+     "label": "WEEKDAG",
+     "verwacht": "donderdag",
+     "gegeven": "donderdag",
+     "goed": true
+    }
+   ]
+  },
+  {
+   "id": "dicht_verordening",
+   "soort": "dichtbedrukte pagina",
+   "run": 1,
+   "beeld": {
+    "bestand": "14_dicht_verordening.png",
+    "breedte": 1000,
+    "hoogte": 1280
+   },
+   "meetfout": null,
+   "latency_s": 0.037,
+   "denk_in_content": false,
+   "content": "TARIEF_ARTIKEL_9: € 278,50\nBEZWAAR_WEKEN: 6",
+   "score": 0.5,
+   "goed": 1,
+   "n": 2,
+   "zonder_vorm": false,
+   "onderdelen": [
+    {
+     "label": "TARIEF_ARTIKEL_9",
+     "verwacht": "€ 287,50",
+     "gegeven": "€ 278,50",
+     "goed": false
+    },
+    {
+     "label": "BEZWAAR_WEKEN",
+     "verwacht": "6",
+     "gegeven": "6",
+     "goed": true
+    }
+   ]
+  },
+  {
+   "id": "precisie_inwoners",
+   "soort": "bijna gelijke getallen",
+   "run": 1,
+   "beeld": {
+    "bestand": "15_precisie_inwoners.png",
+    "breedte": 900,
+    "hoogte": 430
+   },
+   "meetfout": null,
+   "latency_s": 0.029,
+   "denk_in_content": false,
+   "content": "OOSTERHAVEN: 12.847\nKANAALZONE: 12.874\nMEESTE: Kanaalzone",
+   "score": 1.0,
+   "goed": 3,
+   "n": 3,
+   "zonder_vorm": false,
+   "onderdelen": [
+    {
+     "label": "OOSTERHAVEN",
+     "verwacht": "12.847",
+     "gegeven": "12.847",
+     "goed": true
+    },
+    {
+     "label": "KANAALZONE",
+     "verwacht": "12.874",
+     "gegeven": "12.874",
+     "goed": true
+    },
+    {
+     "label": "MEESTE",
+     "verwacht": "Kanaalzone",
+     "gegeven": "Kanaalzone",
+     "goed": true
+    }
+   ]
+  }
+ ],
+ "opmerkingen": [],
+ "beeldfouten": [],
+ "voorbeeld": true
+}

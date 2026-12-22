@@ -1,0 +1,443 @@
+{
+ "suite": "doorvoer",
+ "suite_versie": "1",
+ "arm": {
+  "naam": "voorbeeldmodel-a",
+  "model": "voorbeeldmodel-a",
+  "extra": {}
+ },
+ "datum": "voorbeeld (niet gedateerd)",
+ "instellingen": {
+  "temperature": 0.7,
+  "max_tokens": 400,
+  "stream": true,
+  "ignore_eos": false,
+  "niveaus": [
+   1,
+   4
+  ],
+  "max_gelijktijdig": 32,
+  "runs_per_niveau": 2,
+  "golven": 1,
+  "min_verzoeken": 2,
+  "opwarmen": 1,
+  "prompts": 18,
+  "prefill_lengtes": [
+   2000
+  ],
+  "onderdelen": [
+   "decode",
+   "prefill",
+   "verdringing",
+   "stress"
+  ]
+ },
+ "samenvatting": {
+  "doorvoer_c1_tok_s": 403.0,
+  "doorvoer_c4_tok_s": 1399.8,
+  "ttft_p50_alleen_c1_s": 0.122,
+  "decode_per_verzoek_alleen_c1_tok_s": 461.7,
+  "ttft_p50_onder_last_c4_s": 0.136,
+  "decode_per_verzoek_onder_last_c4_tok_s": 430.75,
+  "prefill_2k_tok_s": 5959.35,
+  "cv_doorvoer_c1": 0.001,
+  "cv_doorvoer_c4": 0.001,
+  "max_tokens_gehaald": {
+   "k": 12,
+   "n": 12
+  },
+  "kv_piek_pct": 22.0,
+  "wachtend_piek": 0.0,
+  "decode_tijdens_prefill_verhouding": 1.02,
+  "stress_afgebroken_bij_c": "niet afgebroken",
+  "meetfouten": 0
+ },
+ "meetfouten": {
+  "verbinding": 0,
+  "http": 0,
+  "afgekapt": 0,
+  "denken_zonder_antwoord": 0,
+  "leeg": 0,
+  "totaal": 0
+ },
+ "items": [
+  {
+   "ttft_s": 0.122,
+   "latency_s": 0.989,
+   "completion_tokens": 400,
+   "tokens_geschat": false,
+   "decode_tok_s": 463.8,
+   "max_gehaald": true,
+   "finish_reason": "length",
+   "meetfout": null,
+   "http_status": null,
+   "fout": null,
+   "prompt": "afval-uitleg",
+   "soort": "decode",
+   "niveau": 1,
+   "run": 1
+  },
+  {
+   "ttft_s": 0.122,
+   "latency_s": 0.993,
+   "completion_tokens": 400,
+   "tokens_geschat": false,
+   "decode_tok_s": 461.6,
+   "max_gehaald": true,
+   "finish_reason": "length",
+   "meetfout": null,
+   "http_status": null,
+   "fout": null,
+   "prompt": "verhaal-bibliotheek",
+   "soort": "decode",
+   "niveau": 1,
+   "run": 1
+  },
+  {
+   "ttft_s": 0.122,
+   "latency_s": 0.993,
+   "completion_tokens": 400,
+   "tokens_geschat": false,
+   "decode_tok_s": 461.6,
+   "max_gehaald": true,
+   "finish_reason": "length",
+   "meetfout": null,
+   "http_status": null,
+   "fout": null,
+   "prompt": "brief-riolering",
+   "soort": "decode",
+   "niveau": 1,
+   "run": 2
+  },
+  {
+   "ttft_s": 0.122,
+   "latency_s": 0.993,
+   "completion_tokens": 400,
+   "tokens_geschat": false,
+   "decode_tok_s": 461.8,
+   "max_gehaald": true,
+   "finish_reason": "length",
+   "meetfout": null,
+   "http_status": null,
+   "fout": null,
+   "prompt": "notitie-autoluw",
+   "soort": "decode",
+   "niveau": 1,
+   "run": 2
+  },
+  {
+   "ttft_s": 0.124,
+   "latency_s": 0.995,
+   "completion_tokens": 400,
+   "tokens_geschat": false,
+   "decode_tok_s": 461.8,
+   "max_gehaald": true,
+   "finish_reason": "length",
+   "meetfout": null,
+   "http_status": null,
+   "fout": null,
+   "prompt": "afval-uitleg",
+   "soort": "decode",
+   "niveau": 4,
+   "run": 1
+  },
+  {
+   "ttft_s": 0.131,
+   "latency_s": 1.045,
+   "completion_tokens": 400,
+   "tokens_geschat": false,
+   "decode_tok_s": 440.2,
+   "max_gehaald": true,
+   "finish_reason": "length",
+   "meetfout": null,
+   "http_status": null,
+   "fout": null,
+   "prompt": "verhaal-bibliotheek",
+   "soort": "decode",
+   "niveau": 4,
+   "run": 1
+  },
+  {
+   "ttft_s": 0.136,
+   "latency_s": 1.091,
+   "completion_tokens": 400,
+   "tokens_geschat": false,
+   "decode_tok_s": 421.0,
+   "max_gehaald": true,
+   "finish_reason": "length",
+   "meetfout": null,
+   "http_status": null,
+   "fout": null,
+   "prompt": "brief-riolering",
+   "soort": "decode",
+   "niveau": 4,
+   "run": 1
+  },
+  {
+   "ttft_s": 0.141,
+   "latency_s": 1.139,
+   "completion_tokens": 400,
+   "tokens_geschat": false,
+   "decode_tok_s": 403.1,
+   "max_gehaald": true,
+   "finish_reason": "length",
+   "meetfout": null,
+   "http_status": null,
+   "fout": null,
+   "prompt": "notitie-autoluw",
+   "soort": "decode",
+   "niveau": 4,
+   "run": 1
+  },
+  {
+   "ttft_s": 0.124,
+   "latency_s": 0.986,
+   "completion_tokens": 400,
+   "tokens_geschat": false,
+   "decode_tok_s": 466.3,
+   "max_gehaald": true,
+   "finish_reason": "length",
+   "meetfout": null,
+   "http_status": null,
+   "fout": null,
+   "prompt": "faq-parkeren",
+   "soort": "decode",
+   "niveau": 4,
+   "run": 2
+  },
+  {
+   "ttft_s": 0.13,
+   "latency_s": 1.043,
+   "completion_tokens": 400,
+   "tokens_geschat": false,
+   "decode_tok_s": 440.6,
+   "max_gehaald": true,
+   "finish_reason": "length",
+   "meetfout": null,
+   "http_status": null,
+   "fout": null,
+   "prompt": "les-regenwater",
+   "soort": "decode",
+   "niveau": 4,
+   "run": 2
+  },
+  {
+   "ttft_s": 0.137,
+   "latency_s": 1.092,
+   "completion_tokens": 400,
+   "tokens_geschat": false,
+   "decode_tok_s": 421.3,
+   "max_gehaald": true,
+   "finish_reason": "length",
+   "meetfout": null,
+   "http_status": null,
+   "fout": null,
+   "prompt": "code-meldingen",
+   "soort": "decode",
+   "niveau": 4,
+   "run": 2
+  },
+  {
+   "ttft_s": 0.142,
+   "latency_s": 1.14,
+   "completion_tokens": 400,
+   "tokens_geschat": false,
+   "decode_tok_s": 403.1,
+   "max_gehaald": true,
+   "finish_reason": "length",
+   "meetfout": null,
+   "http_status": null,
+   "fout": null,
+   "prompt": "vertaling-uitleg",
+   "soort": "decode",
+   "niveau": 4,
+   "run": 2
+  },
+  {
+   "soort": "prefill",
+   "doel_tokens": 2000,
+   "run": 1,
+   "prompt_tokens": 2040,
+   "ttft_s": 0.342,
+   "prefill_tok_s": 5964.9,
+   "geldig": true,
+   "meetfout": null,
+   "fout": null
+  },
+  {
+   "soort": "prefill",
+   "doel_tokens": 2000,
+   "run": 2,
+   "prompt_tokens": 2060,
+   "ttft_s": 0.346,
+   "prefill_tok_s": 5953.8,
+   "geldig": true,
+   "meetfout": null,
+   "fout": null
+  }
+ ],
+ "niveaus": [
+  {
+   "niveau": 1,
+   "verzoeken_per_run": 2,
+   "runs": [
+    {
+     "run": 1,
+     "wandtijd_s": 1.983,
+     "tokens": 800,
+     "doorvoer_tok_s": 403.4
+    },
+    {
+     "run": 2,
+     "wandtijd_s": 1.987,
+     "tokens": 800,
+     "doorvoer_tok_s": 402.6
+    }
+   ],
+   "doorvoer_gem_tok_s": 403.0,
+   "doorvoer_cv": 0.001,
+   "decode_per_verzoek_mediaan_tok_s": 461.7,
+   "ttft_p50_s": 0.122,
+   "ttft_p95_s": 0.122,
+   "max_tokens_gehaald": {
+    "k": 4,
+    "n": 4
+   },
+   "meetfouten": 0
+  },
+  {
+   "niveau": 4,
+   "verzoeken_per_run": 4,
+   "runs": [
+    {
+     "run": 1,
+     "wandtijd_s": 1.144,
+     "tokens": 1600,
+     "doorvoer_tok_s": 1399.0
+    },
+    {
+     "run": 2,
+     "wandtijd_s": 1.142,
+     "tokens": 1600,
+     "doorvoer_tok_s": 1400.6
+    }
+   ],
+   "doorvoer_gem_tok_s": 1399.8,
+   "doorvoer_cv": 0.001,
+   "decode_per_verzoek_mediaan_tok_s": 430.75,
+   "ttft_p50_s": 0.136,
+   "ttft_p95_s": 0.142,
+   "max_tokens_gehaald": {
+    "k": 8,
+    "n": 8
+   },
+   "meetfouten": 0
+  }
+ ],
+ "opwarmen": {
+  "verzoeken": 1,
+  "metingen": [
+   {
+    "ttft_s": 1.122,
+    "latency_s": 1.194,
+    "fout": null
+   }
+  ],
+  "eerste_ttft_s": 1.122,
+  "laatste_ttft_s": 1.122
+ },
+ "prefill": {
+  "kalibratie": {
+   "tekens_per_token": 3.999,
+   "overhead_tokens": 0,
+   "bron": "gemeten"
+  },
+  "lengtes": [
+   {
+    "doel_tokens": 2000,
+    "status": "geldig",
+    "prefill_gem_tok_s": 5959.35,
+    "prefill_cv": 0.001,
+    "geldig": {
+     "k": 2,
+     "n": 2
+    },
+    "ttft_gem_s": 0.344
+   }
+  ]
+ },
+ "verdringing": {
+  "venster_s": 0.339,
+  "venster_ervoor_s": 0.339,
+  "tokens_ervoor": 302.8,
+  "tokens_tijdens": 308.8,
+  "tok_s_ervoor": 893.1,
+  "tok_s_tijdens": 910.8,
+  "verhouding": 1.02,
+  "venster_gedekt": true,
+  "mediaan_tussentijd_ms": 7.0,
+  "langste_gat_ms": 8.3,
+  "gelukt": true,
+  "stromen": 2,
+  "max_tokens_stroom": 1241,
+  "prefill_tokens": 2016,
+  "wacht_voor_prefill_s": 1.12
+ },
+ "kv": {
+  "status": "gevonden",
+  "kv_metriek": "vllm:kv_cache_usage_perc",
+  "wachtend_metriek": "vllm:num_requests_waiting",
+  "metingen": 5,
+  "piek_ruw": 0.22
+ },
+ "stress": {
+  "fasen": [
+   {
+    "gelijktijdig": 1,
+    "verzoeken": 2,
+    "fouten": 0,
+    "foutpercentage": 0.0,
+    "latency_p50_s": 0.993,
+    "latency_p95_s": 0.993,
+    "doorvoer_tok_s": 402.6,
+    "voorbeeldfout": null
+   },
+   {
+    "gelijktijdig": 2,
+    "verzoeken": 4,
+    "fouten": 0,
+    "foutpercentage": 0.0,
+    "latency_p50_s": 1.042,
+    "latency_p95_s": 1.043,
+    "doorvoer_tok_s": 767.3,
+    "voorbeeldfout": null
+   },
+   {
+    "gelijktijdig": 4,
+    "verzoeken": 8,
+    "fouten": 0,
+    "foutpercentage": 0.0,
+    "latency_p50_s": 1.136,
+    "latency_p95_s": 1.139,
+    "doorvoer_tok_s": 1405.6,
+    "voorbeeldfout": null
+   },
+   {
+    "gelijktijdig": 6,
+    "verzoeken": 12,
+    "fouten": 0,
+    "foutpercentage": 0.0,
+    "latency_p50_s": 1.233,
+    "latency_p95_s": 1.237,
+    "doorvoer_tok_s": 1938.0,
+    "voorbeeldfout": null
+   }
+  ],
+  "afgebroken_bij_c": null,
+  "reden": null,
+  "hoogste_fase_zonder_problemen": 6,
+  "server_reageert_na_afloop": true
+ },
+ "opmerkingen": [],
+ "voorbeeld": true
+}

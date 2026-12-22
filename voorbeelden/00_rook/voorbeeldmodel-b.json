@@ -1,0 +1,108 @@
+{
+ "suite": "rook",
+ "suite_versie": "1",
+ "arm": {
+  "naam": "voorbeeldmodel-b",
+  "model": "voorbeeldmodel-b",
+  "extra": {}
+ },
+ "datum": "voorbeeld (niet gedateerd)",
+ "instellingen": {
+  "temperature": 0,
+  "max_tokens": 2048
+ },
+ "samenvatting": {
+  "checks_geslaagd": {
+   "k": 3,
+   "n": 8
+  },
+  "denkstap_gelekt": 1
+ },
+ "meetfouten": {
+  "verbinding": 0,
+  "http": 0,
+  "afgekapt": 2,
+  "denken_zonder_antwoord": 0,
+  "leeg": 0,
+  "totaal": 2
+ },
+ "items": [
+  {
+   "check": "modellijst",
+   "ok": true,
+   "meetfout": null,
+   "detail": "1 model(len) gemeld"
+  },
+  {
+   "check": "gewoon antwoord",
+   "ok": true,
+   "meetfout": null,
+   "detail": "Geel",
+   "latency_s": 0.001,
+   "denk_in_content": true,
+   "content": "Geel",
+   "reasoning_tekens": 35
+  },
+  {
+   "check": "denkstap niet in antwoord",
+   "ok": false,
+   "meetfout": null,
+   "detail": "<think> stond in de content",
+   "latency_s": 0.001,
+   "denk_in_content": true,
+   "content": "Geel",
+   "reasoning_tekens": 35
+  },
+  {
+   "check": "streaming",
+   "ok": true,
+   "meetfout": null,
+   "detail": "eerste token na 0.001 s",
+   "latency_s": 0.002,
+   "denk_in_content": true,
+   "content": "Geel",
+   "reasoning_tekens": 35
+  },
+  {
+   "check": "code",
+   "ok": false,
+   "meetfout": "afgekapt",
+   "detail": "",
+   "latency_s": 0.001,
+   "denk_in_content": false,
+   "content": "",
+   "reasoning_tekens": 1360
+  },
+  {
+   "check": "toolaanroep",
+   "ok": false,
+   "meetfout": null,
+   "detail": "geen toolaanroep",
+   "latency_s": 0.001,
+   "denk_in_content": false,
+   "content": "Ik kan geen adressen opzoeken.",
+   "reasoning_tekens": 0
+  },
+  {
+   "check": "JSON-modus",
+   "ok": false,
+   "meetfout": null,
+   "detail": "geen geldige JSON",
+   "latency_s": 0.001,
+   "denk_in_content": false,
+   "content": "{'stad': 'Utrecht', provincie: Utrecht",
+   "reasoning_tekens": 0
+  },
+  {
+   "check": "vertaling naar Nederlands",
+   "ok": false,
+   "meetfout": "afgekapt",
+   "detail": "Goedemorgen, hoe",
+   "latency_s": 0.001,
+   "denk_in_content": false,
+   "content": "Goedemorgen, hoe",
+   "reasoning_tekens": 0
+  }
+ ],
+ "voorbeeld": true
+}

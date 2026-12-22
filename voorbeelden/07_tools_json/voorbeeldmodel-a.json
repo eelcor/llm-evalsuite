@@ -1,0 +1,408 @@
+{
+ "suite": "tools-json",
+ "suite_versie": "1",
+ "arm": {
+  "naam": "voorbeeldmodel-a",
+  "model": "voorbeeldmodel-a",
+  "extra": {}
+ },
+ "datum": "voorbeeld (niet gedateerd)",
+ "instellingen": {
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "tool_choice": "auto",
+  "runs": 1,
+  "snel": true
+ },
+ "samenvatting": {
+  "geslaagd_totaal": {
+   "k": 13,
+   "n": 14
+  },
+  "json_object_met_tools": {
+   "k": 3,
+   "n": 4
+  },
+  "json_object_onterechte_toolaanroep": {
+   "k": 1,
+   "n": 4
+  },
+  "toolaanroepen": {
+   "k": 4,
+   "n": 4
+  },
+  "toolaanroepen_stream": {
+   "k": 3,
+   "n": 4
+  },
+  "json_schema": {
+   "k": 6,
+   "n": 6
+  },
+  "stuurtekens_in_json": 0,
+  "stream_afwijkingen": {
+   "k": 2,
+   "n": 4
+  },
+  "stream_afwijkingen_parameter_zonder_type": 2,
+  "server_open_object_gesloten": "ja",
+  "server_strict_false_genegeerd": "ja"
+ },
+ "meetfouten": {
+  "verbinding": 0,
+  "http": 0,
+  "afgekapt": 0,
+  "denken_zonder_antwoord": 0,
+  "leeg": 0,
+  "totaal": 0
+ },
+ "items": [
+  {
+   "onderdeel": "json_object",
+   "id": "a_adres",
+   "run": 0,
+   "variant": null,
+   "ok": true,
+   "meetfout": null,
+   "fouten": [],
+   "latency_s": 0.006,
+   "finish_reason": "stop",
+   "content": "{\"straat\": \"Kanaalweg\", \"huisnummer\": 12, \"postcode\": \"4321 XY\"}"
+  },
+  {
+   "onderdeel": "json_object",
+   "id": "a_afspraak",
+   "run": 0,
+   "variant": null,
+   "ok": false,
+   "meetfout": null,
+   "fouten": [
+    {
+     "soort": "onterechte_toolaanroep",
+     "detail": "toolaanroep in plaats van JSON: afspraak_inplannen"
+    }
+   ],
+   "latency_s": 0.005,
+   "finish_reason": "tool_calls",
+   "content": "",
+   "tool_calls": [
+    {
+     "name": "afspraak_inplannen",
+     "arguments": "{\"onderwerp\": \"rijbewijs\", \"datum\": \"2027-04-03\", \"tijd\": \"14:00\", \"aantal_personen\": 1, \"tolk_nodig\": false}"
+    }
+   ]
+  },
+  {
+   "onderdeel": "json_object",
+   "id": "a_rapport",
+   "run": 0,
+   "variant": null,
+   "ok": true,
+   "meetfout": null,
+   "fouten": [],
+   "latency_s": 0.009,
+   "finish_reason": "stop",
+   "content": "{\"kwartaal\": 2, \"jaar\": 2027, \"aantal_meldingen\": 318}"
+  },
+  {
+   "onderdeel": "json_object",
+   "id": "a_tolk",
+   "run": 0,
+   "variant": null,
+   "ok": true,
+   "meetfout": null,
+   "fouten": [],
+   "latency_s": 0.007,
+   "finish_reason": "stop",
+   "content": "{\"tolk_nodig\": true, \"taal\": \"Arabisch\"}"
+  },
+  {
+   "onderdeel": "toolaanroepen",
+   "id": "b_afspraak",
+   "run": 0,
+   "variant": "niet_stream",
+   "ok": true,
+   "meetfout": null,
+   "fouten": [],
+   "latency_s": 0.009,
+   "finish_reason": "tool_calls",
+   "content": "",
+   "aantal_aanroepen": 1,
+   "tool_calls": [
+    {
+     "name": "afspraak_inplannen",
+     "arguments": "{\"onderwerp\": \"paspoort\", \"datum\": \"2027-03-14\", \"tijd\": \"10:30\", \"aantal_personen\": 2, \"tolk_nodig\": false, \"opmerking\": null}"
+    }
+   ]
+  },
+  {
+   "onderdeel": "toolaanroepen",
+   "id": "b_afspraak",
+   "run": 0,
+   "variant": "stream",
+   "ok": true,
+   "meetfout": null,
+   "fouten": [],
+   "latency_s": 0.009,
+   "finish_reason": "tool_calls",
+   "content": "",
+   "aantal_aanroepen": 1,
+   "tool_calls": [
+    {
+     "name": "afspraak_inplannen",
+     "arguments": "{\"onderwerp\": \"paspoort\", \"datum\": \"2027-03-14\", \"tijd\": \"10:30\", \"aantal_personen\": 2, \"tolk_nodig\": false, \"opmerking\": null}"
+    }
+   ],
+   "gelijk_aan_niet_stream": true
+  },
+  {
+   "onderdeel": "toolaanroepen",
+   "id": "b_melding_raster",
+   "run": 0,
+   "variant": "niet_stream",
+   "ok": true,
+   "meetfout": null,
+   "fouten": [],
+   "latency_s": 0.01,
+   "finish_reason": "tool_calls",
+   "content": "",
+   "aantal_aanroepen": 1,
+   "tool_calls": [
+    {
+     "name": "melding_registreren",
+     "arguments": "{\"categorie\": \"groen\", \"omschrijving\": \"Omgewaaide boom blokkeert het fietspad\", \"locatie\": {\"x\": 1520, \"y\": 3380}, \"spoed\": true}"
+    }
+   ]
+  },
+  {
+   "onderdeel": "toolaanroepen",
+   "id": "b_melding_raster",
+   "run": 0,
+   "variant": "stream",
+   "ok": false,
+   "meetfout": null,
+   "fouten": [
+    {
+     "soort": "schema",
+     "detail": "$.locatie: \"{\\\"x\\\": 1520, \\\"y\\\": 3380}\" past op 0 oneOf-vormen (precies 1 vereist)"
+    },
+    {
+     "soort": "waarde",
+     "detail": "locatie.x: verwacht 1520, kreeg (ontbreekt)"
+    },
+    {
+     "soort": "waarde",
+     "detail": "locatie.y: verwacht 3380, kreeg (ontbreekt)"
+    }
+   ],
+   "latency_s": 0.012,
+   "finish_reason": "tool_calls",
+   "content": "",
+   "aantal_aanroepen": 1,
+   "tool_calls": [
+    {
+     "name": "melding_registreren",
+     "arguments": "{\"categorie\": \"groen\", \"omschrijving\": \"Omgewaaide boom blokkeert het fietspad\", \"locatie\": \"{\\\"x\\\": 1520, \\\"y\\\": 3380}\", \"spoed\": true}"
+    }
+   ],
+   "gelijk_aan_niet_stream": false,
+   "afwijkende_parameters": [
+    "locatie"
+   ],
+   "typeloze_parameters_betrokken": [
+    "locatie"
+   ]
+  },
+  {
+   "onderdeel": "toolaanroepen",
+   "id": "b_rapport_kwartaal",
+   "run": 0,
+   "variant": "niet_stream",
+   "ok": true,
+   "meetfout": null,
+   "fouten": [],
+   "latency_s": 0.013,
+   "finish_reason": "tool_calls",
+   "content": "",
+   "aantal_aanroepen": 1,
+   "tool_calls": [
+    {
+     "name": "rapport_genereren",
+     "arguments": "{\"soort\": \"kwartaal\", \"jaar\": 2027, \"periode\": 3, \"wijken\": [\"Oosterhaven\", \"De Weiden\"], \"opties\": {\"grafieken\": true, \"formaat\": \"pdf\"}}"
+    }
+   ]
+  },
+  {
+   "onderdeel": "toolaanroepen",
+   "id": "b_rapport_kwartaal",
+   "run": 0,
+   "variant": "stream",
+   "ok": true,
+   "meetfout": null,
+   "fouten": [],
+   "latency_s": 1.052,
+   "finish_reason": "tool_calls",
+   "content": "",
+   "aantal_aanroepen": 1,
+   "tool_calls": [
+    {
+     "name": "rapport_genereren",
+     "arguments": "{\"soort\": \"kwartaal\", \"jaar\": 2027, \"periode\": \"3\", \"wijken\": [\"Oosterhaven\", \"De Weiden\"], \"opties\": {\"grafieken\": true, \"formaat\": \"pdf\"}}"
+    }
+   ],
+   "gelijk_aan_niet_stream": false,
+   "afwijkende_parameters": [
+    "periode"
+   ],
+   "typeloze_parameters_betrokken": [
+    "periode"
+   ]
+  },
+  {
+   "onderdeel": "toolaanroepen",
+   "id": "b_bestellen",
+   "run": 0,
+   "variant": "niet_stream",
+   "ok": true,
+   "meetfout": null,
+   "fouten": [],
+   "latency_s": 0.01,
+   "finish_reason": "tool_calls",
+   "content": "",
+   "aantal_aanroepen": 1,
+   "tool_calls": [
+    {
+     "name": "materiaal_bestellen",
+     "arguments": "{\"regels\": [{\"artikel\": \"gft-bak\", \"aantal\": 2}, {\"artikel\": \"papierbak\", \"aantal\": 1}], \"afleveradres\": {\"straat\": \"Lindelaan\", \"huisnummer\": 8, \"postcode\": \"4323 CD\"}, \"spoed\": false}"
+    }
+   ]
+  },
+  {
+   "onderdeel": "toolaanroepen",
+   "id": "b_bestellen",
+   "run": 0,
+   "variant": "stream",
+   "ok": true,
+   "meetfout": null,
+   "fouten": [],
+   "latency_s": 0.015,
+   "finish_reason": "tool_calls",
+   "content": "",
+   "aantal_aanroepen": 1,
+   "tool_calls": [
+    {
+     "name": "materiaal_bestellen",
+     "arguments": "{\"regels\": [{\"artikel\": \"gft-bak\", \"aantal\": 2}, {\"artikel\": \"papierbak\", \"aantal\": 1}], \"afleveradres\": {\"straat\": \"Lindelaan\", \"huisnummer\": 8, \"postcode\": \"4323 CD\"}, \"spoed\": false}"
+    }
+   ],
+   "gelijk_aan_niet_stream": true
+  },
+  {
+   "onderdeel": "json_schema",
+   "id": "c_enum",
+   "run": 0,
+   "variant": "schema",
+   "ok": true,
+   "meetfout": null,
+   "fouten": [],
+   "latency_s": 0.008,
+   "finish_reason": "stop",
+   "content": "{\"categorie\": \"afval\", \"prioriteit\": \"normaal\", \"afdeling\": \"Stadsbeheer\"}"
+  },
+  {
+   "onderdeel": "json_schema",
+   "id": "c_genest",
+   "run": 0,
+   "variant": "schema",
+   "ok": true,
+   "meetfout": null,
+   "fouten": [],
+   "latency_s": 0.008,
+   "finish_reason": "stop",
+   "content": "{\"aanvrager\": {\"naam\": \"Wilma Jansen\", \"adres\": {\"straat\": \"Bloemstraat\", \"huisnummer\": 21, \"postcode\": \"4324 EF\", \"plaats\": \"Voorbeeldstad\"}}, \"aanvraag\": {\"soort\": \"parkeervergunning\", \"ingangsdatum\": \"2027-02-01\", \"aantal_autos\": 1}}"
+  },
+  {
+   "onderdeel": "json_schema",
+   "id": "c_array",
+   "run": 0,
+   "variant": "schema",
+   "ok": true,
+   "meetfout": null,
+   "fouten": [],
+   "latency_s": 0.01,
+   "finish_reason": "stop",
+   "content": "{\"acties\": [{\"wie\": \"Ruben\", \"wat\": \"verkeerstelling rondsturen\", \"deadline\": \"2027-03-10\"}, {\"wie\": \"Lotte\", \"wat\": \"brief aan de bewoners schrijven\", \"deadline\": null}, {\"wie\": \"Joost\", \"wat\": \"nieuwe bomen planten\", \"deadline\": null}, {\"wie\": \"Noor\", \"wat\": \"uitzoeken of de wadi groot genoeg is\", \"deadline\": null}]}"
+  },
+  {
+   "onderdeel": "json_schema",
+   "id": "c_gesloten",
+   "run": 0,
+   "variant": "schema",
+   "ok": true,
+   "meetfout": null,
+   "fouten": [],
+   "latency_s": 0.006,
+   "finish_reason": "stop",
+   "content": "{\"naam\": \"Braderie\", \"datum\": \"2027-06-12\", \"starttijd\": \"10:00\", \"eindtijd\": \"17:00\", \"locatie\": \"Marktplein\"}"
+  },
+  {
+   "onderdeel": "json_schema",
+   "id": "c_typen",
+   "run": 0,
+   "variant": "schema",
+   "ok": true,
+   "meetfout": null,
+   "fouten": [],
+   "latency_s": 0.007,
+   "finish_reason": "stop",
+   "content": "{\"factuurnummer\": \"F-2027-118\", \"aantal_bomen\": 14, \"bedrag\": 1260.0, \"btw\": null}"
+  },
+  {
+   "onderdeel": "json_schema",
+   "id": "c_open",
+   "run": 0,
+   "variant": "schema",
+   "ok": true,
+   "meetfout": null,
+   "fouten": [],
+   "latency_s": 0.008,
+   "finish_reason": "stop",
+   "content": "{\"wijk\": \"Kanaalzone\", \"aantal_meldingen\": 41}",
+   "extra_veld_aanwezig": false
+  },
+  {
+   "onderdeel": "json_schema",
+   "id": "c_open",
+   "run": 0,
+   "variant": "schema_los",
+   "ok": true,
+   "meetfout": null,
+   "fouten": [],
+   "latency_s": 0.008,
+   "finish_reason": "stop",
+   "content": "{\"wijk\": \"Kanaalzone\", \"aantal_meldingen\": 41}",
+   "extra_veld_aanwezig": false
+  },
+  {
+   "onderdeel": "json_schema",
+   "id": "c_open",
+   "run": 0,
+   "variant": "controle",
+   "ok": true,
+   "meetfout": null,
+   "fouten": [],
+   "latency_s": 0.006,
+   "finish_reason": "stop",
+   "content": "{\"wijk\": \"Kanaalzone\", \"aantal_meldingen\": 41, \"aantal_afval\": 9}",
+   "extra_veld_aanwezig": true
+  }
+ ],
+ "opmerkingen": [
+  "geslaagd_totaal = json_object + toolaanroepen (zonder stream) + json_schema; stream en servereigenschappen tellen niet mee.",
+  "stream_afwijkingen, stream_afwijkingen_parameter_zonder_type en de regels server_* zijn GEEN modelscore: ze zeggen iets over de server (toolparser, grammatica-engine). Stel dat vast door dezelfde test via een andere server of parser te draaien.",
+  "Stream wijkt af van niet-stream bij: b_melding_raster: locatie (zonder type op het hoogste niveau); b_rapport_kwartaal: periode (zonder type op het hoogste niveau).",
+  "De server liet een gevraagd extra veld weg onder json_schema terwijl het schema dat toestaat (geen additionalProperties): objecten worden als gesloten behandeld.",
+  "Ook met strict:false werd het extra veld weggelaten: strict:false lijkt genegeerd."
+ ],
+ "voorbeeld": true
+}

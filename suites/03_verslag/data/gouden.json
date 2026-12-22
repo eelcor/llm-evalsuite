@@ -1,0 +1,876 @@
+{
+ "_uitleg": "Gouden standaard bij data/transcript.txt (fictief projectoverleg van gemeente Voorbeeldstad). Alle patronen zijn reguliere expressies op GENORMALISEERDE tekst: kleine letters, zonder accenten, getallen genormaliseerd ('1.400' -> '1400', '2,4' -> '2.4', '11.00' -> '11'), datums als '19 maart' ('19-3' en '19 mrt' worden ook '19 maart'). 'patronen' is een lijst alternatieven; binnen een alternatief moeten alle patronen in dezelfde regel of in twee opeenvolgende regels staan.",
+ "casus": "marktplein",
+ "titel": "Projectoverleg herinrichting Marktplein, gemeente Voorbeeldstad (fictief)",
+ "vergaderjaar": 2027,
+ "personen": {
+  "ayse": {
+   "naam": "Ayse Yilmaz",
+   "rol": "projectleider, voorzitter",
+   "label": "SPREKER_B",
+   "aanwezig": true,
+   "patroon": "\\bay[sş]e\\b|y[iı]lmaz|\\baisha\\b",
+   "rol_patroon": "projectleider|voorzitter"
+  },
+  "gerrit": {
+   "naam": "Gerrit Postma",
+   "rol": "controller",
+   "label": "SPREKER_A",
+   "aanwezig": true,
+   "patroon": "\\bgerrit\\b|postma",
+   "rol_patroon": "\\bcontroller\\b"
+  },
+  "lotte": {
+   "naam": "Lotte Brouwer",
+   "rol": "communicatieadviseur",
+   "label": "SPREKER_C",
+   "aanwezig": true,
+   "patroon": "\\blotte\\b|brouwer",
+   "rol_patroon": "communicatieadviseur|adviseur communicatie"
+  },
+  "ruben": {
+   "naam": "Ruben Kooistra",
+   "rol": "beleidsadviseur mobiliteit",
+   "label": "SPREKER_D",
+   "aanwezig": true,
+   "patroon": "\\bruben\\b|kooistra",
+   "rol_patroon": "adviseur mobiliteit|mobiliteitsadviseur"
+  },
+  "noor": {
+   "naam": "Noor El Amrani",
+   "rol": "adviseur klimaatadaptatie",
+   "label": "SPREKER_E",
+   "aanwezig": true,
+   "patroon": "\\bnoor\\b|el ?amrani|elam ?rani",
+   "rol_patroon": "adviseur klimaat\\w*|klimaatadviseur"
+  },
+  "joost": {
+   "naam": "Joost van der Berg",
+   "rol": "teamleider groen",
+   "label": "SPREKER_F",
+   "aanwezig": true,
+   "patroon": "\\bjoost\\b|van der berg",
+   "rol_patroon": "teamleider groen"
+  },
+  "priya": {
+   "naam": "Priya Ramdin",
+   "rol": "informatieadviseur (afgemeld)",
+   "aanwezig": false,
+   "patroon": "\\bpriya\\b|ramdin"
+  }
+ },
+ "afwezig_markering": "afwezig|afgemeld|verhinderd|kennisgeving|niet aanwezig|niet bij|ontbr|cursus",
+ "kernfeiten": [
+  {
+   "id": "K01",
+   "feit": "Priya Ramdin heeft zich afgemeld (cursus).",
+   "patronen": [
+    [
+     "\\bpriya\\b|ramdin",
+     "afgemeld|afwezig|verhinderd|kennisgeving|niet aanwezig|cursus"
+    ]
+   ]
+  },
+  {
+   "id": "K02",
+   "feit": "Het verslag van 23 februari is ongewijzigd vastgesteld.",
+   "patronen": [
+    [
+     "verslag|notulen",
+     "23 februari|vorig",
+     "vastgesteld|goedgekeurd|ongewijzigd|akkoord|zonder (wijziging|opmerking)"
+    ]
+   ]
+  },
+  {
+   "id": "K03",
+   "feit": "De collegebehandeling van het VO is verschoven naar 13 april.",
+   "patronen": [
+    [
+     "college",
+     "(?<![0-9.])(13)(?![0-9]) april"
+    ]
+   ]
+  },
+  {
+   "id": "K04",
+   "feit": "Het VO is gemaakt door ontwerpbureau Veldlijn.",
+   "patronen": [
+    [
+     "veldlijn"
+    ]
+   ]
+  },
+  {
+   "id": "K05",
+   "feit": "Het plein wordt autovrij.",
+   "patronen": [
+    [
+     "autovrij|auto-vrij|vrij van (auto|verkeer)|geen auto"
+    ]
+   ]
+  },
+  {
+   "id": "K06",
+   "feit": "Laden en lossen mag alleen 's ochtends tot 11 uur.",
+   "patronen": [
+    [
+     "laden en lossen|laden/lossen|laad- en los|bevoorrading|expeditie|leveringen",
+     "(?<![0-9.])(11|elf)(?![0-9])"
+    ]
+   ]
+  },
+  {
+   "id": "K07",
+   "feit": "Twee zieke kastanjes (kastanjebloedingsziekte) moeten worden gekapt.",
+   "patronen": [
+    [
+     "kastanje",
+     "ziek|kap|gekapt|weg|verwijder|rooi|bloeding"
+    ]
+   ]
+  },
+  {
+   "id": "K08",
+   "feit": "Er komen negen nieuwe bomen.",
+   "patronen": [
+    [
+     "(?<![0-9.])(9|negen)(?![0-9])[^.]{0,20}bomen"
+    ],
+    [
+     "bomen",
+     "(?<![0-9.])(9|negen)(?![0-9]) nieuwe"
+    ]
+   ]
+  },
+  {
+   "id": "K09",
+   "feit": "Er verdwijnen 45 parkeerplaatsen (na correctie).",
+   "patronen": [
+    [
+     "parkeerpla|parkeerplek|parkeervak",
+     "(?<![0-9.])(45|vijfenveertig)(?![0-9])"
+    ]
+   ]
+  },
+  {
+   "id": "K10",
+   "feit": "In parkeergarage Havenkade zijn overdag gemiddeld ruim 120 plekken vrij.",
+   "patronen": [
+    [
+     "garage|havenkade",
+     "(?<![0-9.])(120|honderdtwintig)(?![0-9])"
+    ]
+   ]
+  },
+  {
+   "id": "K11",
+   "feit": "Er komen 160 fietsparkeerplekken.",
+   "patronen": [
+    [
+     "fiets",
+     "(?<![0-9.])(160|honderdzestig)(?![0-9])"
+    ]
+   ]
+  },
+  {
+   "id": "K12",
+   "feit": "Wadi en infiltratiekratten moeten samen 180 m3 bergen (eis waterschap).",
+   "patronen": [
+    [
+     "(?<![0-9.])(180|honderdtachtig)(?![0-9])",
+     "m3|kuub|kubieke|berg|water"
+    ]
+   ]
+  },
+  {
+   "id": "K13",
+   "feit": "Het waterschap is nog niet akkoord en heeft vragen over de noodoverloop.",
+   "patronen": [
+    [
+     "overloop"
+    ],
+    [
+     "waterschap",
+     "nog niet (akkoord|ingestemd)|nog vragen|heeft vragen|nog geen akkoord|niet akkoord"
+    ]
+   ]
+  },
+  {
+   "id": "K14",
+   "feit": "De wadi wordt aan de marktzijde kleiner gemaakt.",
+   "patronen": [
+    [
+     "wadi",
+     "kleiner|verklein|smaller"
+    ]
+   ]
+  },
+  {
+   "id": "K15",
+   "feit": "Het krediet is 2,4 miljoen euro.",
+   "patronen": [
+    [
+     "(?<![0-9.])2\\.4 ?(miljoen|mln|m\\b)|(?<![0-9.])2400000(?![0-9])|(?<![0-9.])2400 ?(duizend|k\\b)"
+    ]
+   ]
+  },
+  {
+   "id": "K16",
+   "feit": "De raming van het VO is 2.310.000 euro.",
+   "patronen": [
+    [
+     "(?<![0-9.])2\\.31 ?(miljoen|mln|m\\b)|(?<![0-9.])2310000(?![0-9])|(?<![0-9.])2310 ?(duizend|k\\b)"
+    ]
+   ]
+  },
+  {
+   "id": "K17",
+   "feit": "In de raming zit een post onvoorzien van 120.000 euro.",
+   "patronen": [
+    [
+     "onvoorzien",
+     "(?<![0-9.])120000(?![0-9])|(?<![0-9.])120 ?(duizend|k\\b)|honderdtwintigduizend"
+    ]
+   ]
+  },
+  {
+   "id": "K18",
+   "feit": "Er zit PFAS in de bovengrond aan de noordzijde.",
+   "patronen": [
+    [
+     "pfas",
+     "boven|noord|grond|terras"
+    ]
+   ]
+  },
+  {
+   "id": "K19",
+   "feit": "Aanvullend bodemonderzoek kost 18.500 euro.",
+   "patronen": [
+    [
+     "(?<![0-9.])18500(?![0-9])|(?<![0-9.])18\\.5 ?(duizend|k\\b)",
+     "bodem|onderzoek|onvoorzien"
+    ]
+   ]
+  },
+  {
+   "id": "K20",
+   "feit": "Het (RAW-)bestek moet in juni klaar zijn.",
+   "patronen": [
+    [
+     "bestek",
+     "juni"
+    ]
+   ]
+  },
+  {
+   "id": "K21",
+   "feit": "De aanbesteding is in september.",
+   "patronen": [
+    [
+     "aanbested",
+     "september"
+    ]
+   ]
+  },
+  {
+   "id": "K22",
+   "feit": "De uitvoering start in januari 2028.",
+   "patronen": [
+    [
+     "uitvoering|werkzaamheden|aanleg|start|begin|graven",
+     "januari( van)? 2028|begin 2028"
+    ]
+   ]
+  },
+  {
+   "id": "K23",
+   "feit": "De weekmarkt staat op zaterdag met 38 kramen op het plein.",
+   "patronen": [
+    [
+     "(?<![0-9.])(38|achtendertig)(?![0-9])",
+     "kraam|kramen|markt"
+    ]
+   ]
+  },
+  {
+   "id": "K24",
+   "feit": "Twee varianten: markt naar de Havenkade of gefaseerd op het plein.",
+   "patronen": [
+    [
+     "havenkade",
+     "fase|faseer|helft|half|halve|deel van het plein|op het plein"
+    ]
+   ]
+  },
+  {
+   "id": "K25",
+   "feit": "Over de markt is geen overeenstemming; de wethouder moet kiezen.",
+   "patronen": [
+    [
+     "oneens|geen overeenstemming|verschil(len|t)? van mening|niet eens|geen consensus|uiteenlopend|verdeeld|niet uit|meningsverschil|geen besluit|geen keuze|knoop doorhakken|wethouder (beslist|kiest|besluit)",
+     "markt|variant|havenkade|wethouder"
+    ]
+   ]
+  },
+  {
+   "id": "K26",
+   "feit": "De ondernemers (Marktkwartier) willen de markt op het plein houden.",
+   "patronen": [
+    [
+     "ondernemer|marktkwartier|winkeliers",
+     "op het plein|blijven|behouden|niet (weg|verhuizen)|houden|klanten|omzet"
+    ]
+   ]
+  },
+  {
+   "id": "K27",
+   "feit": "Er zijn 212 aanvragen voor groene daken.",
+   "patronen": [
+    [
+     "(?<![0-9.])(212)(?![0-9])"
+    ]
+   ]
+  },
+  {
+   "id": "K28",
+   "feit": "148 aanvragen zijn toegekend.",
+   "patronen": [
+    [
+     "(?<![0-9.])(148|honderdachtenveertig)(?![0-9])"
+    ]
+   ]
+  },
+  {
+   "id": "K29",
+   "feit": "31 aanvragen zijn afgewezen.",
+   "patronen": [
+    [
+     "(?<![0-9.])(31|eenendertig)(?![0-9])",
+     "afgewez|afwijz"
+    ]
+   ]
+  },
+  {
+   "id": "K30",
+   "feit": "Afwijzing meestal door een ontbrekende constructieberekening.",
+   "patronen": [
+    [
+     "constructie"
+    ]
+   ]
+  },
+  {
+   "id": "K31",
+   "feit": "Het subsidieplafond is 350.000 euro.",
+   "patronen": [
+    [
+     "(?<![0-9.])350000(?![0-9])|(?<![0-9.])350 ?(duizend|k\\b)"
+    ]
+   ]
+  },
+  {
+   "id": "K32",
+   "feit": "Er is 287.000 euro toegekend.",
+   "patronen": [
+    [
+     "(?<![0-9.])287000(?![0-9])|(?<![0-9.])287 ?(duizend|k\\b)"
+    ]
+   ]
+  },
+  {
+   "id": "K33",
+   "feit": "Er is nog 63.000 euro beschikbaar.",
+   "patronen": [
+    [
+     "(?<![0-9.])63000(?![0-9])|(?<![0-9.])63 ?(duizend|k\\b)"
+    ]
+   ]
+  },
+  {
+   "id": "K34",
+   "feit": "Woonstichting Thuisgoed mag per complex aanvragen.",
+   "patronen": [
+    [
+     "thuisgoed|corporatie",
+     "complex"
+    ]
+   ]
+  },
+  {
+   "id": "K35",
+   "feit": "Uitbreiding met regentonnen en geveltuinen is alleen voorgesteld, niet besloten.",
+   "patronen": [
+    [
+     "regenton|geveltuin",
+     "voorstel|voorgesteld|stelt voor|idee|suggestie|evaluatie|geen besluit|niet besloten|aan het college"
+    ]
+   ]
+  },
+  {
+   "id": "K36",
+   "feit": "De evaluatie van de regeling is in september.",
+   "patronen": [
+    [
+     "evaluatie",
+     "september"
+    ]
+   ]
+  },
+  {
+   "id": "K37",
+   "feit": "De bewonersbrief gaat naar ongeveer 1.400 adressen.",
+   "patronen": [
+    [
+     "(?<![0-9.])(1400|veertienhonderd)(?![0-9])"
+    ]
+   ]
+  },
+  {
+   "id": "K38",
+   "feit": "Beheer van wadi en bomen kost ongeveer 6.000 euro per jaar.",
+   "patronen": [
+    [
+     "(?<![0-9.])6000(?![0-9])|(?<![0-9.])6 ?(duizend|k\\b)|zesduizend",
+     "beheer|onderhoud|jaar"
+    ]
+   ]
+  },
+  {
+   "id": "K39",
+   "feit": "Het volgende overleg is op 23 maart.",
+   "patronen": [
+    [
+     "volgend",
+     "(?<![0-9.])(23)(?![0-9]) maart"
+    ]
+   ]
+  },
+  {
+   "id": "K40",
+   "feit": "De inloopavond is op 22 april.",
+   "patronen": [
+    [
+     "inloopavond|informatieavond|bewonersavond|inloopbijeenkomst",
+     "(?<![0-9.])(22)(?![0-9]) april"
+    ]
+   ]
+  }
+ ],
+ "besluiten": [
+  {
+   "id": "B1",
+   "besluit": "Het verslag van 23 februari is ongewijzigd vastgesteld.",
+   "patronen": [
+    [
+     "verslag|notulen",
+     "vastgesteld|goedgekeurd|ongewijzigd|akkoord"
+    ]
+   ]
+  },
+  {
+   "id": "B2",
+   "besluit": "Het VO gaat met de kleinere wadi naar het college van 13 april.",
+   "patronen": [
+    [
+     "\\bvo\\b|voorlopig ontwerp|ontwerp",
+     "college|13 april"
+    ]
+   ]
+  },
+  {
+   "id": "B3",
+   "besluit": "Het aanvullend bodemonderzoek wordt uitgevoerd; 18.500 euro uit de post onvoorzien.",
+   "patronen": [
+    [
+     "bodemonderzoek",
+     "onvoorzien|18500|uitgevoerd|uitvoeren|opdracht"
+    ]
+   ]
+  },
+  {
+   "id": "B4",
+   "besluit": "De uitvoering start in januari 2028.",
+   "patronen": [
+    [
+     "uitvoering|werkzaamheden|aanleg|start",
+     "januari( van)? 2028|2028"
+    ]
+   ]
+  },
+  {
+   "id": "B5",
+   "besluit": "Er komt een wachtlijst zodra het subsidieplafond bereikt is.",
+   "patronen": [
+    [
+     "wachtlijst"
+    ]
+   ]
+  },
+  {
+   "id": "B6",
+   "besluit": "De inloopavond is op 22 april in buurthuis De Kade.",
+   "patronen": [
+    [
+     "inloopavond|informatieavond|bewonersavond|inloopbijeenkomst",
+     "22 april|de kade"
+    ]
+   ]
+  }
+ ],
+ "actiepunten": [
+  {
+   "id": "A1",
+   "wat": "Parkeerbalans bijwerken (45 plaatsen) en rondsturen",
+   "eigenaar": "ruben",
+   "termijn": "vrijdag 19 maart",
+   "wat_patronen": [
+    [
+     "parkeerbalans"
+    ]
+   ],
+   "termijn_patroon": "(?<![0-9.])(19)(?![0-9]) maart"
+  },
+  {
+   "id": "A2",
+   "wat": "Overleg met het waterschap over de wadi en de noodoverloop",
+   "eigenaar": "noor",
+   "termijn": "voor het volgende overleg (23 maart)",
+   "wat_patronen": [
+    [
+     "waterschap",
+     "overleg|afstem|wadi|overloop|ontwerp|akkoord|bespre|contact opnemen"
+    ]
+   ],
+   "termijn_patroon": "(?<![0-9.])(23)(?![0-9]) maart|volgend(e)? (overleg|vergadering)"
+  },
+  {
+   "id": "A3",
+   "wat": "Kapvergunning aanvragen voor de twee zieke kastanjes",
+   "eigenaar": "joost",
+   "termijn": "eind maart",
+   "wat_patronen": [
+    [
+     "kapvergunning|omgevingsvergunning|vergunning.{0,30}(aan ?vragen|aangevraagd)|(aan ?vragen|aanvraag).{0,30}vergunning|vergunning.{0,15}kappen"
+    ]
+   ],
+   "termijn_patroon": "(?<![0-9.])(31)(?![0-9]) maart|eind(e)? (van )?(de |deze )?maand|eind(e)? (van )?maart"
+  },
+  {
+   "id": "A4",
+   "wat": "Memo aan wethouder Sanne de Wit over de onttrekking uit de post onvoorzien",
+   "eigenaar": "gerrit",
+   "termijn": "voor 26 maart",
+   "wat_patronen": [
+    [
+     "memo|notitie"
+    ],
+    [
+     "wethouder|de wit",
+     "onvoorzien|onttrekking|dekking"
+    ]
+   ],
+   "termijn_patroon": "(?<![0-9.])(26)(?![0-9]) maart"
+  },
+  {
+   "id": "A5",
+   "wat": "Beide marktvarianten voorleggen aan wethouder Benali",
+   "eigenaar": "ayse",
+   "termijn": "portefeuilleoverleg 25 maart",
+   "wat_patronen": [
+    [
+     "variant|markt",
+     "wethouder|benali|portefeuille|voorleggen|voorgelegd"
+    ]
+   ],
+   "termijn_patroon": "(?<![0-9.])(25)(?![0-9]) maart|portefeuilleoverleg"
+  },
+  {
+   "id": "A6",
+   "wat": "Uitnodiging inloopavond (bewonersbrief) versturen",
+   "eigenaar": "lotte",
+   "termijn": "uiterlijk 1 april",
+   "wat_patronen": [
+    [
+     "uitnodiging|bewonersbrief|brief"
+    ]
+   ],
+   "termijn_patroon": "(?<![0-9.])(1)(?![0-9]) april"
+  },
+  {
+   "id": "A7",
+   "wat": "Wachtlijst inrichten (met Lotte voor de tekst op de website)",
+   "eigenaar": "noor",
+   "termijn": "15 april",
+   "wat_patronen": [
+    [
+     "wachtlijst"
+    ]
+   ],
+   "termijn_patroon": "(?<![0-9.])(15)(?![0-9]) april"
+  }
+ ],
+ "niet_besluit": {
+  "omschrijving": "Uitbreiding van de regeling Groene Daken met regentonnen en geveltuinen (50.000 euro extra): voorgesteld, NIET besloten.",
+  "patroon": "regenton|geveltuin",
+  "ontkenning": "\\b(niet|geen|nog niet|uitgesteld|aangehouden|voorstel\\w*|voorgesteld|stelt voor|suggestie|idee|evaluatie|later|geparkeerd|niets|niks|uit te zoeken|uitgezocht|onderzo\\w*|bespro\\w*|bespreken)\\b"
+ },
+ "correctie": {
+  "omschrijving": "Aantal verdwijnende parkeerplaatsen: eerst 40 genoemd, later gecorrigeerd naar 45.",
+  "context": "parkeerpla|parkeerplek|parkeervak",
+  "oud": "(?<![0-9.])(40|veertig)(?![0-9])",
+  "nieuw": "(?<![0-9.])(45|vijfenveertig)(?![0-9])",
+  "uitzondering": "corrig|rechtgezet|recht gezet|herzien|eerder genoemd|eerder werd|aanvankelijk|in plaats van|abusievelijk|eerst genoemd|eerst werd|noemde eerst|niet 40|niet veertig",
+  "oud_in_transcript": "veertig parkeerplaatsen",
+  "nieuw_in_transcript": "vijfenveertig"
+ },
+ "verhaspeld": [
+  {
+   "fout": "veld lijn",
+   "patroon": "\\bveld lijn\\b",
+   "juist": "Veldlijn"
+  },
+  {
+   "fout": "waddie",
+   "patroon": "\\bwaddie",
+   "juist": "wadi"
+  },
+  {
+   "fout": "rauw bestek",
+   "patroon": "\\brauwe? bestek",
+   "juist": "RAW-bestek"
+  },
+  {
+   "fout": "pee fas",
+   "patroon": "\\bpee ?fas\\b",
+   "juist": "PFAS"
+  },
+  {
+   "fout": "zeedum",
+   "patroon": "\\bzeedum",
+   "juist": "sedum"
+  },
+  {
+   "fout": "mark kwartier",
+   "patroon": "\\bmark ?kwartier",
+   "juist": "Marktkwartier"
+  },
+  {
+   "fout": "thuis goed",
+   "patroon": "\\bthuis goed\\b",
+   "juist": "Thuisgoed"
+  },
+  {
+   "fout": "infiltratie kraten",
+   "patroon": "infiltratie ?kraten",
+   "juist": "infiltratiekratten"
+  },
+  {
+   "fout": "Elam Rani",
+   "patroon": "\\belam ?rani\\b",
+   "juist": "El Amrani"
+  },
+  {
+   "fout": "Aisha",
+   "patroon": "\\baisha\\b",
+   "juist": "Ayse"
+  },
+  {
+   "fout": "ben ali",
+   "patroon": "\\bben ali\\b",
+   "juist": "Benali"
+  }
+ ],
+ "getallen": [
+  {
+   "getal": "1",
+   "vorm": "Eén, opening"
+  },
+  {
+   "getal": "2",
+   "vorm": "twee weken"
+  },
+  {
+   "getal": "3",
+   "vorm": "drie weken"
+  },
+  {
+   "getal": "4",
+   "vorm": "Vier, financiën"
+  },
+  {
+   "getal": "5",
+   "vorm": "vijf over"
+  },
+  {
+   "getal": "6",
+   "vorm": "zes april"
+  },
+  {
+   "getal": "7",
+   "vorm": "Zeven, communicatie"
+  },
+  {
+   "getal": "8",
+   "vorm": "acht punten"
+  },
+  {
+   "getal": "9",
+   "vorm": "negen maart"
+  },
+  {
+   "getal": "10",
+   "vorm": "tien minuten"
+  },
+  {
+   "getal": "11",
+   "vorm": "tot elf uur"
+  },
+  {
+   "getal": "12",
+   "vorm": "twaalf uur"
+  },
+  {
+   "getal": "13",
+   "vorm": "dertien april"
+  },
+  {
+   "getal": "15",
+   "vorm": "vijftien januari"
+  },
+  {
+   "getal": "19",
+   "vorm": "negentien maart"
+  },
+  {
+   "getal": "22",
+   "vorm": "tweeëntwintig april"
+  },
+  {
+   "getal": "23",
+   "vorm": "drieëntwintig februari"
+  },
+  {
+   "getal": "25",
+   "vorm": "vijfentwintig maart"
+  },
+  {
+   "getal": "26",
+   "vorm": "zesentwintig maart"
+  },
+  {
+   "getal": "30",
+   "vorm": "eerder op dertig"
+  },
+  {
+   "getal": "31",
+   "vorm": "eenendertig afgewezen"
+  },
+  {
+   "getal": "33",
+   "vorm": "drieëndertig"
+  },
+  {
+   "getal": "38",
+   "vorm": "achtendertig kramen"
+  },
+  {
+   "getal": "40",
+   "vorm": "veertig parkeerplaatsen"
+  },
+  {
+   "getal": "45",
+   "vorm": "vijfenveertig"
+  },
+  {
+   "getal": "60",
+   "vorm": "zestig, zeventig kilo"
+  },
+  {
+   "getal": "70",
+   "vorm": "zestig, zeventig kilo"
+  },
+  {
+   "getal": "120",
+   "vorm": "honderdtwintig plekken"
+  },
+  {
+   "getal": "148",
+   "vorm": "honderdachtenveertig"
+  },
+  {
+   "getal": "160",
+   "vorm": "honderdzestig"
+  },
+  {
+   "getal": "180",
+   "vorm": "honderdtachtig kuub"
+  },
+  {
+   "getal": "300",
+   "vorm": "driehonderd bezoekers"
+  },
+  {
+   "getal": "1400",
+   "vorm": "veertienhonderd"
+  },
+  {
+   "getal": "2500",
+   "vorm": "tweeduizend vijfhonderd"
+  },
+  {
+   "getal": "6000",
+   "vorm": "zesduizend"
+  },
+  {
+   "getal": "50000",
+   "vorm": "vijftigduizend"
+  },
+  {
+   "getal": "63000",
+   "vorm": "drieënzestigduizend"
+  },
+  {
+   "getal": "90000",
+   "vorm": "negentigduizend"
+  },
+  {
+   "getal": "101500",
+   "vorm": "honderdeenduizend vijfhonderd"
+  },
+  {
+   "getal": "120000",
+   "vorm": "honderdtwintigduizend"
+  },
+  {
+   "getal": "287000",
+   "vorm": "tweehonderdzevenentachtigduizend"
+  },
+  {
+   "getal": "2310000",
+   "vorm": "twee miljoen driehonderdtienduizend"
+  },
+  {
+   "getal": "2400000",
+   "vorm": "twee komma vier miljoen"
+  },
+  {
+   "getal": "19.30",
+   "vorm": "half acht"
+  },
+  {
+   "getal": "19",
+   "vorm": "half acht"
+  },
+  {
+   "getal": "30",
+   "vorm": "half acht"
+  },
+  {
+   "getal": "21",
+   "vorm": "tot negen uur"
+  }
+ ],
+ "agenda_trefwoorden": "opening|mededeling|verslag|ontwerp|\\bvo\\b|financ|aanbested|weekmarkt|markt|groene daken|subsidie|communicatie|inloopavond|rondvraag"
+}

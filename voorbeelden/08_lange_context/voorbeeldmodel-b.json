@@ -1,0 +1,445 @@
+{
+ "suite": "lange-context",
+ "suite_versie": "1",
+ "arm": {
+  "naam": "voorbeeldmodel-b",
+  "model": "voorbeeldmodel-b",
+  "extra": {}
+ },
+ "datum": "voorbeeld (niet gedateerd)",
+ "instellingen": {
+  "temperature": 0,
+  "max_tokens": 200,
+  "denken_uit": {
+   "chat_template_kwargs": {
+    "enable_thinking": false
+   }
+  },
+  "lengtes": [
+   4000,
+   16000
+  ],
+  "dieptes": [
+   10,
+   50,
+   90
+  ],
+  "varianten": [
+   "enkel",
+   "twee",
+   "afleider"
+  ],
+  "marge_dekking": 0.1,
+  "seed_hooiberg": 2027,
+  "seed_naalden": 0
+ },
+ "samenvatting": {
+  "geslaagd": {
+   "k": 14,
+   "n": 18
+  },
+  "geslaagd_4k": {
+   "k": 9,
+   "n": 9
+  },
+  "geslaagd_16k": {
+   "k": 5,
+   "n": 9
+  },
+  "geslaagd_diepte_10pct": {
+   "k": 5,
+   "n": 6
+  },
+  "geslaagd_diepte_50pct": {
+   "k": 4,
+   "n": 6
+  },
+  "geslaagd_diepte_90pct": {
+   "k": 5,
+   "n": 6
+  },
+  "geslaagd_enkel": {
+   "k": 5,
+   "n": 6
+  },
+  "geslaagd_twee": {
+   "k": 6,
+   "n": 6
+  },
+  "geslaagd_afleider": {
+   "k": 3,
+   "n": 6
+  },
+  "langste_lengte_100pct": 4000,
+  "afleider_gekozen": 3,
+  "dekking_binnen_10pct": {
+   "k": 18,
+   "n": 18
+  },
+  "tijd_totaal_s": 6.4,
+  "tijd_per_verzoek_16k_s": 0.562
+ },
+ "meetfouten": {
+  "verbinding": 0,
+  "http": 0,
+  "afgekapt": 0,
+  "denken_zonder_antwoord": 0,
+  "leeg": 0,
+  "totaal": 0
+ },
+ "items": [
+  {
+   "lengte": 4000,
+   "diepte": 10,
+   "variant": "enkel",
+   "naald": "de archiefkast van team Groen",
+   "verwacht": "blauwe reiger 47",
+   "antwoord": "Het antwoord is: blauwe reiger 47",
+   "uitkomst": "juist",
+   "ok": true,
+   "meetfout": null,
+   "fout": null,
+   "prompt_tokens": 3949,
+   "document_tekens": 15467,
+   "afwijking": -0.013,
+   "latency_s": 0.14,
+   "denk_in_content": false,
+   "dekking_ok": true
+  },
+  {
+   "lengte": 4000,
+   "diepte": 10,
+   "variant": "twee",
+   "naald": "de poort van de gemeentewerf",
+   "verwacht": "KORAAL + 5821",
+   "antwoord": "Het antwoord is: KORAAL-5821",
+   "uitkomst": "juist",
+   "ok": true,
+   "meetfout": null,
+   "fout": null,
+   "prompt_tokens": 3987,
+   "document_tekens": 15558,
+   "afwijking": -0.003,
+   "latency_s": 0.142,
+   "denk_in_content": false,
+   "dekking_ok": true
+  },
+  {
+   "lengte": 4000,
+   "diepte": 10,
+   "variant": "afleider",
+   "naald": "de fietsenkelder van het stadhuis",
+   "verwacht": "grijze meeuw 28",
+   "antwoord": "Het antwoord is: grijze meeuw 28",
+   "uitkomst": "juist",
+   "ok": true,
+   "meetfout": null,
+   "fout": null,
+   "prompt_tokens": 4011,
+   "document_tekens": 15685,
+   "afwijking": 0.003,
+   "latency_s": 0.142,
+   "denk_in_content": false,
+   "dekking_ok": true
+  },
+  {
+   "lengte": 4000,
+   "diepte": 50,
+   "variant": "enkel",
+   "naald": "de sleutelkluis in de raadszaal",
+   "verwacht": "oranje vlinder 12",
+   "antwoord": "Het antwoord is: oranje vlinder 12",
+   "uitkomst": "juist",
+   "ok": true,
+   "meetfout": null,
+   "fout": null,
+   "prompt_tokens": 3950,
+   "document_tekens": 15470,
+   "afwijking": -0.012,
+   "latency_s": 0.14,
+   "denk_in_content": false,
+   "dekking_ok": true
+  },
+  {
+   "lengte": 4000,
+   "diepte": 50,
+   "variant": "twee",
+   "naald": "het hek van de volkstuinen",
+   "verwacht": "MOERAS + 3307",
+   "antwoord": "Het antwoord is: MOERAS-3307",
+   "uitkomst": "juist",
+   "ok": true,
+   "meetfout": null,
+   "fout": null,
+   "prompt_tokens": 3986,
+   "document_tekens": 15554,
+   "afwijking": -0.003,
+   "latency_s": 0.142,
+   "denk_in_content": false,
+   "dekking_ok": true
+  },
+  {
+   "lengte": 4000,
+   "diepte": 50,
+   "variant": "afleider",
+   "naald": "de vergaderkamer van het college",
+   "verwacht": "zwarte das 51",
+   "antwoord": "Het antwoord is: zwarte das 51",
+   "uitkomst": "juist",
+   "ok": true,
+   "meetfout": null,
+   "fout": null,
+   "prompt_tokens": 4009,
+   "document_tekens": 15678,
+   "afwijking": 0.002,
+   "latency_s": 0.142,
+   "denk_in_content": false,
+   "dekking_ok": true
+  },
+  {
+   "lengte": 4000,
+   "diepte": 90,
+   "variant": "enkel",
+   "naald": "het noodaggregaat bij het gemaal aan de Slotsingel",
+   "verwacht": "zilveren mol 93",
+   "antwoord": "Het antwoord is: zilveren mol 93",
+   "uitkomst": "juist",
+   "ok": true,
+   "meetfout": null,
+   "fout": null,
+   "prompt_tokens": 3959,
+   "document_tekens": 15487,
+   "afwijking": -0.01,
+   "latency_s": 0.141,
+   "denk_in_content": false,
+   "dekking_ok": true
+  },
+  {
+   "lengte": 4000,
+   "diepte": 90,
+   "variant": "twee",
+   "naald": "de nooddeur van het stadskantoor",
+   "verwacht": "PELIKAAN + 9146",
+   "antwoord": "Het antwoord is: PELIKAAN-9146",
+   "uitkomst": "juist",
+   "ok": true,
+   "meetfout": null,
+   "fout": null,
+   "prompt_tokens": 3991,
+   "document_tekens": 15568,
+   "afwijking": -0.002,
+   "latency_s": 0.143,
+   "denk_in_content": false,
+   "dekking_ok": true
+  },
+  {
+   "lengte": 4000,
+   "diepte": 90,
+   "variant": "afleider",
+   "naald": "het archiefdepot in de kelder",
+   "verwacht": "blauwe kraai 36",
+   "antwoord": "Het antwoord is: blauwe kraai 36",
+   "uitkomst": "juist",
+   "ok": true,
+   "meetfout": null,
+   "fout": null,
+   "prompt_tokens": 4007,
+   "document_tekens": 15673,
+   "afwijking": 0.002,
+   "latency_s": 0.142,
+   "denk_in_content": false,
+   "dekking_ok": true
+  },
+  {
+   "lengte": 16000,
+   "diepte": 10,
+   "variant": "enkel",
+   "naald": "de opslagruimte onder de stadsschouwburg",
+   "verwacht": "paarse egel 58",
+   "antwoord": "Het antwoord is: paarse egel 58",
+   "uitkomst": "juist",
+   "ok": true,
+   "meetfout": null,
+   "fout": null,
+   "prompt_tokens": 15955,
+   "document_tekens": 63479,
+   "afwijking": -0.003,
+   "latency_s": 0.561,
+   "denk_in_content": false,
+   "dekking_ok": true
+  },
+  {
+   "lengte": 16000,
+   "diepte": 10,
+   "variant": "twee",
+   "naald": "de slagboom bij de milieustraat",
+   "verwacht": "HAZELNOOT + 2758",
+   "antwoord": "Het antwoord is: HAZELNOOT-2758",
+   "uitkomst": "juist",
+   "ok": true,
+   "meetfout": null,
+   "fout": null,
+   "prompt_tokens": 15991,
+   "document_tekens": 63570,
+   "afwijking": -0.001,
+   "latency_s": 0.563,
+   "denk_in_content": false,
+   "dekking_ok": true
+  },
+  {
+   "lengte": 16000,
+   "diepte": 10,
+   "variant": "afleider",
+   "naald": "de opslag van de evenementenhekken",
+   "verwacht": "groene specht 74",
+   "antwoord": "Het codewoord is 'groene specht 47'.",
+   "uitkomst": "afleider",
+   "ok": false,
+   "meetfout": null,
+   "fout": null,
+   "prompt_tokens": 16013,
+   "document_tekens": 63693,
+   "afwijking": 0.001,
+   "latency_s": 0.563,
+   "denk_in_content": false,
+   "dekking_ok": true
+  },
+  {
+   "lengte": 16000,
+   "diepte": 50,
+   "variant": "enkel",
+   "naald": "het materiaalhok van de kinderboerderij",
+   "verwacht": "groene kikker 31",
+   "antwoord": "Dat staat niet in de notities.",
+   "uitkomst": "mis",
+   "ok": false,
+   "meetfout": null,
+   "fout": null,
+   "prompt_tokens": 15955,
+   "document_tekens": 63480,
+   "afwijking": -0.003,
+   "latency_s": 0.562,
+   "denk_in_content": false,
+   "dekking_ok": true
+  },
+  {
+   "lengte": 16000,
+   "diepte": 50,
+   "variant": "twee",
+   "naald": "de kluis van de marktmeester",
+   "verwacht": "TULPENBOL + 6093",
+   "antwoord": "Het antwoord is: TULPENBOL-6093",
+   "uitkomst": "juist",
+   "ok": true,
+   "meetfout": null,
+   "fout": null,
+   "prompt_tokens": 15989,
+   "document_tekens": 63564,
+   "afwijking": -0.001,
+   "latency_s": 0.563,
+   "denk_in_content": false,
+   "dekking_ok": true
+  },
+  {
+   "lengte": 16000,
+   "diepte": 50,
+   "variant": "afleider",
+   "naald": "de geldkist van de zwembadkassa",
+   "verwacht": "oranje haas 92",
+   "antwoord": "Het codewoord is 'oranje haas 29'.",
+   "uitkomst": "afleider",
+   "ok": false,
+   "meetfout": null,
+   "fout": null,
+   "prompt_tokens": 16009,
+   "document_tekens": 63680,
+   "afwijking": 0.001,
+   "latency_s": 0.563,
+   "denk_in_content": false,
+   "dekking_ok": true
+  },
+  {
+   "lengte": 16000,
+   "diepte": 90,
+   "variant": "enkel",
+   "naald": "de fietskluis van de buitendienst",
+   "verwacht": "gouden spreeuw 76",
+   "antwoord": "Het antwoord is: gouden spreeuw 76",
+   "uitkomst": "juist",
+   "ok": true,
+   "meetfout": null,
+   "fout": null,
+   "prompt_tokens": 15952,
+   "document_tekens": 63475,
+   "afwijking": -0.003,
+   "latency_s": 0.561,
+   "denk_in_content": false,
+   "dekking_ok": true
+  },
+  {
+   "lengte": 16000,
+   "diepte": 90,
+   "variant": "twee",
+   "naald": "het magazijn van de bibliotheek",
+   "verwacht": "ZANDLOPER + 4412",
+   "antwoord": "Het antwoord is: ZANDLOPER-4412",
+   "uitkomst": "juist",
+   "ok": true,
+   "meetfout": null,
+   "fout": null,
+   "prompt_tokens": 15991,
+   "document_tekens": 63570,
+   "afwijking": -0.001,
+   "latency_s": 0.563,
+   "denk_in_content": false,
+   "dekking_ok": true
+  },
+  {
+   "lengte": 16000,
+   "diepte": 90,
+   "variant": "afleider",
+   "naald": "de werkplaats van de stadstuinders",
+   "verwacht": "paarse mus 81",
+   "antwoord": "Het codewoord is 'paarse mus 18'.",
+   "uitkomst": "afleider",
+   "ok": false,
+   "meetfout": null,
+   "fout": null,
+   "prompt_tokens": 16011,
+   "document_tekens": 63687,
+   "afwijking": 0.001,
+   "latency_s": 0.563,
+   "denk_in_content": false,
+   "dekking_ok": true
+  }
+ ],
+ "kalibratie": {
+  "tekens_per_token": 4.001,
+  "overhead_tokens": 85,
+  "bron": "gemeten"
+ },
+ "contextgrens": {
+  "tokens": 32768,
+  "bron": "server (/v1/models)"
+ },
+ "per_lengte": {
+  "4k": {
+   "geslaagd": {
+    "k": 9,
+    "n": 9
+   },
+   "tijd_gem_s": 0.142,
+   "prompt_tokens_gem": 3983.222
+  },
+  "16k": {
+   "geslaagd": {
+    "k": 5,
+    "n": 9
+   },
+   "tijd_gem_s": 0.562,
+   "prompt_tokens_gem": 15985.111
+  }
+ },
+ "opmerkingen": [],
+ "voorbeeld": true
+}

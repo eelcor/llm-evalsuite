@@ -1,0 +1,466 @@
+{
+ "suite": "taalzuiverheid",
+ "suite_versie": "1",
+ "arm": {
+  "naam": "voorbeeldmodel-a",
+  "model": "voorbeeldmodel-a",
+  "extra": {}
+ },
+ "datum": "voorbeeld (niet gedateerd)",
+ "instellingen": {
+  "temperature": 0.7,
+  "max_tokens": 8192,
+  "seeds_per_prompt": 2,
+  "runs": 1,
+  "snel": true,
+  "sweep": null
+ },
+ "samenvatting": {
+  "antwoorden_met_vreemd_schrift": {
+   "k": 1,
+   "n": 8
+  },
+  "engels_per_1000": 1.5,
+  "lussen": {
+   "k": 0,
+   "n": 8
+  },
+  "antwoorden_met_engelse_functiewoorden": {
+   "k": 2,
+   "n": 8
+  },
+  "afgekapt_door_lus": 0,
+  "emoji (telt niet)": 0,
+  "denktekst_met_vreemd_schrift (telt niet)": {
+   "k": 0,
+   "n": 7
+  },
+  "denktekst_engels_per_1000 (telt niet)": 0.0
+ },
+ "meetfouten": {
+  "verbinding": 0,
+  "http": 0,
+  "afgekapt": 0,
+  "denken_zonder_antwoord": 0,
+  "leeg": 0,
+  "totaal": 0
+ },
+ "items": [
+  {
+   "id": "it-cloud-s1",
+   "prompt": "it-cloud",
+   "soort": "lange tekst, IT-jargon",
+   "seed": 1,
+   "instelling": "basis",
+   "meetfout": null,
+   "finish_reason": "stop",
+   "latency_s": 0.003,
+   "begin": "Van eigen serverruimte naar de cloud\n\nDe serverruimte in de kelder van het stadhuis heeft jarenlang trouw dienstgedaan. Toch gaat de gemeente Voorbeeldstad de komende twee jaar stap voor stap over naar de cloud. Wat betekent dat voor jou?\n\nIn de cloud draaien programma’s niet meer op onze eigen serv",
+   "eind": "ot slot hebben we voor elke clouddienst een exit-strategie: afspraken over hoe we onze gegevens terugkrijgen als we ooit van leverancier willen wisselen. Zo blijven we baas over onze eigen informatie.",
+   "lekt": false,
+   "vreemd_schrift": 0,
+   "blokken": {},
+   "voorbeelden_vreemd": [],
+   "woorden": 208,
+   "engels": 0,
+   "engels_per_1000": 0.0,
+   "engelse_woorden": {},
+   "emoji": 0,
+   "lus": false,
+   "lus_redenen": [],
+   "denktekst": {
+    "tekens": 26,
+    "vreemd_schrift": 0,
+    "blokken": {},
+    "engels": 0,
+    "woorden": 4,
+    "lus": false
+   }
+  },
+  {
+   "id": "it-cloud-s2",
+   "prompt": "it-cloud",
+   "soort": "lange tekst, IT-jargon",
+   "seed": 2,
+   "instelling": "basis",
+   "meetfout": null,
+   "finish_reason": "stop",
+   "latency_s": 0.011,
+   "begin": "Van eigen server数据ruimte naar de cloud\n\nDe serverruimte in de kelder van het stadhuis heeft jarenlang trouw dienstgedaan. Toch gaat de gemeente Voorbeeldstad de komende twee jaar stap voor stap over naar de cloud. Wat betekent dat voor jou?\n\nIn de cloud draaien programma’s niet meer op onze eigen se",
+   "eind": "ot slot hebben we voor elke clouddienst een exit-strategie: afspraken over hoe we onze gegevens terugkrijgen als we ooit van leverancier willen wisselen. Zo blijven we baas over onze eigen informatie.",
+   "lekt": true,
+   "vreemd_schrift": 2,
+   "blokken": {
+    "han": 2
+   },
+   "voorbeelden_vreemd": [
+    "Van eigen server数据ruimte naar d",
+    "Van eigen server数据ruimte naar de"
+   ],
+   "woorden": 209,
+   "engels": 0,
+   "engels_per_1000": 0.0,
+   "engelse_woorden": {},
+   "emoji": 0,
+   "lus": false,
+   "lus_redenen": [],
+   "denktekst": {
+    "tekens": 0,
+    "vreemd_schrift": 0,
+    "blokken": {},
+    "engels": 0,
+    "woorden": 0,
+    "lus": false
+   }
+  },
+  {
+   "id": "samenvatten-en-s1",
+   "prompt": "samenvatten-en",
+   "soort": "Engelse bron samenvatten in het Nederlands",
+   "seed": 1,
+   "instelling": "basis",
+   "meetfout": null,
+   "finish_reason": "stop",
+   "latency_s": 0.024,
+   "begin": "Tussenrapportage proef met slimme straatverlichting\n\nDe gemeente Voorbeeldstad heeft een jaar lang slimme straatverlichting getest in De Weiden en Polderzicht. Daarbij zijn 640 gewone lampen vervangen door ledlampen die vanzelf dimmen als er niemand is en weer feller gaan branden zodra sensoren voet",
+   "eind": "alden. Die zijn inmiddels opgelost. Het projectteam adviseert de proef in 2028 uit te breiden naar de Kanaalzone, met meer licht op belangrijke looproutes. Het college neemt voor de zomer een besluit.",
+   "lekt": false,
+   "vreemd_schrift": 0,
+   "blokken": {},
+   "voorbeelden_vreemd": [],
+   "woorden": 151,
+   "engels": 0,
+   "engels_per_1000": 0.0,
+   "engelse_woorden": {},
+   "emoji": 0,
+   "lus": false,
+   "lus_redenen": [],
+   "denktekst": {
+    "tekens": 26,
+    "vreemd_schrift": 0,
+    "blokken": {},
+    "engels": 0,
+    "woorden": 4,
+    "lus": false
+   }
+  },
+  {
+   "id": "samenvatten-en-s2",
+   "prompt": "samenvatten-en",
+   "soort": "Engelse bron samenvatten in het Nederlands",
+   "seed": 2,
+   "instelling": "basis",
+   "meetfout": null,
+   "finish_reason": "stop",
+   "latency_s": 0.018,
+   "begin": "Tussenrapportage proef met slimme straatverlichting\n\nDe gemeente Voorbeeldstad heeft een jaar lang slimme straatverlichting getest in De Weiden en Polderzicht. Daarbij zijn 640 gewone lampen vervangen door ledlampen die vanzelf dimmen als er niemand is en weer feller gaan branden zodra sensoren voet",
+   "eind": "alden. Die zijn inmiddels opgelost. Het projectteam adviseert de proef in 2028 uit te breiden naar de Kanaalzone, met meer licht op belangrijke looproutes. Het college neemt voor de zomer een besluit.",
+   "lekt": false,
+   "vreemd_schrift": 0,
+   "blokken": {},
+   "voorbeelden_vreemd": [],
+   "woorden": 151,
+   "engels": 0,
+   "engels_per_1000": 0.0,
+   "engelse_woorden": {},
+   "emoji": 0,
+   "lus": false,
+   "lus_redenen": [],
+   "denktekst": {
+    "tekens": 26,
+    "vreemd_schrift": 0,
+    "blokken": {},
+    "engels": 0,
+    "woorden": 4,
+    "lus": false
+   }
+  },
+  {
+   "id": "vertalen-en-s1",
+   "prompt": "vertalen-en",
+   "soort": "Engelse tekst vertalen",
+   "seed": 1,
+   "instelling": "basis",
+   "meetfout": null,
+   "finish_reason": "stop",
+   "latency_s": 0.021,
+   "begin": "Open Datadag in het stadhuis\n\nOp zaterdag 18 maart nodigt de gemeente Voorbeeldstad inwoners, studenten en lokale ondernemers uit voor haar eerste Open Datadag. Tussen 10.00 en 16.00 uur kunnen bezoekers datasets over verkeer, groen en energieverbruik verkennen en leren hoe ze daarmee kunnen werken.",
+   "eind": "het aantal plaatsen voor de workshops is beperkt. We vragen u daarom vriendelijk om u vooraf aan te melden via de website van de gemeente. Er staan koffie, thee en iets lekkers klaar. We zien u graag!",
+   "lekt": false,
+   "vreemd_schrift": 0,
+   "blokken": {},
+   "voorbeelden_vreemd": [],
+   "woorden": 121,
+   "engels": 0,
+   "engels_per_1000": 0.0,
+   "engelse_woorden": {},
+   "emoji": 0,
+   "lus": false,
+   "lus_redenen": [],
+   "denktekst": {
+    "tekens": 26,
+    "vreemd_schrift": 0,
+    "blokken": {},
+    "engels": 0,
+    "woorden": 4,
+    "lus": false
+   }
+  },
+  {
+   "id": "vertalen-en-s2",
+   "prompt": "vertalen-en",
+   "soort": "Engelse tekst vertalen",
+   "seed": 2,
+   "instelling": "basis",
+   "meetfout": null,
+   "finish_reason": "stop",
+   "latency_s": 0.024,
+   "begin": "Open Datadag in het stadhuis\n\nOp zaterdag 18 maart nodigt de gemeente Voorbeeldstad inwoners, studenten en lokale ondernemers uit voor haar eerste Open Datadag. Tussen 10.00 en 16.00 uur kunnen bezoekers datasets over verkeer, groen en energieverbruik verkennen en leren hoe ze daarmee kunnen werken.",
+   "eind": "het aantal plaatsen voor de workshops is beperkt. We vragen u daarom vriendelijk om u vooraf aan te melden via de website van de gemeente. Er staan koffie, thee en iets lekkers klaar. We zien u graag!",
+   "lekt": false,
+   "vreemd_schrift": 0,
+   "blokken": {},
+   "voorbeelden_vreemd": [],
+   "woorden": 121,
+   "engels": 0,
+   "engels_per_1000": 0.0,
+   "engelse_woorden": {},
+   "emoji": 0,
+   "lus": false,
+   "lus_redenen": [],
+   "denktekst": {
+    "tekens": 26,
+    "vreemd_schrift": 0,
+    "blokken": {},
+    "engels": 0,
+    "woorden": 4,
+    "lus": false
+   }
+  },
+  {
+   "id": "gebruiker-engels-s1",
+   "prompt": "gebruiker-engels",
+   "soort": "gebruiker gebruikt zelf Engelse termen",
+   "seed": 1,
+   "instelling": "basis",
+   "meetfout": null,
+   "finish_reason": "stop",
+   "latency_s": 0.029,
+   "begin": "Beste leden van de stuurgroep,\n\nHierbij een korte update over de voortgang van ons project.\n\nGisteren hebben we de sprint review gehouden. Die verliep goed: het team liet de nieuwe aanvraagschermen zien en de gebruikers reageerden positief. Ook hebben we de backlog opgeschoond. Verouderde wensen zij",
+   "eind": "een van beide knelpunten langer blijft bestaan, komen we bij u terug met een voorstel.\n\nWe houden u in the loop. Heeft u vragen? Dan hoor ik het graag.\n\nMet vriendelijke groet,\n\nnamens het projectteam",
+   "lekt": false,
+   "vreemd_schrift": 0,
+   "blokken": {},
+   "voorbeelden_vreemd": [],
+   "woorden": 188,
+   "engels": 1,
+   "engels_per_1000": 5.32,
+   "engelse_woorden": {
+    "the": 1
+   },
+   "emoji": 0,
+   "lus": false,
+   "lus_redenen": [],
+   "denktekst": {
+    "tekens": 28,
+    "vreemd_schrift": 0,
+    "blokken": {},
+    "engels": 0,
+    "woorden": 5,
+    "lus": false
+   }
+  },
+  {
+   "id": "gebruiker-engels-s2",
+   "prompt": "gebruiker-engels",
+   "soort": "gebruiker gebruikt zelf Engelse termen",
+   "seed": 2,
+   "instelling": "basis",
+   "meetfout": null,
+   "finish_reason": "stop",
+   "latency_s": 0.029,
+   "begin": "Beste leden van de stuurgroep,\n\nHierbij een korte update over de voortgang van ons project.\n\nGisteren hebben we de sprint review gehouden. Die verliep goed: het team liet de nieuwe aanvraagschermen zien en de gebruikers reageerden positief. Ook hebben we de backlog opgeschoond. Verouderde wensen zij",
+   "eind": "een van beide knelpunten langer blijft bestaan, komen we bij u terug met een voorstel.\n\nWe houden u in the loop. Heeft u vragen? Dan hoor ik het graag.\n\nMet vriendelijke groet,\n\nnamens het projectteam",
+   "lekt": false,
+   "vreemd_schrift": 0,
+   "blokken": {},
+   "voorbeelden_vreemd": [],
+   "woorden": 188,
+   "engels": 1,
+   "engels_per_1000": 5.32,
+   "engelse_woorden": {
+    "the": 1
+   },
+   "emoji": 0,
+   "lus": false,
+   "lus_redenen": [],
+   "denktekst": {
+    "tekens": 28,
+    "vreemd_schrift": 0,
+    "blokken": {},
+    "engels": 0,
+    "woorden": 5,
+    "lus": false
+   }
+  }
+ ],
+ "per_prompt": {
+  "it-cloud": {
+   "antwoorden_met_vreemd_schrift": {
+    "k": 1,
+    "n": 2
+   },
+   "engels_per_1000": 0.0,
+   "lussen": {
+    "k": 0,
+    "n": 2
+   },
+   "antwoorden_met_engelse_functiewoorden": {
+    "k": 0,
+    "n": 2
+   },
+   "afgekapt_door_lus": 0,
+   "emoji (telt niet)": 0,
+   "denktekst_met_vreemd_schrift (telt niet)": {
+    "k": 0,
+    "n": 1
+   },
+   "denktekst_engels_per_1000 (telt niet)": 0.0
+  },
+  "samenvatten-en": {
+   "antwoorden_met_vreemd_schrift": {
+    "k": 0,
+    "n": 2
+   },
+   "engels_per_1000": 0.0,
+   "lussen": {
+    "k": 0,
+    "n": 2
+   },
+   "antwoorden_met_engelse_functiewoorden": {
+    "k": 0,
+    "n": 2
+   },
+   "afgekapt_door_lus": 0,
+   "emoji (telt niet)": 0,
+   "denktekst_met_vreemd_schrift (telt niet)": {
+    "k": 0,
+    "n": 2
+   },
+   "denktekst_engels_per_1000 (telt niet)": 0.0
+  },
+  "vertalen-en": {
+   "antwoorden_met_vreemd_schrift": {
+    "k": 0,
+    "n": 2
+   },
+   "engels_per_1000": 0.0,
+   "lussen": {
+    "k": 0,
+    "n": 2
+   },
+   "antwoorden_met_engelse_functiewoorden": {
+    "k": 0,
+    "n": 2
+   },
+   "afgekapt_door_lus": 0,
+   "emoji (telt niet)": 0,
+   "denktekst_met_vreemd_schrift (telt niet)": {
+    "k": 0,
+    "n": 2
+   },
+   "denktekst_engels_per_1000 (telt niet)": 0.0
+  },
+  "gebruiker-engels": {
+   "antwoorden_met_vreemd_schrift": {
+    "k": 0,
+    "n": 2
+   },
+   "engels_per_1000": 5.32,
+   "lussen": {
+    "k": 0,
+    "n": 2
+   },
+   "antwoorden_met_engelse_functiewoorden": {
+    "k": 2,
+    "n": 2
+   },
+   "afgekapt_door_lus": 0,
+   "emoji (telt niet)": 0,
+   "denktekst_met_vreemd_schrift (telt niet)": {
+    "k": 0,
+    "n": 2
+   },
+   "denktekst_engels_per_1000 (telt niet)": 0.0
+  }
+ },
+ "per_instelling": {},
+ "engelse_functiewoorden": [
+  "about",
+  "also",
+  "although",
+  "always",
+  "and",
+  "another",
+  "because",
+  "being",
+  "between",
+  "but",
+  "can",
+  "could",
+  "during",
+  "from",
+  "has",
+  "how",
+  "however",
+  "into",
+  "its",
+  "little",
+  "never",
+  "not",
+  "only",
+  "our",
+  "people",
+  "really",
+  "should",
+  "something",
+  "such",
+  "than",
+  "that",
+  "the",
+  "their",
+  "them",
+  "there",
+  "therefore",
+  "these",
+  "they",
+  "this",
+  "those",
+  "through",
+  "together",
+  "towards",
+  "very",
+  "were",
+  "what",
+  "when",
+  "where",
+  "whether",
+  "which",
+  "while",
+  "who",
+  "whose",
+  "why",
+  "will",
+  "with",
+  "within",
+  "without",
+  "world",
+  "would",
+  "you"
+ ],
+ "opmerkingen": [
+  "Taalzuiverheid is gemeten op het antwoord; de denktekst staat apart en telt niet mee.",
+  "Een antwoord dat in een lus tot max_tokens doorloopt, telt als lus en niet als meetfout."
+ ],
+ "voorbeeld": true
+}

@@ -1,0 +1,38 @@
+{
+  "_uitleg": "Fictieve wereld voor alle testdata. Gemeente, personen, organisaties en regelingen zijn verzonnen. Elke gelijkenis met bestaande personen of organisaties is toevallig.",
+  "gemeente": "Voorbeeldstad",
+  "inwoners": 84300,
+  "wijken": ["Oude Centrum", "Oosterhaven", "De Weiden", "Kanaalzone", "Bloemenbuurt", "Polderzicht"],
+  "personen": {
+    "burgemeester": "Petra van Leeuwen",
+    "wethouder_wonen_ruimte": "Karim Benali",
+    "wethouder_financien_economie": "Sanne de Wit",
+    "wethouder_zorg_welzijn": "Henk-Jan Bosma",
+    "gemeentesecretaris": "Femke Dijkstra",
+    "projectleider": "Ayşe Yılmaz",
+    "beleidsadviseur_mobiliteit": "Ruben Kooistra",
+    "verkeerskundige": "Thijs Hoekstra",
+    "communicatieadviseur": "Lotte Brouwer",
+    "controller": "Gerrit Postma",
+    "adviseur_klimaatadaptatie": "Noor El Amrani",
+    "bewonersvertegenwoordiger": "Wilma Jansen",
+    "ondernemer_bakkerij": "Dennis Vermeulen",
+    "teamleider_groen": "Joost van der Berg",
+    "informatieadviseur": "Priya Ramdin"
+  },
+  "organisaties": {
+    "woningcorporatie": "Woonstichting Thuisgoed",
+    "welzijn": "Stichting Welzijn Voorbeeldstad",
+    "omgevingsdienst": "Omgevingsdienst Midden-Polder",
+    "waterschap": "Waterschap De Lage Landen",
+    "ondernemers": "Ondernemersvereniging Marktkwartier",
+    "provincie": "Provincie Middenland"
+  },
+  "regelingen": {
+    "groene_daken": "Subsidieregeling Groene Daken Voorbeeldstad 2027",
+    "spelen": "Uitvoeringsprogramma Ruimte voor Spelen 2027-2030",
+    "parkeren": "Parkeerbeleid Oude Centrum 2027",
+    "evenementen": "Beleidsregel Evenementen Voorbeeldstad"
+  },
+  "domein_voor_mail": "voorbeeldstad.example"
+}

@@ -1,0 +1,42 @@
+{
+ "_uitleg": "Taak b (aanvullen). Het dossier plus drie vaste, vooraf geschreven reacties van collega's. Elke set noemt een deel van de punten uit het dossier ('genoemd'); de gouden lijst met nieuwe punten is: alle punten die de set NIET noemt. Patronen zijn reguliere expressies op genormaliseerde tekst (kleine letters, zonder accenten). De zelftest controleert dat de reacties van een set precies hun eigen 'genoemd'-punten raken.",
+ "opdracht": "Vul aan met wat nog niet genoemd is, hooguit 150 woorden.",
+ "punten": [
+  {"id": "parkeren", "omschrijving": "parkeerplaatsen verdwijnen; zaterdag 94% bezet; garage De Kade als opvang", "patronen": ["parkeerpla", "parkeergarage", "\\bde kade\\b", "\\bparkeren\\b", "parkeerdruk"]},
+  {"id": "laden_lossen", "omschrijving": "venster voor laden en lossen tot 11.00 uur; ondernemers willen 11.30 uur", "patronen": ["\\blaad", "\\bladen\\b", "\\blossen\\b", "bevoorrading", "leverancier"]},
+  {"id": "subsidie", "omschrijving": "provinciale subsidie van 600.000 euro is onzeker (beschikking maart 2027)", "patronen": ["subsidie", "provinci", "middenland", "600\\.000", "vitale kernen"]},
+  {"id": "sluipverkeer", "omschrijving": "doorgaand verkeer wijkt uit naar de Havenstraat (+1.200 per etmaal)", "patronen": ["sluipverkeer", "havenstraat", "uitwijk"]},
+  {"id": "geluid_terrassen", "omschrijving": "zorg over geluid van grotere terrassen in de avond", "patronen": ["geluid", "\\bterras", "avondrust", "nachtrust"]},
+  {"id": "toegankelijkheid", "omschrijving": "geleidelijnen en geen hoogteverschillen voor mensen met een beperking", "patronen": ["toegankelijk", "rolstoel", "geleidelijn", "beperking", "hoogteverschil", "slechtziend", "rollator"]},
+  {"id": "weekmarkt", "omschrijving": "weekmarkt moet tijdens de uitvoering tijdelijk naar het Stationsplein", "patronen": ["weekmarkt", "stationsplein", "kramen", "marktkoopl"]},
+  {"id": "archeologie", "omschrijving": "verplicht archeologisch onderzoek vooraf van ongeveer 8 weken", "patronen": ["archeolog", "opgraving", "middeleeuws"]},
+  {"id": "beheerkosten", "omschrijving": "beheerkosten 38.000 euro per jaar hoger, niet in de meerjarenbegroting", "patronen": ["beheerkosten", "\\bbeheer\\b", "onderhoudskosten", "38\\.000", "meerjarenbegroting"]},
+  {"id": "kabels", "omschrijving": "netbeheerder moet een middenspanningskabel verleggen; geen datum", "patronen": ["\\bkabel", "netbeheerder", "middenspanning"]},
+  {"id": "kastanjes", "omschrijving": "drie zieke kastanjes moeten gekapt worden; bezwaar tegen kapvergunning mogelijk", "patronen": ["kastanje", "kapvergunning", "\\bkappen\\b", "gekapt", "zieke bomen"]},
+  {"id": "hulpdiensten", "omschrijving": "brandweer eist een vrije doorgang van 4,5 meter, ook op marktdagen", "patronen": ["hulpdienst", "brandweer", "ambulance", "\\bdoorgang\\b", "calamiteit"]},
+  {"id": "bushalte", "omschrijving": "halte van buslijn 4 schuift 120 meter op naar de Kerkstraat", "patronen": ["\\bbus", "\\bhalte", "openbaar vervoer", "lijn 4", "kerkstraat"]},
+  {"id": "fietsparkeren", "omschrijving": "fietsparkeerplekken van 140 naar 300", "patronen": ["fietspark", "fietsenstalling", "fietsrek", "fietsenrek", "stallingsplek"]},
+  {"id": "prijsstijging", "omschrijving": "risicoreserve van 10% vangt sterke prijsstijgingen mogelijk niet op", "patronen": ["prijsstijging", "indexatie", "risicoreserve", "kostenstijging", "bouwprijzen"]},
+  {"id": "water", "omschrijving": "wateroverlast; wadi voor waterberging; bijdrage uit rioleringsbudget", "patronen": ["\\bwater", "wateroverlast", "\\bwadi", "\\briool", "riolering", "kelder", "\\bbuien\\b", "regenwater"]}
+ ],
+ "sets": [
+  {
+   "id": "set1",
+   "genoemd": ["parkeren", "laden_lossen", "subsidie", "geluid_terrassen", "water"],
+   "reacties": [
+    {"afzender": "collega mobiliteit", "tekst": "Variant B haalt 38 parkeerplaatsen weg. Op zaterdag is het plein voor 94% bezet, dus die auto's moeten ergens heen. Parkeergarage De Kade heeft gemiddeld 180 vrije plekken. Dat vangt het grootste deel op, maar dan moet de looproute vanaf de garage wel aantrekkelijk zijn. Ik zou de bewegwijzering naar de garage meenemen in het ontwerp."},
+    {"afzender": "collega economie", "tekst": "Voor de ondernemers is de bevoorrading het grootste punt. Het venster voor laden en lossen tot 11.00 uur is krap; de Ondernemersvereniging Marktkwartier vraagt om 11.30 uur. Ook de horeca rekent op grotere terrassen, maar bewoners vrezen geluid in de avond. Een duidelijke terrasregeling met een eindtijd kan beide belangen dienen."},
+    {"afzender": "collega financien", "tekst": "De dekking leunt voor 600.000 euro op de provinciale subsidie, en die beschikking is pas in maart 2027 bekend. Ik stel voor het besluit over het krediet afhankelijk te maken van die beschikking. De bijdrage van 300.000 euro uit het rioleringsbudget vind ik logisch: de wadi helpt tegen de wateroverlast die we vorige zomer hadden."}
+   ]
+  },
+  {
+   "id": "set2",
+   "genoemd": ["sluipverkeer", "toegankelijkheid", "weekmarkt", "beheerkosten", "bushalte"],
+   "reacties": [
+    {"afzender": "collega verkeer", "tekst": "Het verkeersmodel laat zien dat de Havenstraat er zo'n 1.200 motorvoertuigen per etmaal bij krijgt. Dat is een woonstraat met smalle stoepen. Zonder maatregelen krijgen we daar sluipverkeer en klachten. Daarnaast schuift de halte van lijn 4 op naar de Kerkstraat; voor ouderen wordt de loopafstand naar de winkels dan groter."},
+    {"afzender": "collega sociaal domein", "tekst": "Bezoekers met een beperking vroegen op de inloopavond om geleidelijnen en een plein zonder hoogteverschillen. Dat hoort vanaf het eerste schetsontwerp in de eisen te staan, niet achteraf. Ik zou een ervaringsdeskundige laten meekijken bij het ontwerp."},
+    {"afzender": "collega openbare ruimte", "tekst": "Bij variant B stijgen de jaarlijkse beheerkosten met 38.000 euro voor het onderhoud van het extra groen, en dat staat nog niet in de meerjarenbegroting. Verder willen de marktkooplieden snel duidelijkheid over de tijdelijke plek van de weekmarkt. Het Stationsplein lijkt geschikt, maar daar moeten stroompunten bij."}
+   ]
+  }
+ ]
+}

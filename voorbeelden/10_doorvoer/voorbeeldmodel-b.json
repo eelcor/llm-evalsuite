@@ -1,0 +1,446 @@
+{
+ "suite": "doorvoer",
+ "suite_versie": "1",
+ "arm": {
+  "naam": "voorbeeldmodel-b",
+  "model": "voorbeeldmodel-b",
+  "extra": {}
+ },
+ "datum": "voorbeeld (niet gedateerd)",
+ "instellingen": {
+  "temperature": 0.7,
+  "max_tokens": 400,
+  "stream": true,
+  "ignore_eos": false,
+  "niveaus": [
+   1,
+   4
+  ],
+  "max_gelijktijdig": 32,
+  "runs_per_niveau": 2,
+  "golven": 1,
+  "min_verzoeken": 2,
+  "opwarmen": 1,
+  "prompts": 18,
+  "prefill_lengtes": [
+   2000
+  ],
+  "onderdelen": [
+   "decode",
+   "prefill",
+   "verdringing",
+   "stress"
+  ]
+ },
+ "samenvatting": {
+  "doorvoer_c1_tok_s": 321.65,
+  "doorvoer_c4_tok_s": 829.05,
+  "ttft_p50_alleen_c1_s": 0.253,
+  "decode_per_verzoek_alleen_c1_tok_s": 405.95,
+  "ttft_p50_onder_last_c4_s": 0.313,
+  "decode_per_verzoek_onder_last_c4_tok_s": 346.2,
+  "prefill_2k_tok_s": 3486.4,
+  "cv_doorvoer_c1": 0.0,
+  "cv_doorvoer_c4": 0.065,
+  "max_tokens_gehaald": {
+   "k": 10,
+   "n": 12
+  },
+  "kv_piek_pct": 22.0,
+  "wachtend_piek": 0.0,
+  "decode_tijdens_prefill_verhouding": 0.054,
+  "stress_afgebroken_bij_c": 6,
+  "meetfouten": 0
+ },
+ "meetfouten": {
+  "verbinding": 0,
+  "http": 0,
+  "afgekapt": 0,
+  "denken_zonder_antwoord": 0,
+  "leeg": 0,
+  "totaal": 0
+ },
+ "items": [
+  {
+   "ttft_s": 0.253,
+   "latency_s": 1.244,
+   "completion_tokens": 400,
+   "tokens_geschat": false,
+   "decode_tok_s": 405.8,
+   "max_gehaald": true,
+   "finish_reason": "length",
+   "meetfout": null,
+   "http_status": null,
+   "fout": null,
+   "prompt": "afval-uitleg",
+   "soort": "decode",
+   "niveau": 1,
+   "run": 1
+  },
+  {
+   "ttft_s": 0.252,
+   "latency_s": 1.242,
+   "completion_tokens": 400,
+   "tokens_geschat": false,
+   "decode_tok_s": 406.1,
+   "max_gehaald": true,
+   "finish_reason": "length",
+   "meetfout": null,
+   "http_status": null,
+   "fout": null,
+   "prompt": "verhaal-bibliotheek",
+   "soort": "decode",
+   "niveau": 1,
+   "run": 1
+  },
+  {
+   "ttft_s": 0.252,
+   "latency_s": 1.243,
+   "completion_tokens": 400,
+   "tokens_geschat": false,
+   "decode_tok_s": 405.8,
+   "max_gehaald": true,
+   "finish_reason": "length",
+   "meetfout": null,
+   "http_status": null,
+   "fout": null,
+   "prompt": "brief-riolering",
+   "soort": "decode",
+   "niveau": 1,
+   "run": 2
+  },
+  {
+   "ttft_s": 0.253,
+   "latency_s": 1.243,
+   "completion_tokens": 400,
+   "tokens_geschat": false,
+   "decode_tok_s": 406.3,
+   "max_gehaald": true,
+   "finish_reason": "length",
+   "meetfout": null,
+   "http_status": null,
+   "fout": null,
+   "prompt": "notitie-autoluw",
+   "soort": "decode",
+   "niveau": 1,
+   "run": 2
+  },
+  {
+   "ttft_s": 0.255,
+   "latency_s": 1.248,
+   "completion_tokens": 400,
+   "tokens_geschat": false,
+   "decode_tok_s": 405.1,
+   "max_gehaald": true,
+   "finish_reason": "length",
+   "meetfout": null,
+   "http_status": null,
+   "fout": null,
+   "prompt": "afval-uitleg",
+   "soort": "decode",
+   "niveau": 4,
+   "run": 1
+  },
+  {
+   "ttft_s": 0.285,
+   "latency_s": 0.657,
+   "completion_tokens": 133,
+   "tokens_geschat": false,
+   "decode_tok_s": 363.2,
+   "max_gehaald": false,
+   "finish_reason": "stop",
+   "meetfout": null,
+   "http_status": null,
+   "fout": null,
+   "prompt": "verhaal-bibliotheek",
+   "soort": "decode",
+   "niveau": 4,
+   "run": 1
+  },
+  {
+   "ttft_s": 0.315,
+   "latency_s": 1.536,
+   "completion_tokens": 400,
+   "tokens_geschat": false,
+   "decode_tok_s": 329.2,
+   "max_gehaald": true,
+   "finish_reason": "length",
+   "meetfout": null,
+   "http_status": null,
+   "fout": null,
+   "prompt": "brief-riolering",
+   "soort": "decode",
+   "niveau": 4,
+   "run": 1
+  },
+  {
+   "ttft_s": 0.343,
+   "latency_s": 1.678,
+   "completion_tokens": 400,
+   "tokens_geschat": false,
+   "decode_tok_s": 301.1,
+   "max_gehaald": true,
+   "finish_reason": "length",
+   "meetfout": null,
+   "http_status": null,
+   "fout": null,
+   "prompt": "notitie-autoluw",
+   "soort": "decode",
+   "niveau": 4,
+   "run": 1
+  },
+  {
+   "ttft_s": 0.253,
+   "latency_s": 1.245,
+   "completion_tokens": 400,
+   "tokens_geschat": false,
+   "decode_tok_s": 405.5,
+   "max_gehaald": true,
+   "finish_reason": "length",
+   "meetfout": null,
+   "http_status": null,
+   "fout": null,
+   "prompt": "faq-parkeren",
+   "soort": "decode",
+   "niveau": 4,
+   "run": 2
+  },
+  {
+   "ttft_s": 0.283,
+   "latency_s": 1.39,
+   "completion_tokens": 400,
+   "tokens_geschat": false,
+   "decode_tok_s": 363.5,
+   "max_gehaald": true,
+   "finish_reason": "length",
+   "meetfout": null,
+   "http_status": null,
+   "fout": null,
+   "prompt": "les-regenwater",
+   "soort": "decode",
+   "niveau": 4,
+   "run": 2
+  },
+  {
+   "ttft_s": 0.313,
+   "latency_s": 1.534,
+   "completion_tokens": 400,
+   "tokens_geschat": false,
+   "decode_tok_s": 329.2,
+   "max_gehaald": true,
+   "finish_reason": "length",
+   "meetfout": null,
+   "http_status": null,
+   "fout": null,
+   "prompt": "code-meldingen",
+   "soort": "decode",
+   "niveau": 4,
+   "run": 2
+  },
+  {
+   "ttft_s": 0.343,
+   "latency_s": 0.792,
+   "completion_tokens": 133,
+   "tokens_geschat": false,
+   "decode_tok_s": 301.1,
+   "max_gehaald": false,
+   "finish_reason": "stop",
+   "meetfout": null,
+   "http_status": null,
+   "fout": null,
+   "prompt": "vertaling-uitleg",
+   "soort": "decode",
+   "niveau": 4,
+   "run": 2
+  },
+  {
+   "soort": "prefill",
+   "doel_tokens": 2000,
+   "run": 1,
+   "prompt_tokens": 2054,
+   "ttft_s": 0.589,
+   "prefill_tok_s": 3487.3,
+   "geldig": true,
+   "meetfout": null,
+   "fout": null
+  },
+  {
+   "soort": "prefill",
+   "doel_tokens": 2000,
+   "run": 2,
+   "prompt_tokens": 2039,
+   "ttft_s": 0.585,
+   "prefill_tok_s": 3485.5,
+   "geldig": true,
+   "meetfout": null,
+   "fout": null
+  }
+ ],
+ "niveaus": [
+  {
+   "niveau": 1,
+   "verzoeken_per_run": 2,
+   "runs": [
+    {
+     "run": 1,
+     "wandtijd_s": 2.487,
+     "tokens": 800,
+     "doorvoer_tok_s": 321.6
+    },
+    {
+     "run": 2,
+     "wandtijd_s": 2.487,
+     "tokens": 800,
+     "doorvoer_tok_s": 321.7
+    }
+   ],
+   "doorvoer_gem_tok_s": 321.65,
+   "doorvoer_cv": 0.0,
+   "decode_per_verzoek_mediaan_tok_s": 405.95,
+   "ttft_p50_s": 0.253,
+   "ttft_p95_s": 0.253,
+   "max_tokens_gehaald": {
+    "k": 4,
+    "n": 4
+   },
+   "meetfouten": 0
+  },
+  {
+   "niveau": 4,
+   "verzoeken_per_run": 4,
+   "runs": [
+    {
+     "run": 1,
+     "wandtijd_s": 1.685,
+     "tokens": 1333,
+     "doorvoer_tok_s": 791.0
+    },
+    {
+     "run": 2,
+     "wandtijd_s": 1.537,
+     "tokens": 1333,
+     "doorvoer_tok_s": 867.1
+    }
+   ],
+   "doorvoer_gem_tok_s": 829.05,
+   "doorvoer_cv": 0.065,
+   "decode_per_verzoek_mediaan_tok_s": 346.2,
+   "ttft_p50_s": 0.313,
+   "ttft_p95_s": 0.343,
+   "max_tokens_gehaald": {
+    "k": 6,
+    "n": 8
+   },
+   "meetfouten": 0
+  }
+ ],
+ "opwarmen": {
+  "verzoeken": 1,
+  "metingen": [
+   {
+    "ttft_s": 2.252,
+    "latency_s": 2.334,
+    "fout": null
+   }
+  ],
+  "eerste_ttft_s": 2.252,
+  "laatste_ttft_s": 2.252
+ },
+ "prefill": {
+  "kalibratie": {
+   "tekens_per_token": 4.0,
+   "overhead_tokens": 0,
+   "bron": "gemeten"
+  },
+  "lengtes": [
+   {
+    "doel_tokens": 2000,
+    "status": "geldig",
+    "prefill_gem_tok_s": 3486.4,
+    "prefill_cv": 0.0,
+    "geldig": {
+     "k": 2,
+     "n": 2
+    },
+    "ttft_gem_s": 0.587
+   }
+  ]
+ },
+ "verdringing": {
+  "venster_s": 0.579,
+  "venster_ervoor_s": 0.579,
+  "tokens_ervoor": 443.3,
+  "tokens_tijdens": 24.0,
+  "tok_s_ervoor": 765.7,
+  "tok_s_tijdens": 41.4,
+  "verhouding": 0.054,
+  "venster_gedekt": true,
+  "mediaan_tussentijd_ms": 8.0,
+  "langste_gat_ms": 150.3,
+  "gelukt": true,
+  "stromen": 2,
+  "max_tokens_stroom": 1327,
+  "prefill_tokens": 2020,
+  "wacht_voor_prefill_s": 1.25
+ },
+ "kv": {
+  "status": "gevonden",
+  "kv_metriek": "vllm:kv_cache_usage_perc",
+  "wachtend_metriek": "vllm:num_requests_waiting",
+  "metingen": 7,
+  "piek_ruw": 0.22
+ },
+ "stress": {
+  "fasen": [
+   {
+    "gelijktijdig": 1,
+    "verzoeken": 2,
+    "fouten": 0,
+    "foutpercentage": 0.0,
+    "latency_p50_s": 1.242,
+    "latency_p95_s": 1.243,
+    "doorvoer_tok_s": 321.8,
+    "voorbeeldfout": null
+   },
+   {
+    "gelijktijdig": 2,
+    "verzoeken": 4,
+    "fouten": 0,
+    "foutpercentage": 0.0,
+    "latency_p50_s": 1.386,
+    "latency_p95_s": 1.388,
+    "doorvoer_tok_s": 506.6,
+    "voorbeeldfout": null
+   },
+   {
+    "gelijktijdig": 4,
+    "verzoeken": 7,
+    "fouten": 0,
+    "foutpercentage": 0.0,
+    "latency_p50_s": 1.535,
+    "latency_p95_s": 1.678,
+    "doorvoer_tok_s": 825.3,
+    "voorbeeldfout": null
+   },
+   {
+    "gelijktijdig": 6,
+    "verzoeken": 6,
+    "fouten": 1,
+    "foutpercentage": 16.7,
+    "latency_p50_s": 1.388,
+    "latency_p95_s": 1.833,
+    "doorvoer_tok_s": 943.1,
+    "voorbeeldfout": "HTTP 500: {\"error\": {\"message\": \"server overbelast\"}}",
+    "afgebroken": "serverfout (HTTP 5xx of verbroken verbinding)"
+   }
+  ],
+  "afgebroken_bij_c": 6,
+  "reden": "serverfout (HTTP 5xx of verbroken verbinding)",
+  "hoogste_fase_zonder_problemen": 4,
+  "server_reageert_na_afloop": true
+ },
+ "opmerkingen": [
+  "Stresstest afgebroken bij 6 gelijktijdige verzoeken: serverfout (HTTP 5xx of verbroken verbinding)."
+ ],
+ "voorbeeld": true
+}

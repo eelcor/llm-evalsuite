@@ -1,0 +1,26 @@
+{
+  "_uitleg": "Kopieer naar config.lokaal.json (staat in .gitignore). Zet sleutels in env-variabelen; 'sleutel_env' is de NAAM van die variabele, niet de sleutel zelf.",
+  "armen": {
+    "model-a": {
+      "base_url": "http://localhost:8000/v1",
+      "model": "naam-van-model-a",
+      "sleutel_env": "EVAL_SLEUTEL_A",
+      "extra": {},
+      "timeout_s": 900
+    },
+    "model-b": {
+      "base_url": "http://localhost:8001/v1",
+      "model": "naam-van-model-b",
+      "sleutel_env": "EVAL_SLEUTEL_B",
+      "extra": {"chat_template_kwargs": {"enable_thinking": false}}
+    }
+  },
+  "beoordelaar": {
+    "base_url": "http://localhost:8002/v1",
+    "model": "naam-van-beoordelaarsmodel",
+    "sleutel_env": "EVAL_SLEUTEL_BEOORDELAAR"
+  },
+  "instellingen": {
+    "opties": {"sandbox_image": "python:3.11-slim"}
+  }
+}

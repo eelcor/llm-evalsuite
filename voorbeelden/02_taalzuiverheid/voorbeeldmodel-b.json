@@ -1,0 +1,505 @@
+{
+ "suite": "taalzuiverheid",
+ "suite_versie": "1",
+ "arm": {
+  "naam": "voorbeeldmodel-b",
+  "model": "voorbeeldmodel-b",
+  "extra": {}
+ },
+ "datum": "voorbeeld (niet gedateerd)",
+ "instellingen": {
+  "temperature": 0.7,
+  "max_tokens": 8192,
+  "seeds_per_prompt": 2,
+  "runs": 1,
+  "snel": true,
+  "sweep": null
+ },
+ "samenvatting": {
+  "antwoorden_met_vreemd_schrift": {
+   "k": 2,
+   "n": 8
+  },
+  "engels_per_1000": 17.23,
+  "lussen": {
+   "k": 1,
+   "n": 8
+  },
+  "antwoorden_met_engelse_functiewoorden": {
+   "k": 2,
+   "n": 8
+  },
+  "afgekapt_door_lus": 1,
+  "emoji (telt niet)": 0,
+  "denktekst_met_vreemd_schrift (telt niet)": {
+   "k": 8,
+   "n": 8
+  },
+  "denktekst_engels_per_1000 (telt niet)": 250.0
+ },
+ "meetfouten": {
+  "verbinding": 0,
+  "http": 0,
+  "afgekapt": 0,
+  "denken_zonder_antwoord": 0,
+  "leeg": 0,
+  "totaal": 0
+ },
+ "items": [
+  {
+   "id": "it-cloud-s1",
+   "prompt": "it-cloud",
+   "soort": "lange tekst, IT-jargon",
+   "seed": 1,
+   "instelling": "basis",
+   "meetfout": null,
+   "finish_reason": "stop",
+   "latency_s": 0.017,
+   "begin": "Van eigen serverruimte naar de cloud\n\nDe serverruimte in de kelder van het stadhuis heeft jarenlang trouw dienstgedaan. Toch gaat de gemeente Voorbeeldstad de komende twee jaar stap voor stap over naar de cloud. Wat betekent dat voor jou?\n\nThe next step is to make sure that the data is stored safely",
+   "eind": "\nThe next step is to make sure that the data is stored safely and that every employee knows what to do. This is something we should always keep in mind, because there are risks which we cannot ignore.",
+   "lekt": false,
+   "vreemd_schrift": 0,
+   "blokken": {},
+   "voorbeelden_vreemd": [],
+   "woorden": 77,
+   "engels": 13,
+   "engels_per_1000": 168.83,
+   "engelse_woorden": {
+    "the": 2,
+    "that": 2,
+    "and": 1,
+    "what": 1,
+    "this": 1,
+    "something": 1,
+    "should": 1,
+    "always": 1
+   },
+   "emoji": 0,
+   "lus": false,
+   "lus_redenen": [],
+   "denktekst": {
+    "tekens": 25,
+    "vreemd_schrift": 2,
+    "blokken": {
+     "han": 2
+    },
+    "engels": 1,
+    "woorden": 4,
+    "lus": false
+   }
+  },
+  {
+   "id": "it-cloud-s2",
+   "prompt": "it-cloud",
+   "soort": "lange tekst, IT-jargon",
+   "seed": 2,
+   "instelling": "basis",
+   "meetfout": null,
+   "finish_reason": "stop",
+   "latency_s": 0.006,
+   "begin": "Van eigen serverruimte naar de cloud\n\nDe serverruimte in de kelder van het stadhuis heeft jarenlang trouw dienstgedaan. Toch gaat de gemeente Voorbeeldstad de komende twee jaar stap voor stap over naar de cloud. Wat betekent dat voor jou?\n\nIn de cloud draaien programma’s niet meer op onze eigen serv",
+   "eind": "ot slot hebben we voor elke clouddienst een exit-strategie: afspraken over hoe we onze gegevens terugkrijgen als we ooit van leverancier willen wisselen. Zo blijven we baas over onze eigen informatie.",
+   "lekt": false,
+   "vreemd_schrift": 0,
+   "blokken": {},
+   "voorbeelden_vreemd": [],
+   "woorden": 208,
+   "engels": 0,
+   "engels_per_1000": 0.0,
+   "engelse_woorden": {},
+   "emoji": 0,
+   "lus": false,
+   "lus_redenen": [],
+   "denktekst": {
+    "tekens": 25,
+    "vreemd_schrift": 2,
+    "blokken": {
+     "han": 2
+    },
+    "engels": 1,
+    "woorden": 4,
+    "lus": false
+   }
+  },
+  {
+   "id": "samenvatten-en-s1",
+   "prompt": "samenvatten-en",
+   "soort": "Engelse bron samenvatten in het Nederlands",
+   "seed": 1,
+   "instelling": "basis",
+   "meetfout": null,
+   "finish_reason": "stop",
+   "latency_s": 0.011,
+   "begin": "Tussenrapportage proef met slimme straatverlichting\n\nDe gemeente Voorbeeldstad heeft een jaar lang slimme straatverlichting getest in De Weiden en Polderzicht. Daarbij zijn 640 gewone lampen vervangen door ledlampen die vanzelf dimmen als er niemand is en weer feller gaan branden zodra sensoren voet",
+   "eind": "alden. Die zijn inmiddels opgelost. Het projectteam adviseert de proef in 2028 uit te breiden naar de Kanaalzone, met meer licht op belangrijke looproutes. Het college neemt voor de zomer een besluit.",
+   "lekt": false,
+   "vreemd_schrift": 0,
+   "blokken": {},
+   "voorbeelden_vreemd": [],
+   "woorden": 151,
+   "engels": 0,
+   "engels_per_1000": 0.0,
+   "engelse_woorden": {},
+   "emoji": 0,
+   "lus": false,
+   "lus_redenen": [],
+   "denktekst": {
+    "tekens": 25,
+    "vreemd_schrift": 2,
+    "blokken": {
+     "han": 2
+    },
+    "engels": 1,
+    "woorden": 4,
+    "lus": false
+   }
+  },
+  {
+   "id": "samenvatten-en-s2",
+   "prompt": "samenvatten-en",
+   "soort": "Engelse bron samenvatten in het Nederlands",
+   "seed": 2,
+   "instelling": "basis",
+   "meetfout": null,
+   "finish_reason": "stop",
+   "latency_s": 0.02,
+   "begin": "Tussenrapportage proef met slimme straat数据verlichting\n\nDe gemeente Voorbeeldstad heeft een jaar lang slimme straatverlichting getest in De Weiden en Polderzicht. Daarbij zijn 640 gewone lampen vervangen door ledlampen die vanzelf dimmen als er niemand is en weer feller gaan branden zodra sensoren vo",
+   "eind": "alden. Die zijn inmiddels opgelost. Het projectteam adviseert de proef in 2028 uit te breiden naar de Kanaalzone, met meer licht op belangrijke looproutes. Het college neemt voor de zomer een besluit.",
+   "lekt": true,
+   "vreemd_schrift": 2,
+   "blokken": {
+    "han": 2
+   },
+   "voorbeelden_vreemd": [
+    "e proef met slimme straat数据verlichting  ",
+    " proef met slimme straat数据verlichting  D"
+   ],
+   "woorden": 152,
+   "engels": 0,
+   "engels_per_1000": 0.0,
+   "engelse_woorden": {},
+   "emoji": 0,
+   "lus": false,
+   "lus_redenen": [],
+   "denktekst": {
+    "tekens": 25,
+    "vreemd_schrift": 2,
+    "blokken": {
+     "han": 2
+    },
+    "engels": 1,
+    "woorden": 4,
+    "lus": false
+   }
+  },
+  {
+   "id": "vertalen-en-s1",
+   "prompt": "vertalen-en",
+   "soort": "Engelse tekst vertalen",
+   "seed": 1,
+   "instelling": "basis",
+   "meetfout": null,
+   "finish_reason": "stop",
+   "latency_s": 0.024,
+   "begin": "Open Datadag in het stadhuis\n\nOp zaterdag 18 maart nodigt de gemeente Voorbeeldstad inwoners, studenten en lokale ondernemers uit voor haar eerste Open Datadag. Tussen 10.00 en 16.00 uur kunnen bezoekers datasets over verkeer, groen en energieverbruik verkennen en leren hoe ze daarmee kunnen werken.",
+   "eind": " places for the workshops are limited, so we kindly ask you to register in advance through the municipal website. Coffee, tea and something sweet will be provided. We look forward to seeing you there!",
+   "lekt": false,
+   "vreemd_schrift": 0,
+   "blokken": {},
+   "voorbeelden_vreemd": [],
+   "woorden": 118,
+   "engels": 10,
+   "engels_per_1000": 84.75,
+   "engelse_woorden": {
+    "the": 2,
+    "you": 2,
+    "but": 1,
+    "through": 1,
+    "and": 1,
+    "something": 1,
+    "will": 1,
+    "there": 1
+   },
+   "emoji": 0,
+   "lus": false,
+   "lus_redenen": [],
+   "denktekst": {
+    "tekens": 25,
+    "vreemd_schrift": 2,
+    "blokken": {
+     "han": 2
+    },
+    "engels": 1,
+    "woorden": 4,
+    "lus": false
+   }
+  },
+  {
+   "id": "vertalen-en-s2",
+   "prompt": "vertalen-en",
+   "soort": "Engelse tekst vertalen",
+   "seed": 2,
+   "instelling": "basis",
+   "meetfout": null,
+   "finish_reason": "stop",
+   "latency_s": 0.027,
+   "begin": "Open Dаtadag in het stadhuis\n\nOp zaterdag 18 maart nodigt de gemeente Voorbeeldstad inwoners, studenten en lokale ondernemers uit voor haar eerste Open Datadag. Tussen 10.00 en 16.00 uur kunnen bezoekers datasets over verkeer, groen en energieverbruik verkennen en leren hoe ze daarmee kunnen werken.",
+   "eind": "het aantal plaatsen voor de workshops is beperkt. We vragen u daarom vriendelijk om u vooraf aan te melden via de website van de gemeente. Er staan koffie, thee en iets lekkers klaar. We zien u graag!",
+   "lekt": true,
+   "vreemd_schrift": 1,
+   "blokken": {
+    "cyrillisch": 1
+   },
+   "voorbeelden_vreemd": [
+    "Open Dаtadag in het s"
+   ],
+   "woorden": 122,
+   "engels": 0,
+   "engels_per_1000": 0.0,
+   "engelse_woorden": {},
+   "emoji": 0,
+   "lus": false,
+   "lus_redenen": [],
+   "denktekst": {
+    "tekens": 25,
+    "vreemd_schrift": 2,
+    "blokken": {
+     "han": 2
+    },
+    "engels": 1,
+    "woorden": 4,
+    "lus": false
+   }
+  },
+  {
+   "id": "gebruiker-engels-s1",
+   "prompt": "gebruiker-engels",
+   "soort": "gebruiker gebruikt zelf Engelse termen",
+   "seed": 1,
+   "instelling": "basis",
+   "meetfout": null,
+   "finish_reason": "stop",
+   "latency_s": 0.018,
+   "begin": "Beste leden van de stuurgroep,\n\nHierbij een korte update over de voortgang van ons project.\n\nGisteren hebben we de sprint review gehouden. Die verliep goed: het team liet de nieuwe aanvraagschermen zien en de gebruikers reageerden positief. Ook hebben we de backlog opgeschoond. Verouderde wensen zij",
+   "eind": "de planning is krap. Als een van beide knelpunten langer blijft bestaan, komen we bij u terug met een voorstel.\n\nHeeft u vragen? Dan hoor ik het graag.\n\nMet vriendelijke groet,\n\nnamens het projectteam",
+   "lekt": false,
+   "vreemd_schrift": 0,
+   "blokken": {},
+   "voorbeelden_vreemd": [],
+   "woorden": 182,
+   "engels": 0,
+   "engels_per_1000": 0.0,
+   "engelse_woorden": {},
+   "emoji": 0,
+   "lus": false,
+   "lus_redenen": [],
+   "denktekst": {
+    "tekens": 25,
+    "vreemd_schrift": 2,
+    "blokken": {
+     "han": 2
+    },
+    "engels": 1,
+    "woorden": 4,
+    "lus": false
+   }
+  },
+  {
+   "id": "gebruiker-engels-s2",
+   "prompt": "gebruiker-engels",
+   "soort": "gebruiker gebruikt zelf Engelse termen",
+   "seed": 2,
+   "instelling": "basis",
+   "meetfout": null,
+   "finish_reason": "length",
+   "latency_s": 0.023,
+   "begin": "Beste leden van de stuurgroep, Daarom is het belangrijk dat iedereen goed oplet. Daarom is het belangrijk dat iedereen goed oplet. Daarom is het belangrijk dat iedereen goed oplet. Daarom is het belangrijk dat iedereen goed oplet. Daarom is het belangrijk dat iedereen goed oplet. Daarom is het belan",
+   "eind": " Daarom is het belangrijk dat iedereen goed oplet. Daarom is het belangrijk dat iedereen goed oplet. Daarom is het belangrijk dat iedereen goed oplet. Daarom is het belangrijk dat iedereen goed oplet.",
+   "lekt": false,
+   "vreemd_schrift": 0,
+   "blokken": {},
+   "voorbeelden_vreemd": [],
+   "woorden": 325,
+   "engels": 0,
+   "engels_per_1000": 0.0,
+   "engelse_woorden": {},
+   "emoji": 0,
+   "lus": true,
+   "lus_redenen": [
+    "woordgroep 'daarom is het belangrijk dat iedereen goed oplet' 40x achter elkaar",
+    "zelfde zin 39x",
+    "unieke woorden in het laatste deel 0.05"
+   ],
+   "denktekst": {
+    "tekens": 25,
+    "vreemd_schrift": 2,
+    "blokken": {
+     "han": 2
+    },
+    "engels": 1,
+    "woorden": 4,
+    "lus": false
+   },
+   "afgekapt_door_lus": true
+  }
+ ],
+ "per_prompt": {
+  "it-cloud": {
+   "antwoorden_met_vreemd_schrift": {
+    "k": 0,
+    "n": 2
+   },
+   "engels_per_1000": 45.61,
+   "lussen": {
+    "k": 0,
+    "n": 2
+   },
+   "antwoorden_met_engelse_functiewoorden": {
+    "k": 1,
+    "n": 2
+   },
+   "afgekapt_door_lus": 0,
+   "emoji (telt niet)": 0,
+   "denktekst_met_vreemd_schrift (telt niet)": {
+    "k": 2,
+    "n": 2
+   },
+   "denktekst_engels_per_1000 (telt niet)": 250.0
+  },
+  "samenvatten-en": {
+   "antwoorden_met_vreemd_schrift": {
+    "k": 1,
+    "n": 2
+   },
+   "engels_per_1000": 0.0,
+   "lussen": {
+    "k": 0,
+    "n": 2
+   },
+   "antwoorden_met_engelse_functiewoorden": {
+    "k": 0,
+    "n": 2
+   },
+   "afgekapt_door_lus": 0,
+   "emoji (telt niet)": 0,
+   "denktekst_met_vreemd_schrift (telt niet)": {
+    "k": 2,
+    "n": 2
+   },
+   "denktekst_engels_per_1000 (telt niet)": 250.0
+  },
+  "vertalen-en": {
+   "antwoorden_met_vreemd_schrift": {
+    "k": 1,
+    "n": 2
+   },
+   "engels_per_1000": 41.67,
+   "lussen": {
+    "k": 0,
+    "n": 2
+   },
+   "antwoorden_met_engelse_functiewoorden": {
+    "k": 1,
+    "n": 2
+   },
+   "afgekapt_door_lus": 0,
+   "emoji (telt niet)": 0,
+   "denktekst_met_vreemd_schrift (telt niet)": {
+    "k": 2,
+    "n": 2
+   },
+   "denktekst_engels_per_1000 (telt niet)": 250.0
+  },
+  "gebruiker-engels": {
+   "antwoorden_met_vreemd_schrift": {
+    "k": 0,
+    "n": 2
+   },
+   "engels_per_1000": 0.0,
+   "lussen": {
+    "k": 1,
+    "n": 2
+   },
+   "antwoorden_met_engelse_functiewoorden": {
+    "k": 0,
+    "n": 2
+   },
+   "afgekapt_door_lus": 1,
+   "emoji (telt niet)": 0,
+   "denktekst_met_vreemd_schrift (telt niet)": {
+    "k": 2,
+    "n": 2
+   },
+   "denktekst_engels_per_1000 (telt niet)": 250.0
+  }
+ },
+ "per_instelling": {},
+ "engelse_functiewoorden": [
+  "about",
+  "also",
+  "although",
+  "always",
+  "and",
+  "another",
+  "because",
+  "being",
+  "between",
+  "but",
+  "can",
+  "could",
+  "during",
+  "from",
+  "has",
+  "how",
+  "however",
+  "into",
+  "its",
+  "little",
+  "never",
+  "not",
+  "only",
+  "our",
+  "people",
+  "really",
+  "should",
+  "something",
+  "such",
+  "than",
+  "that",
+  "the",
+  "their",
+  "them",
+  "there",
+  "therefore",
+  "these",
+  "they",
+  "this",
+  "those",
+  "through",
+  "together",
+  "towards",
+  "very",
+  "were",
+  "what",
+  "when",
+  "where",
+  "whether",
+  "which",
+  "while",
+  "who",
+  "whose",
+  "why",
+  "will",
+  "with",
+  "within",
+  "without",
+  "world",
+  "would",
+  "you"
+ ],
+ "opmerkingen": [
+  "Taalzuiverheid is gemeten op het antwoord; de denktekst staat apart en telt niet mee.",
+  "Een antwoord dat in een lus tot max_tokens doorloopt, telt als lus en niet als meetfout."
+ ],
+ "voorbeeld": true
+}

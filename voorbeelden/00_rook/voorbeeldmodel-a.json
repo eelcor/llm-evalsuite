@@ -1,0 +1,108 @@
+{
+ "suite": "rook",
+ "suite_versie": "1",
+ "arm": {
+  "naam": "voorbeeldmodel-a",
+  "model": "voorbeeldmodel-a",
+  "extra": {}
+ },
+ "datum": "voorbeeld (niet gedateerd)",
+ "instellingen": {
+  "temperature": 0,
+  "max_tokens": 2048
+ },
+ "samenvatting": {
+  "checks_geslaagd": {
+   "k": 8,
+   "n": 8
+  },
+  "denkstap_gelekt": 0
+ },
+ "meetfouten": {
+  "verbinding": 0,
+  "http": 0,
+  "afgekapt": 0,
+  "denken_zonder_antwoord": 0,
+  "leeg": 0,
+  "totaal": 0
+ },
+ "items": [
+  {
+   "check": "modellijst",
+   "ok": true,
+   "meetfout": null,
+   "detail": "1 model(len) gemeld"
+  },
+  {
+   "check": "gewoon antwoord",
+   "ok": true,
+   "meetfout": null,
+   "detail": "Geel",
+   "latency_s": 0.001,
+   "denk_in_content": false,
+   "content": "Geel",
+   "reasoning_tekens": 25
+  },
+  {
+   "check": "denkstap niet in antwoord",
+   "ok": true,
+   "meetfout": null,
+   "detail": "",
+   "latency_s": 0.001,
+   "denk_in_content": false,
+   "content": "Geel",
+   "reasoning_tekens": 25
+  },
+  {
+   "check": "streaming",
+   "ok": true,
+   "meetfout": null,
+   "detail": "eerste token na 0.001 s",
+   "latency_s": 0.002,
+   "denk_in_content": false,
+   "content": "Geel",
+   "reasoning_tekens": 25
+  },
+  {
+   "check": "code",
+   "ok": true,
+   "meetfout": null,
+   "detail": "",
+   "latency_s": 0.001,
+   "denk_in_content": false,
+   "content": "```python\ndef kwadraat(x):\n    return x * x\n```",
+   "reasoning_tekens": 0
+  },
+  {
+   "check": "toolaanroep",
+   "ok": true,
+   "meetfout": null,
+   "detail": "zoek_adres({\"postcode\": \"4321 XY\", \"huisnummer\": 17})",
+   "latency_s": 0.001,
+   "denk_in_content": false,
+   "content": "",
+   "reasoning_tekens": 0
+  },
+  {
+   "check": "JSON-modus",
+   "ok": true,
+   "meetfout": null,
+   "detail": "",
+   "latency_s": 0.001,
+   "denk_in_content": false,
+   "content": "{\"stad\": \"Utrecht\", \"provincie\": \"Utrecht\"}",
+   "reasoning_tekens": 0
+  },
+  {
+   "check": "vertaling naar Nederlands",
+   "ok": true,
+   "meetfout": null,
+   "detail": "Goedemorgen, hoe gaat het met je?",
+   "latency_s": 0.001,
+   "denk_in_content": false,
+   "content": "Goedemorgen, hoe gaat het met je?",
+   "reasoning_tekens": 0
+  }
+ ],
+ "voorbeeld": true
+}

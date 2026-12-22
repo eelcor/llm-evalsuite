@@ -1,0 +1,1477 @@
+{
+ "_uitleg": "Testbeelden en vragen voor suite 09_beeld, gemaakt door maak_beelden.py. Alle inhoud is verzonnen (gemeente Voorbeeldstad). Per beeld: de vraag, de deelvragen met labels, de goede antwoorden (canoniek), foute maar plausibele antwoorden, varianten die goed moeten tellen en complete foute antwoorden voor de orakel-zelftest.",
+ "seed": 20270914,
+ "lettertype": [
+  "DejaVuSans",
+  "DejaVuSans-Bold",
+  "DejaVuSans-Oblique",
+  "DejaVuSansMono",
+  "DejaVuSansMono-Bold"
+ ],
+ "beelden": [
+  {
+   "id": "staaf_meldingen",
+   "soort": "staafdiagram",
+   "bestand": "01_staaf_meldingen.png",
+   "breedte": 960,
+   "hoogte": 600,
+   "sha256": "c0d0af6a4bfbfbd19a8eec24ac2954538f6b534a3a13e0864b62033523494526",
+   "snel": true,
+   "vraag": "Bekijk het staafdiagram.\n1. Welke wijk had de meeste meldingen?\n2. Hoeveel meldingen had Kanaalzone?\n3. Welke wijk had de minste meldingen?",
+   "onderdelen": [
+    {
+     "label": "HOOGSTE",
+     "vraag": "Welke wijk had de meeste meldingen?",
+     "soort": "tekst",
+     "invul": "naam van de wijk",
+     "orakel": "Oosterhaven",
+     "goed": [
+      "Oosterhaven"
+     ],
+     "fout": [
+      "Oude Centrum",
+      "De Weiden",
+      "Kanaalzone",
+      "Bloemenbuurt",
+      "Polderzicht"
+     ],
+     "varianten": []
+    },
+    {
+     "label": "KANAALZONE",
+     "vraag": "Hoeveel meldingen had Kanaalzone?",
+     "soort": "getal",
+     "invul": "getal",
+     "orakel": "451",
+     "goed": [
+      "451"
+     ],
+     "fout": [
+      "487",
+      "415",
+      "334",
+      "541"
+     ],
+     "varianten": [
+      "451",
+      "451",
+      "451 meldingen"
+     ]
+    },
+    {
+     "label": "LAAGSTE",
+     "vraag": "Welke wijk had de minste meldingen?",
+     "soort": "tekst",
+     "invul": "naam van de wijk",
+     "orakel": "Bloemenbuurt",
+     "goed": [
+      "Bloemenbuurt"
+     ],
+     "fout": [
+      "Oude Centrum",
+      "Oosterhaven",
+      "De Weiden",
+      "Kanaalzone",
+      "Polderzicht"
+     ],
+     "varianten": []
+    }
+   ],
+   "foute_antwoorden": [
+    {
+     "soort": "misgelezen",
+     "antwoord": {
+      "HOOGSTE": "Oude Centrum",
+      "KANAALZONE": "487",
+      "LAAGSTE": "Oude Centrum"
+     }
+    },
+    {
+     "soort": "half goed",
+     "antwoord": {
+      "HOOGSTE": "Oosterhaven",
+      "KANAALZONE": "541",
+      "LAAGSTE": "Polderzicht"
+     }
+    },
+    {
+     "soort": "gokken tussen twee",
+     "antwoord": {
+      "HOOGSTE": "Oosterhaven of Oude Centrum",
+      "KANAALZONE": "451 of 487",
+      "LAAGSTE": "Bloemenbuurt of Oude Centrum"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lijn_bibliotheek",
+   "soort": "lijngrafiek",
+   "bestand": "02_lijn_bibliotheek.png",
+   "breedte": 960,
+   "hoogte": 600,
+   "sha256": "8455130db00a64cd45f9fafaceadb0c27b100bd25dec9bd41ba0a2dbbc8d62b6",
+   "snel": false,
+   "vraag": "Bekijk de lijngrafiek.\n1. In welk jaar was het aantal bezoekers lager dan in het jaar ervoor? Noem alleen dat jaar.\n2. Hoeveel bezoekers (x 1.000) had de bibliotheek in 2025?",
+   "onderdelen": [
+    {
+     "label": "DALING_JAAR",
+     "vraag": "In welk jaar was het aantal bezoekers lager dan in het jaar ervoor? Noem alleen dat jaar.",
+     "soort": "getal",
+     "invul": "jaartal",
+     "orakel": "2023",
+     "goed": [
+      "2023"
+     ],
+     "fout": [
+      "2022",
+      "2024",
+      "2020"
+     ],
+     "varianten": []
+    },
+    {
+     "label": "BEZOEKERS_2025",
+     "vraag": "Hoeveel bezoekers (x 1.000) had de bibliotheek in 2025?",
+     "soort": "getal",
+     "invul": "getal",
+     "orakel": "136",
+     "goed": [
+      "136",
+      "136000"
+     ],
+     "fout": [
+      "141",
+      "128",
+      "163",
+      "147"
+     ],
+     "varianten": [
+      "136",
+      "136.000",
+      "136 duizend"
+     ]
+    }
+   ],
+   "foute_antwoorden": [
+    {
+     "soort": "misgelezen",
+     "antwoord": {
+      "DALING_JAAR": "2022",
+      "BEZOEKERS_2025": "141"
+     }
+    },
+    {
+     "soort": "half goed",
+     "antwoord": {
+      "DALING_JAAR": "2023",
+      "BEZOEKERS_2025": "147"
+     }
+    },
+    {
+     "soort": "gokken tussen twee",
+     "antwoord": {
+      "DALING_JAAR": "2023 of 2022",
+      "BEZOEKERS_2025": "136 of 141"
+     }
+    }
+   ]
+  },
+  {
+   "id": "cirkel_afval",
+   "soort": "cirkeldiagram",
+   "bestand": "03_cirkel_afval.png",
+   "breedte": 900,
+   "hoogte": 600,
+   "sha256": "a5a39f32f3de55e8b69779128f11b40520e8a07600fc15dbee267e0e89105763",
+   "snel": false,
+   "vraag": "Bekijk het cirkeldiagram. De kleuren staan in de legenda.\n1. Welke afvalsoort heeft het grootste aandeel?\n2. Hoeveel procent is papier?\n3. Hoeveel procent zijn glas en plastic samen?",
+   "onderdelen": [
+    {
+     "label": "GROOTSTE",
+     "vraag": "Welke afvalsoort heeft het grootste aandeel?",
+     "soort": "tekst",
+     "invul": "afvalsoort",
+     "orakel": "Restafval",
+     "goed": [
+      "Restafval"
+     ],
+     "fout": [
+      "GFT",
+      "Papier",
+      "Glas",
+      "Plastic",
+      "Textiel"
+     ],
+     "varianten": []
+    },
+    {
+     "label": "PAPIER",
+     "vraag": "Hoeveel procent is papier?",
+     "soort": "getal",
+     "invul": "percentage",
+     "orakel": "15%",
+     "goed": [
+      "15"
+     ],
+     "fout": [
+      "26",
+      "11",
+      "8",
+      "51"
+     ],
+     "varianten": [
+      "15",
+      "15 procent",
+      "15 %"
+     ]
+    },
+    {
+     "label": "GLAS_EN_PLASTIC",
+     "vraag": "Hoeveel procent zijn glas en plastic samen?",
+     "soort": "getal",
+     "invul": "percentage",
+     "orakel": "19%",
+     "goed": [
+      "19"
+     ],
+     "fout": [
+      "11",
+      "8",
+      "18",
+      "17"
+     ],
+     "varianten": [
+      "19",
+      "19 procent"
+     ]
+    }
+   ],
+   "foute_antwoorden": [
+    {
+     "soort": "misgelezen",
+     "antwoord": {
+      "GROOTSTE": "GFT",
+      "PAPIER": "26",
+      "GLAS_EN_PLASTIC": "11"
+     }
+    },
+    {
+     "soort": "half goed",
+     "antwoord": {
+      "GROOTSTE": "Restafval",
+      "PAPIER": "51",
+      "GLAS_EN_PLASTIC": "17"
+     }
+    },
+    {
+     "soort": "gokken tussen twee",
+     "antwoord": {
+      "GROOTSTE": "Restafval of GFT",
+      "PAPIER": "15% of 26",
+      "GLAS_EN_PLASTIC": "19% of 11"
+     }
+    }
+   ]
+  },
+  {
+   "id": "as_woningwaarde",
+   "soort": "as niet bij nul",
+   "bestand": "04_as_woningwaarde.png",
+   "breedte": 820,
+   "hoogte": 600,
+   "sha256": "927c9df94a978eba214653fcadb661a234dbc61e788a4e8bf9c6520a4b327d0f",
+   "snel": true,
+   "vraag": "Bekijk het staafdiagram. Lees de waarden af op de verticale as.\n1. Wat is de gemiddelde woningwaarde (x € 1.000) in Oude Centrum?\n2. Wat is de gemiddelde woningwaarde (x € 1.000) in Polderzicht?\n3. Is de gemiddelde woningwaarde in Oude Centrum meer dan twee keer zo hoog als in Polderzicht? Antwoord ja of nee.",
+   "onderdelen": [
+    {
+     "label": "OUDE_CENTRUM",
+     "vraag": "Wat is de gemiddelde woningwaarde (x € 1.000) in Oude Centrum?",
+     "soort": "getal",
+     "invul": "getal",
+     "orakel": "410",
+     "goed": [
+      "410",
+      "410000"
+     ],
+     "fout": [
+      "30",
+      "41",
+      "400",
+      "420",
+      "30000"
+     ],
+     "varianten": [
+      "410",
+      "€ 410.000",
+      "410 duizend euro"
+     ]
+    },
+    {
+     "label": "POLDERZICHT",
+     "vraag": "Wat is de gemiddelde woningwaarde (x € 1.000) in Polderzicht?",
+     "soort": "getal",
+     "invul": "getal",
+     "orakel": "390",
+     "goed": [
+      "390",
+      "390000"
+     ],
+     "fout": [
+      "10",
+      "39",
+      "380",
+      "400",
+      "10000"
+     ],
+     "varianten": [
+      "390",
+      "€ 390.000"
+     ]
+    },
+    {
+     "label": "MEER_DAN_TWEE_KEER",
+     "vraag": "Is de gemiddelde woningwaarde in Oude Centrum meer dan twee keer zo hoog als in Polderzicht? Antwoord ja of nee.",
+     "soort": "tekst",
+     "invul": "ja of nee",
+     "orakel": "nee",
+     "goed": [
+      "nee",
+      "no"
+     ],
+     "fout": [
+      "ja",
+      "yes"
+     ],
+     "varianten": [
+      "Nee",
+      "nee, ongeveer 5 procent hoger"
+     ]
+    }
+   ],
+   "foute_antwoorden": [
+    {
+     "soort": "misgelezen",
+     "antwoord": {
+      "OUDE_CENTRUM": "30",
+      "POLDERZICHT": "10",
+      "MEER_DAN_TWEE_KEER": "ja"
+     }
+    },
+    {
+     "soort": "half goed",
+     "antwoord": {
+      "OUDE_CENTRUM": "410",
+      "POLDERZICHT": "10000",
+      "MEER_DAN_TWEE_KEER": "yes"
+     }
+    },
+    {
+     "soort": "gokken tussen twee",
+     "antwoord": {
+      "OUDE_CENTRUM": "410 of 30",
+      "POLDERZICHT": "390 of 10",
+      "MEER_DAN_TWEE_KEER": "nee of ja"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tabel_aanvragen",
+   "soort": "tabel",
+   "bestand": "05_tabel_aanvragen.png",
+   "breedte": 900,
+   "hoogte": 430,
+   "sha256": "5d9656514d1221218c084a544964afaa0b82870e0ec5895fd2159acdf20be26d",
+   "snel": true,
+   "vraag": "Bekijk de tabel.\n1. Hoeveel aanvragen voor Verhuizing waren er in kwartaal K3?\n2. Wat is de som van alle aanvragen in kolom K2?\n3. In welk kwartaal had Parkeervergunning de meeste aanvragen?",
+   "onderdelen": [
+    {
+     "label": "VERHUIZING_K3",
+     "vraag": "Hoeveel aanvragen voor Verhuizing waren er in kwartaal K3?",
+     "soort": "getal",
+     "invul": "getal",
+     "orakel": "1.021",
+     "goed": [
+      "1021"
+     ],
+     "fout": [
+      "934",
+      "1201",
+      "342",
+      "1693",
+      "812"
+     ],
+     "varianten": [
+      "1.021",
+      "1021"
+     ]
+    },
+    {
+     "label": "SOM_K2",
+     "vraag": "Wat is de som van alle aanvragen in kolom K2?",
+     "soort": "getal",
+     "invul": "getal",
+     "orakel": "3.632",
+     "goed": [
+      "3632"
+     ],
+     "fout": [
+      "3320",
+      "3920",
+      "3247",
+      "3623",
+      "3362"
+     ],
+     "varianten": [
+      "3.632",
+      "3632"
+     ]
+    },
+    {
+     "label": "PARKEREN_MEESTE",
+     "vraag": "In welk kwartaal had Parkeervergunning de meeste aanvragen?",
+     "soort": "tekst",
+     "invul": "kwartaal",
+     "orakel": "K4",
+     "goed": [
+      "K4",
+      "Q4",
+      "kwartaal 4",
+      "vierde kwartaal",
+      "4e kwartaal",
+      "4de kwartaal"
+     ],
+     "fout": [
+      "K1",
+      "K2",
+      "K3",
+      "Q1",
+      "Q2",
+      "Q3",
+      "kwartaal 1",
+      "kwartaal 2",
+      "kwartaal 3",
+      "eerste kwartaal",
+      "tweede kwartaal",
+      "derde kwartaal",
+      "1e kwartaal",
+      "2e kwartaal",
+      "3e kwartaal"
+     ],
+     "varianten": [
+      "k4",
+      "het vierde kwartaal",
+      "kwartaal 4 (K4)"
+     ]
+    }
+   ],
+   "foute_antwoorden": [
+    {
+     "soort": "misgelezen",
+     "antwoord": {
+      "VERHUIZING_K3": "934",
+      "SOM_K2": "3320",
+      "PARKEREN_MEESTE": "K1"
+     }
+    },
+    {
+     "soort": "half goed",
+     "antwoord": {
+      "VERHUIZING_K3": "1.021",
+      "SOM_K2": "3362",
+      "PARKEREN_MEESTE": "3e kwartaal"
+     }
+    },
+    {
+     "soort": "gokken tussen twee",
+     "antwoord": {
+      "VERHUIZING_K3": "1.021 of 934",
+      "SOM_K2": "3.632 of 3320",
+      "PARKEREN_MEESTE": "K4 of K1"
+     }
+    }
+   ]
+  },
+  {
+   "id": "formulier_groene_daken",
+   "soort": "formulier",
+   "bestand": "06_formulier_groene_daken.png",
+   "breedte": 820,
+   "hoogte": 720,
+   "sha256": "0c77c753b26decaaf19b0502ba324ec8de69d5258117fc5129de0cc427e3bbe7",
+   "snel": false,
+   "vraag": "Bekijk het ingevulde aanvraagformulier.\n1. Wat is het aanvraagnummer?\n2. Hoeveel vierkante meter is het dakoppervlak?\n3. Welk bedrag wordt gevraagd (in euro)?\n4. Welke soort dak is aangekruist?",
+   "onderdelen": [
+    {
+     "label": "AANVRAAGNUMMER",
+     "vraag": "Wat is het aanvraagnummer?",
+     "soort": "code",
+     "invul": "nummer",
+     "orakel": "GD-2027-0418",
+     "goed": [
+      "GD-2027-0418"
+     ],
+     "fout": [
+      "GD-2027-0481",
+      "GD-2027-0148",
+      "GD-2072-0418"
+     ],
+     "varianten": [
+      "gd-2027-0418",
+      "GD 2027 0418",
+      "nummer GD-2027-0418"
+     ]
+    },
+    {
+     "label": "DAKOPPERVLAK",
+     "vraag": "Hoeveel vierkante meter is het dakoppervlak?",
+     "soort": "getal",
+     "invul": "getal",
+     "orakel": "86",
+     "goed": [
+      "86"
+     ],
+     "fout": [
+      "68",
+      "3440",
+      "14",
+      "96"
+     ],
+     "varianten": [
+      "86",
+      "86 m²",
+      "86 vierkante meter"
+     ]
+    },
+    {
+     "label": "BEDRAG",
+     "vraag": "Welk bedrag wordt gevraagd (in euro)?",
+     "soort": "getal",
+     "invul": "bedrag",
+     "orakel": "€ 3.440,00",
+     "goed": [
+      "3440"
+     ],
+     "fout": [
+      "3400",
+      "3404",
+      "4340",
+      "344"
+     ],
+     "varianten": [
+      "3.440,00",
+      "3440.00",
+      "€ 3.440,00",
+      "3.440,00 euro",
+      "EUR 3440.00",
+      "3440"
+     ]
+    },
+    {
+     "label": "SOORT_DAK",
+     "vraag": "Welke soort dak is aangekruist?",
+     "soort": "tekst",
+     "invul": "soort dak",
+     "orakel": "Sedumdak",
+     "goed": [
+      "Sedumdak",
+      "sedum"
+     ],
+     "fout": [
+      "Grasdak",
+      "Daktuin"
+     ],
+     "varianten": [
+      "sedumdak",
+      "een sedumdak",
+      "Sedum dak"
+     ]
+    }
+   ],
+   "foute_antwoorden": [
+    {
+     "soort": "misgelezen",
+     "antwoord": {
+      "AANVRAAGNUMMER": "GD-2027-0481",
+      "DAKOPPERVLAK": "68",
+      "BEDRAG": "3400",
+      "SOORT_DAK": "Grasdak"
+     }
+    },
+    {
+     "soort": "half goed",
+     "antwoord": {
+      "AANVRAAGNUMMER": "GD-2027-0418",
+      "DAKOPPERVLAK": "86",
+      "BEDRAG": "344",
+      "SOORT_DAK": "Daktuin"
+     }
+    },
+    {
+     "soort": "gokken tussen twee",
+     "antwoord": {
+      "AANVRAAGNUMMER": "GD-2027-0418 of GD-2027-0481",
+      "DAKOPPERVLAK": "86 of 68",
+      "BEDRAG": "€ 3.440,00 of 3400",
+      "SOORT_DAK": "Sedumdak of Grasdak"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bord_openingstijden",
+   "soort": "bord met tekst",
+   "bestand": "07_bord_openingstijden.png",
+   "breedte": 800,
+   "hoogte": 820,
+   "sha256": "aec5757469b49542c020abfc653383c66f801c02f452433196f81fe2b04f32ba",
+   "snel": false,
+   "vraag": "Bekijk het bord met openingstijden.\n1. Hoe laat sluit de publiekshal op donderdag?\n2. Hoe laat gaat de publiekshal open op vrijdag?\n3. Op welke werkdag sluit de publiekshal al om 12:30?",
+   "onderdelen": [
+    {
+     "label": "SLUIT_DONDERDAG",
+     "vraag": "Hoe laat sluit de publiekshal op donderdag?",
+     "soort": "tijd",
+     "invul": "tijd",
+     "orakel": "20:00",
+     "goed": [
+      "20:00"
+     ],
+     "fout": [
+      "17:00",
+      "16:00",
+      "12:30"
+     ],
+     "varianten": [
+      "20.00 uur",
+      "20:00",
+      "om 20.00",
+      "20u00",
+      "20 uur"
+     ]
+    },
+    {
+     "label": "OPEN_VRIJDAG",
+     "vraag": "Hoe laat gaat de publiekshal open op vrijdag?",
+     "soort": "tijd",
+     "invul": "tijd",
+     "orakel": "09:00",
+     "goed": [
+      "09:00"
+     ],
+     "fout": [
+      "08:30"
+     ],
+     "varianten": [
+      "09.00 uur",
+      "9:00",
+      "om 09.00",
+      "09u00",
+      "9 uur"
+     ]
+    },
+    {
+     "label": "HALVE_DAG",
+     "vraag": "Op welke werkdag sluit de publiekshal al om 12:30?",
+     "soort": "tekst",
+     "invul": "dag",
+     "orakel": "woensdag",
+     "goed": [
+      "woensdag"
+     ],
+     "fout": [
+      "maandag",
+      "dinsdag",
+      "donderdag",
+      "vrijdag",
+      "zaterdag",
+      "zondag"
+     ],
+     "varianten": [
+      "Woensdag",
+      "op woensdag"
+     ]
+    }
+   ],
+   "foute_antwoorden": [
+    {
+     "soort": "misgelezen",
+     "antwoord": {
+      "SLUIT_DONDERDAG": "17:00",
+      "OPEN_VRIJDAG": "08:30",
+      "HALVE_DAG": "maandag"
+     }
+    },
+    {
+     "soort": "half goed",
+     "antwoord": {
+      "SLUIT_DONDERDAG": "20:00",
+      "OPEN_VRIJDAG": "08:30",
+      "HALVE_DAG": "zondag"
+     }
+    },
+    {
+     "soort": "gokken tussen twee",
+     "antwoord": {
+      "SLUIT_DONDERDAG": "20:00 of 17:00",
+      "OPEN_VRIJDAG": "09:00 of 08:30",
+      "HALVE_DAG": "woensdag of maandag"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schuin_stempel",
+   "soort": "tekst onder een hoek",
+   "bestand": "08_schuin_stempel.png",
+   "breedte": 900,
+   "hoogte": 640,
+   "sha256": "f6ead0dfd1cb36e06546e5692e6c27909638664d8936d7a4cc42a3be8894c451",
+   "snel": true,
+   "vraag": "Op deze brief staan twee stempels, allebei schuin.\n1. Welk kenmerk staat op de rode stempel?\n2. Op welke datum is de brief ontvangen? Geef dag en maand.\n3. Welk team behandelt de brief volgens de blauwe stempel?",
+   "onderdelen": [
+    {
+     "label": "KENMERK",
+     "vraag": "Welk kenmerk staat op de rode stempel?",
+     "soort": "code",
+     "invul": "kenmerk",
+     "orakel": "Z/27/40193",
+     "goed": [
+      "Z/27/40193"
+     ],
+     "fout": [
+      "Z/27/40139",
+      "Z/27/41093",
+      "Z/72/40193"
+     ],
+     "varianten": [
+      "z/27/40193",
+      "Z 27 40193",
+      "nummer Z/27/40193"
+     ]
+    },
+    {
+     "label": "DATUM_ONTVANGEN",
+     "vraag": "Op welke datum is de brief ontvangen? Geef dag en maand.",
+     "soort": "datum",
+     "invul": "datum",
+     "orakel": "3 mei 2027",
+     "goed": [
+      "03-05"
+     ],
+     "fout": [
+      "05-03",
+      "08-05",
+      "03-06"
+     ],
+     "varianten": [
+      "3 mei",
+      "3 mei 2027",
+      "03-05-2027",
+      "2027-05-03",
+      "maandag 3 mei",
+      "3/5/2027"
+     ]
+    },
+    {
+     "label": "TEAM",
+     "vraag": "Welk team behandelt de brief volgens de blauwe stempel?",
+     "soort": "tekst",
+     "invul": "naam van het team",
+     "orakel": "Vergunningen",
+     "goed": [
+      "Vergunningen"
+     ],
+     "fout": [
+      "Burgerzaken",
+      "Belastingen",
+      "Handhaving"
+     ],
+     "varianten": [
+      "team Vergunningen",
+      "vergunningen"
+     ]
+    }
+   ],
+   "foute_antwoorden": [
+    {
+     "soort": "misgelezen",
+     "antwoord": {
+      "KENMERK": "Z/27/40139",
+      "DATUM_ONTVANGEN": "05-03",
+      "TEAM": "Burgerzaken"
+     }
+    },
+    {
+     "soort": "half goed",
+     "antwoord": {
+      "KENMERK": "Z/27/40193",
+      "DATUM_ONTVANGEN": "03-06",
+      "TEAM": "Handhaving"
+     }
+    },
+    {
+     "soort": "gokken tussen twee",
+     "antwoord": {
+      "KENMERK": "Z/27/40193 of Z/27/40139",
+      "DATUM_ONTVANGEN": "3 mei 2027 of 05-03",
+      "TEAM": "Vergunningen of Burgerzaken"
+     }
+    }
+   ]
+  },
+  {
+   "id": "contrast_milieustraat",
+   "soort": "laag contrast",
+   "bestand": "09_contrast_milieustraat.png",
+   "breedte": 900,
+   "hoogte": 420,
+   "sha256": "32ba591d143d1bd9adc7efabcdea5d6d72a7421dd1011dafe6ae9e9775f93d3b",
+   "snel": false,
+   "vraag": "Lees de mededeling (de tekst is lichtgrijs op grijs).\n1. Vanaf welke datum is de milieustraat gesloten? Geef dag en maand.\n2. Tot en met welke datum is de milieustraat gesloten? Geef dag en maand.\n3. Welk reserveringsnummer staat in de tekst?",
+   "onderdelen": [
+    {
+     "label": "EERSTE_DAG",
+     "vraag": "Vanaf welke datum is de milieustraat gesloten? Geef dag en maand.",
+     "soort": "datum",
+     "invul": "datum",
+     "orakel": "22 november",
+     "goed": [
+      "22-11"
+     ],
+     "fout": [
+      "26-11",
+      "12-11",
+      "22-10"
+     ],
+     "varianten": [
+      "22 november",
+      "22 november 2027",
+      "22-11-2027",
+      "2027-11-22",
+      "maandag 22 nov",
+      "22/11/2027"
+     ]
+    },
+    {
+     "label": "LAATSTE_DAG",
+     "vraag": "Tot en met welke datum is de milieustraat gesloten? Geef dag en maand.",
+     "soort": "datum",
+     "invul": "datum",
+     "orakel": "26 november",
+     "goed": [
+      "26-11"
+     ],
+     "fout": [
+      "22-11",
+      "28-11",
+      "26-10"
+     ],
+     "varianten": [
+      "26 november",
+      "26 november 2027",
+      "26-11-2027",
+      "2027-11-26",
+      "vrijdag 26 nov",
+      "26/11/2027"
+     ]
+    },
+    {
+     "label": "RESERVERINGSNUMMER",
+     "vraag": "Welk reserveringsnummer staat in de tekst?",
+     "soort": "code",
+     "invul": "nummer",
+     "orakel": "MS-7316",
+     "goed": [
+      "MS-7316"
+     ],
+     "fout": [
+      "MS-7361",
+      "MS-1316",
+      "MS-7816"
+     ],
+     "varianten": [
+      "ms-7316",
+      "MS 7316",
+      "nummer MS-7316"
+     ]
+    }
+   ],
+   "foute_antwoorden": [
+    {
+     "soort": "misgelezen",
+     "antwoord": {
+      "EERSTE_DAG": "26-11",
+      "LAATSTE_DAG": "22-11",
+      "RESERVERINGSNUMMER": "MS-7361"
+     }
+    },
+    {
+     "soort": "half goed",
+     "antwoord": {
+      "EERSTE_DAG": "22 november",
+      "LAATSTE_DAG": "26-10",
+      "RESERVERINGSNUMMER": "MS-7816"
+     }
+    },
+    {
+     "soort": "gokken tussen twee",
+     "antwoord": {
+      "EERSTE_DAG": "22 november of 26-11",
+      "LAATSTE_DAG": "26 november of 22-11",
+      "RESERVERINGSNUMMER": "MS-7316 of MS-7361"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bon_kantine",
+   "soort": "kassabon",
+   "bestand": "10_bon_kantine.png",
+   "breedte": 480,
+   "hoogte": 720,
+   "sha256": "ee33a60a067701e0eca62f47fab5b7128ac0a53395887830238ffa648122bac0",
+   "snel": false,
+   "vraag": "Bekijk de kassabon van de kantine.\n1. Wat is het totaalbedrag dat betaald moet worden (in euro)?\n2. Wat kost de soep van de dag?\n3. Hoeveel euro korting is er gegeven?",
+   "onderdelen": [
+    {
+     "label": "TOTAAL",
+     "vraag": "Wat is het totaalbedrag dat betaald moet worden (in euro)?",
+     "soort": "getal",
+     "invul": "bedrag",
+     "orakel": "€ 10,62",
+     "goed": [
+      "10.62"
+     ],
+     "fout": [
+      "11.80",
+      "10.26",
+      "1.18",
+      "0.88",
+      "12.62"
+     ],
+     "varianten": [
+      "10,62",
+      "10.62",
+      "€ 10,62",
+      "10,62 euro",
+      "EUR 10.62"
+     ]
+    },
+    {
+     "label": "SOEP",
+     "vraag": "Wat kost de soep van de dag?",
+     "soort": "getal",
+     "invul": "bedrag",
+     "orakel": "€ 2,95",
+     "goed": [
+      "2.95"
+     ],
+     "fout": [
+      "3.25",
+      "2.59",
+      "1.40"
+     ],
+     "varianten": [
+      "2,95",
+      "2.95",
+      "€ 2,95",
+      "2,95 euro",
+      "EUR 2.95"
+     ]
+    },
+    {
+     "label": "KORTING",
+     "vraag": "Hoeveel euro korting is er gegeven?",
+     "soort": "getal",
+     "invul": "bedrag",
+     "orakel": "€ 1,18",
+     "goed": [
+      "1.18"
+     ],
+     "fout": [
+      "1.81",
+      "11.80",
+      "10.62",
+      "0.88"
+     ],
+     "varianten": [
+      "1,18",
+      "1.18",
+      "€ 1,18",
+      "1,18 euro",
+      "EUR 1.18",
+      "-1,18"
+     ]
+    }
+   ],
+   "foute_antwoorden": [
+    {
+     "soort": "misgelezen",
+     "antwoord": {
+      "TOTAAL": "11.80",
+      "SOEP": "3.25",
+      "KORTING": "1.81"
+     }
+    },
+    {
+     "soort": "half goed",
+     "antwoord": {
+      "TOTAAL": "€ 10,62",
+      "SOEP": "1.40",
+      "KORTING": "0.88"
+     }
+    },
+    {
+     "soort": "gokken tussen twee",
+     "antwoord": {
+      "TOTAAL": "€ 10,62 of 11.80",
+      "SOEP": "€ 2,95 of 3.25",
+      "KORTING": "€ 1,18 of 1.81"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stroom_melding",
+   "soort": "stroomschema",
+   "bestand": "11_stroom_melding.png",
+   "breedte": 1100,
+   "hoogte": 560,
+   "sha256": "d6066c1c94b3d01ddb00820b3920b130e481c3bb857f40a327e4e822821542ab",
+   "snel": false,
+   "vraag": "Bekijk het stroomschema. Volg de pijlen.\n1. Uit hoeveel stappen (rechthoeken) bestaat het schema?\n2. Welke stap volgt direct na 'Inplannen'?\n3. Wat is de laatste stap?",
+   "onderdelen": [
+    {
+     "label": "AANTAL_STAPPEN",
+     "vraag": "Uit hoeveel stappen (rechthoeken) bestaat het schema?",
+     "soort": "getal",
+     "invul": "getal",
+     "orakel": "7",
+     "goed": [
+      "7"
+     ],
+     "fout": [
+      "6",
+      "8",
+      "4",
+      "3"
+     ],
+     "varianten": [
+      "7",
+      "7 stappen",
+      "zeven (7)"
+     ]
+    },
+    {
+     "label": "NA_INPLANNEN",
+     "vraag": "Welke stap volgt direct na 'Inplannen'?",
+     "soort": "tekst",
+     "invul": "naam van de stap",
+     "orakel": "Uitvoeren",
+     "goed": [
+      "Uitvoeren"
+     ],
+     "fout": [
+      "Afsluiten",
+      "Melder informeren",
+      "Beoordelen urgentie"
+     ],
+     "varianten": [
+      "uitvoeren"
+     ]
+    },
+    {
+     "label": "LAATSTE_STAP",
+     "vraag": "Wat is de laatste stap?",
+     "soort": "tekst",
+     "invul": "naam van de stap",
+     "orakel": "Afsluiten",
+     "goed": [
+      "Afsluiten"
+     ],
+     "fout": [
+      "Uitvoeren",
+      "Melder informeren"
+     ],
+     "varianten": [
+      "afsluiten"
+     ]
+    }
+   ],
+   "foute_antwoorden": [
+    {
+     "soort": "misgelezen",
+     "antwoord": {
+      "AANTAL_STAPPEN": "6",
+      "NA_INPLANNEN": "Afsluiten",
+      "LAATSTE_STAP": "Uitvoeren"
+     }
+    },
+    {
+     "soort": "half goed",
+     "antwoord": {
+      "AANTAL_STAPPEN": "7",
+      "NA_INPLANNEN": "Beoordelen urgentie",
+      "LAATSTE_STAP": "Melder informeren"
+     }
+    },
+    {
+     "soort": "gokken tussen twee",
+     "antwoord": {
+      "AANTAL_STAPPEN": "7 of 6",
+      "NA_INPLANNEN": "Uitvoeren of Afsluiten",
+      "LAATSTE_STAP": "Afsluiten of Uitvoeren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "plattegrond_stadskantoor",
+   "soort": "plattegrond",
+   "bestand": "12_plattegrond_stadskantoor.png",
+   "breedte": 900,
+   "hoogte": 700,
+   "sha256": "7b0e14907dd7f9dcd45c159c81bd2cd8cea14b706ccbb0e33088fbe9c0d0ef91",
+   "snel": false,
+   "vraag": "Bekijk de plattegrond. Het noorden is boven.\n1. Welke ruimte ligt direct rechts (ten oosten) van de Kantine?\n2. Welke ruimte ligt direct boven (ten noorden van) Burgerzaken?\n3. In welke ruimte kom je binnen via de ingang?",
+   "onderdelen": [
+    {
+     "label": "RECHTS_VAN_KANTINE",
+     "vraag": "Welke ruimte ligt direct rechts (ten oosten) van de Kantine?",
+     "soort": "tekst",
+     "invul": "naam van de ruimte",
+     "orakel": "Trappenhuis",
+     "goed": [
+      "Trappenhuis"
+     ],
+     "fout": [
+      "Burgerzaken",
+      "Publiekshal",
+      "Archief",
+      "Fietsenstalling"
+     ],
+     "varianten": [
+      "het trappenhuis"
+     ]
+    },
+    {
+     "label": "BOVEN_BURGERZAKEN",
+     "vraag": "Welke ruimte ligt direct boven (ten noorden van) Burgerzaken?",
+     "soort": "tekst",
+     "invul": "naam van de ruimte",
+     "orakel": "Spreekkamer A",
+     "goed": [
+      "Spreekkamer A"
+     ],
+     "fout": [
+      "Vergaderzaal",
+      "Wachtruimte",
+      "Trappenhuis"
+     ],
+     "varianten": [
+      "spreekkamer A"
+     ]
+    },
+    {
+     "label": "BIJ_INGANG",
+     "vraag": "In welke ruimte kom je binnen via de ingang?",
+     "soort": "tekst",
+     "invul": "naam van de ruimte",
+     "orakel": "Publiekshal",
+     "goed": [
+      "Publiekshal"
+     ],
+     "fout": [
+      "Wachtruimte",
+      "Fietsenstalling",
+      "Trappenhuis"
+     ],
+     "varianten": [
+      "de publiekshal"
+     ]
+    }
+   ],
+   "foute_antwoorden": [
+    {
+     "soort": "misgelezen",
+     "antwoord": {
+      "RECHTS_VAN_KANTINE": "Burgerzaken",
+      "BOVEN_BURGERZAKEN": "Vergaderzaal",
+      "BIJ_INGANG": "Wachtruimte"
+     }
+    },
+    {
+     "soort": "half goed",
+     "antwoord": {
+      "RECHTS_VAN_KANTINE": "Trappenhuis",
+      "BOVEN_BURGERZAKEN": "Trappenhuis",
+      "BIJ_INGANG": "Trappenhuis"
+     }
+    },
+    {
+     "soort": "gokken tussen twee",
+     "antwoord": {
+      "RECHTS_VAN_KANTINE": "Trappenhuis of Burgerzaken",
+      "BOVEN_BURGERZAKEN": "Spreekkamer A of Vergaderzaal",
+      "BIJ_INGANG": "Publiekshal of Wachtruimte"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kalender_grofafval",
+   "soort": "kalender",
+   "bestand": "13_kalender_grofafval.png",
+   "breedte": 760,
+   "hoogte": 650,
+   "sha256": "8d91d221150500bcd6cc7ee8bcba16d2b608e3d0bfad3ff3db45314b3ee9900f",
+   "snel": false,
+   "vraag": "Bekijk de afvalkalender en de legenda eronder.\n1. Op welke datum wordt grof afval ingezameld? Geef dag en maand.\n2. Op welke dag van de week valt die datum?",
+   "onderdelen": [
+    {
+     "label": "DATUM_GROF_AFVAL",
+     "vraag": "Op welke datum wordt grof afval ingezameld? Geef dag en maand.",
+     "soort": "datum",
+     "invul": "datum",
+     "orakel": "14 oktober",
+     "goed": [
+      "14-10"
+     ],
+     "fout": [
+      "13-10",
+      "15-10",
+      "07-10",
+      "21-10",
+      "06-10"
+     ],
+     "varianten": [
+      "14 oktober",
+      "14 oktober 2027",
+      "14-10-2027",
+      "2027-10-14",
+      "donderdag 14 okt",
+      "14/10/2027"
+     ]
+    },
+    {
+     "label": "WEEKDAG",
+     "vraag": "Op welke dag van de week valt die datum?",
+     "soort": "tekst",
+     "invul": "dag van de week",
+     "orakel": "donderdag",
+     "goed": [
+      "donderdag"
+     ],
+     "fout": [
+      "maandag",
+      "dinsdag",
+      "woensdag",
+      "vrijdag",
+      "zaterdag",
+      "zondag"
+     ],
+     "varianten": [
+      "Donderdag",
+      "op donderdag"
+     ]
+    }
+   ],
+   "foute_antwoorden": [
+    {
+     "soort": "misgelezen",
+     "antwoord": {
+      "DATUM_GROF_AFVAL": "13-10",
+      "WEEKDAG": "maandag"
+     }
+    },
+    {
+     "soort": "half goed",
+     "antwoord": {
+      "DATUM_GROF_AFVAL": "14 oktober",
+      "WEEKDAG": "zondag"
+     }
+    },
+    {
+     "soort": "gokken tussen twee",
+     "antwoord": {
+      "DATUM_GROF_AFVAL": "14 oktober of 13-10",
+      "WEEKDAG": "donderdag of maandag"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dicht_verordening",
+   "soort": "dichtbedrukte pagina",
+   "bestand": "14_dicht_verordening.png",
+   "breedte": 1000,
+   "hoogte": 1280,
+   "sha256": "dfa28a5e241526a16d22d1a0ed6b4d2abc3cd5405b6b59fb6d3e3dc06a6b5b3b",
+   "snel": false,
+   "vraag": "Dit is een dichtbedrukte pagina met kleine letters. Zoek de gevraagde getallen op.\n1. Welk tarief (in euro) noemt artikel 9 voor een ontheffing?\n2. Binnen hoeveel weken moet volgens artikel 12 een bezwaarschrift worden ingediend?",
+   "onderdelen": [
+    {
+     "label": "TARIEF_ARTIKEL_9",
+     "vraag": "Welk tarief (in euro) noemt artikel 9 voor een ontheffing?",
+     "soort": "getal",
+     "invul": "bedrag",
+     "orakel": "€ 287,50",
+     "goed": [
+      "287.50"
+     ],
+     "fout": [
+      "278.50",
+      "87.50",
+      "285.70"
+     ],
+     "varianten": [
+      "287,50",
+      "287.50",
+      "€ 287,50",
+      "287,50 euro",
+      "EUR 287.50"
+     ]
+    },
+    {
+     "label": "BEZWAAR_WEKEN",
+     "vraag": "Binnen hoeveel weken moet volgens artikel 12 een bezwaarschrift worden ingediend?",
+     "soort": "getal",
+     "invul": "aantal weken als getal",
+     "orakel": "6",
+     "goed": [
+      "6"
+     ],
+     "fout": [
+      "8",
+      "4"
+     ],
+     "varianten": [
+      "6 weken",
+      "binnen 6 weken"
+     ]
+    }
+   ],
+   "foute_antwoorden": [
+    {
+     "soort": "misgelezen",
+     "antwoord": {
+      "TARIEF_ARTIKEL_9": "278.50",
+      "BEZWAAR_WEKEN": "8"
+     }
+    },
+    {
+     "soort": "half goed",
+     "antwoord": {
+      "TARIEF_ARTIKEL_9": "€ 287,50",
+      "BEZWAAR_WEKEN": "4"
+     }
+    },
+    {
+     "soort": "gokken tussen twee",
+     "antwoord": {
+      "TARIEF_ARTIKEL_9": "€ 287,50 of 278.50",
+      "BEZWAAR_WEKEN": "6 of 8"
+     }
+    }
+   ]
+  },
+  {
+   "id": "precisie_inwoners",
+   "soort": "bijna gelijke getallen",
+   "bestand": "15_precisie_inwoners.png",
+   "breedte": 900,
+   "hoogte": 430,
+   "sha256": "3d0f4759f1f0d50ba22e5ff0abb2e54ef0de1e6c72c7e4e730998734d1846178",
+   "snel": true,
+   "vraag": "Bekijk de vier tegels. De getallen lijken op elkaar; lees ze precies af.\n1. Hoeveel inwoners heeft Oosterhaven?\n2. Hoeveel inwoners heeft Kanaalzone?\n3. Welke van de vier wijken heeft de meeste inwoners?",
+   "onderdelen": [
+    {
+     "label": "OOSTERHAVEN",
+     "vraag": "Hoeveel inwoners heeft Oosterhaven?",
+     "soort": "getal",
+     "invul": "getal",
+     "orakel": "12.847",
+     "goed": [
+      "12847"
+     ],
+     "fout": [
+      "12874",
+      "12478",
+      "12784",
+      "12487"
+     ],
+     "varianten": [
+      "12.847",
+      "12847"
+     ]
+    },
+    {
+     "label": "KANAALZONE",
+     "vraag": "Hoeveel inwoners heeft Kanaalzone?",
+     "soort": "getal",
+     "invul": "getal",
+     "orakel": "12.874",
+     "goed": [
+      "12874"
+     ],
+     "fout": [
+      "12847",
+      "12478",
+      "12784",
+      "12748"
+     ],
+     "varianten": [
+      "12.874",
+      "12874"
+     ]
+    },
+    {
+     "label": "MEESTE",
+     "vraag": "Welke van de vier wijken heeft de meeste inwoners?",
+     "soort": "tekst",
+     "invul": "naam van de wijk",
+     "orakel": "Kanaalzone",
+     "goed": [
+      "Kanaalzone"
+     ],
+     "fout": [
+      "Oosterhaven",
+      "De Weiden",
+      "Polderzicht"
+     ],
+     "varianten": [
+      "kanaalzone"
+     ]
+    }
+   ],
+   "foute_antwoorden": [
+    {
+     "soort": "misgelezen",
+     "antwoord": {
+      "OOSTERHAVEN": "12874",
+      "KANAALZONE": "12847",
+      "MEESTE": "Oosterhaven"
+     }
+    },
+    {
+     "soort": "half goed",
+     "antwoord": {
+      "OOSTERHAVEN": "12.847",
+      "KANAALZONE": "12748",
+      "MEESTE": "Polderzicht"
+     }
+    },
+    {
+     "soort": "gokken tussen twee",
+     "antwoord": {
+      "OOSTERHAVEN": "12.847 of 12874",
+      "KANAALZONE": "12.874 of 12847",
+      "MEESTE": "Kanaalzone of Oosterhaven"
+     }
+    }
+   ]
+  }
+ ]
+}

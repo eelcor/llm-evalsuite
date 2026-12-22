@@ -1,0 +1,3 @@
+#!/bin/sh
+# Laatste poort voor een push: werkboom en de volledige git-historie.
+exec python3 "$(git rev-parse --show-toplevel)/lekcontrole/lekcontrole.py"

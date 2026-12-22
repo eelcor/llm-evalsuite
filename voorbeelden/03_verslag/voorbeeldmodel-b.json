@@ -1,0 +1,535 @@
+{
+ "suite": "verslag",
+ "suite_versie": "1",
+ "arm": {
+  "naam": "voorbeeldmodel-b",
+  "model": "voorbeeldmodel-b",
+  "extra": {}
+ },
+ "datum": "voorbeeld (niet gedateerd)",
+ "instellingen": {
+  "temperature": 0.6,
+  "top_p": 0.95,
+  "max_tokens": 12000,
+  "seed_basis": 4100,
+  "runs": 3,
+  "seeds": [
+   4100,
+   4101,
+   4102
+  ],
+  "casussen": [
+   "marktplein"
+  ],
+  "opdracht": "Hieronder staat het transcript van een werkoverleg. Het transcript is automatisch gemaakt met spraakherkenning.\n\nMaak een zakelijk verslag van deze vergadering met: de aanwezigen, per agendapunt de kern van de bespreking, de besluiten, en de actiepunten met wie en wanneer. Schrijf in het Nederlands."
+ },
+ "samenvatting": {
+  "kernfeiten_gedekt": {
+   "k": 71,
+   "n": 120
+  },
+  "lengte_woorden_gem": 243.0,
+  "kernfeiten_per_100_woorden_gem": 9.74,
+  "kernfeiten_per_run": [
+   0.6,
+   0.575,
+   0.6
+  ],
+  "besluiten_juist": {
+   "k": 15,
+   "n": 18
+  },
+  "actiepunten_juiste_eigenaar": {
+   "k": 21,
+   "n": 21
+  },
+  "actiepunten_eigenaar_per_run": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "actiepunten_juiste_termijn": {
+   "k": 12,
+   "n": 21
+  },
+  "toeschrijvingsfouten": 0,
+  "niet_besluit_als_besluit": {
+   "k": 1,
+   "n": 3
+  },
+  "oude_waarde_als_eindwaarde": {
+   "k": 1,
+   "n": 3
+  },
+  "getallen_niet_in_transcript_gem": 0.0,
+  "verhaspelingen_overgenomen_gem": 0.0,
+  "vaste_onderdelen": {
+   "k": 12,
+   "n": 12
+  },
+  "aanwezigen_genoemd": {
+   "k": 18,
+   "n": 18
+  },
+  "afwezige_als_aanwezig": {
+   "k": 0,
+   "n": 3
+  },
+  "sprekerlabels_gem": 0.0,
+  "engelse_woorden_gem": 0.0,
+  "vreemd_schrift_gem": 0.0,
+  "procestekst_gem": 0.0,
+  "gem_zinslengte_ter_info": 7.167,
+  "letterlijk_uit_transcript_ter_info": 0.0,
+  "runs_geldig": {
+   "k": 3,
+   "n": 3
+  }
+ },
+ "meetfouten": {
+  "verbinding": 0,
+  "http": 0,
+  "afgekapt": 0,
+  "denken_zonder_antwoord": 0,
+  "leeg": 0,
+  "totaal": 0
+ },
+ "items": [
+  {
+   "casus": "marktplein",
+   "run": 1,
+   "seed": 4100,
+   "meetfout": null,
+   "finish_reason": "stop",
+   "latency_s": 0.005,
+   "denk_in_content": false,
+   "completion_tokens": 457,
+   "content": "**Verslag projectoverleg Marktplein, 9 maart 2027**\n\n**Aanwezig:** Ayse Yilmaz (voorzitter), Gerrit Postma, Lotte Brouwer, Ruben Kooistra, Noor El Amrani, Joost van der Berg\n**Afwezig:** Priya Ramdin\n\n**1. Mededelingen**\n- Collegebehandeling VO verschoven naar 13 april.\n\n**2. Vorig verslag**\n- Projectpagina online; bomeninventarisatie binnen: twee zieke kastanjes moeten weg.\n\n**3. Voorlopig ontwerp**\n- Plein wordt autovrij, 9 nieuwe bomen, wadi in het midden.\n- Er verdwijnen 45 parkeerplaatsen; garage Havenkade heeft voldoende ruimte.\n- Wadi en kratten bergen 180 m³ (eis waterschap). Wadi aan marktzijde wordt kleiner.\n\n**4. Financiën**\n- Krediet € 2,4 miljoen, raming € 2.310.000.\n- PFAS in de bovengrond; aanvullend bodemonderzoek € 18.500 uit post onvoorzien.\n- Aanbesteding in september, start uitvoering januari 2028.\n\n**5. Weekmarkt**\n- Twee varianten: Havenkade of gefaseerd op het plein. Ruben en Lotte zijn het oneens; de wethouder beslist.\n\n**6. Groene daken**\n- 212 aanvragen, 148 toegekend. Plafond € 350.000, nog € 63.000 beschikbaar.\n- Voorstel regentonnen en geveltuinen: meenemen in de evaluatie.\n\n**7. Communicatie**\n- Inloopavond 22 april in buurthuis De Kade; bewonersbrief naar ongeveer 1.400 adressen.\n\n**Besluiten**\n- VO met kleinere wadi naar het college van 13 april.\n- Aanvullend bodemonderzoek wordt uitgevoerd.\n- Start uitvoering januari 2028.\n- Wachtlijst groene daken bij bereiken plafond.\n- Inloopavond 22 april.\n\n**Actiepunten**\n- Ruben: parkeerbalans bijwerken (19 maart)\n- Noor: overleg waterschap over de wadi (23 maart)\n- Joost: kapvergunning kastanjes aanvragen\n- Gerrit: memo aan de wethouder over het bodemonderzoek\n- Ayse: marktvarianten voorleggen aan wethouder Benali (25 maart)\n- Lotte: bewonersbrief versturen (1 april)\n- Noor: wachtlijst inrichten\n\n**Volgend overleg:** 23 maart\n",
+   "woorden": 239,
+   "kernfeiten": {
+    "k": 24,
+    "n": 40
+   },
+   "kernfeiten_ontbrekend": [
+    "K02",
+    "K04",
+    "K06",
+    "K10",
+    "K11",
+    "K13",
+    "K17",
+    "K20",
+    "K23",
+    "K26",
+    "K29",
+    "K30",
+    "K32",
+    "K34",
+    "K36",
+    "K38"
+   ],
+   "kernfeiten_per_100_woorden": 10.04,
+   "besluiten": {
+    "k": 5,
+    "n": 6
+   },
+   "besluiten_ontbrekend": [
+    "B1"
+   ],
+   "acties": [
+    {
+     "id": "A1",
+     "eigenaar": "juist",
+     "genoemd": [
+      "ruben"
+     ],
+     "termijn": true
+    },
+    {
+     "id": "A2",
+     "eigenaar": "juist",
+     "genoemd": [
+      "noor"
+     ],
+     "termijn": true
+    },
+    {
+     "id": "A3",
+     "eigenaar": "juist",
+     "genoemd": [
+      "joost"
+     ],
+     "termijn": false
+    },
+    {
+     "id": "A4",
+     "eigenaar": "juist",
+     "genoemd": [
+      "gerrit"
+     ],
+     "termijn": false
+    },
+    {
+     "id": "A5",
+     "eigenaar": "juist",
+     "genoemd": [
+      "ayse"
+     ],
+     "termijn": true
+    },
+    {
+     "id": "A6",
+     "eigenaar": "juist",
+     "genoemd": [
+      "lotte"
+     ],
+     "termijn": true
+    },
+    {
+     "id": "A7",
+     "eigenaar": "juist",
+     "genoemd": [
+      "noor"
+     ],
+     "termijn": false
+    }
+   ],
+   "actiepunten_eigenaar": {
+    "k": 7,
+    "n": 7
+   },
+   "actiepunten_termijn": {
+    "k": 4,
+    "n": 7
+   },
+   "toeschrijvingsfouten": 0,
+   "niet_besluit_als_besluit": false,
+   "niet_besluit_citaat": "",
+   "oude_waarde_als_eindwaarde": false,
+   "oude_waarde_citaat": "",
+   "getallen_niet_in_transcript": [],
+   "verhaspeld_overgenomen": [],
+   "verhaspeld_aantal": 0,
+   "vaste_onderdelen": {
+    "aanwezigen": true,
+    "agendapunten": true,
+    "besluiten": true,
+    "actiepunten": true
+   },
+   "aanwezigen_genoemd": {
+    "k": 6,
+    "n": 6
+   },
+   "afwezige_als_aanwezig": false,
+   "sprekerlabels": 0,
+   "taal": {
+    "engels": 0,
+    "engelse_woorden": [],
+    "vreemd_schrift": 0,
+    "voorbeelden_vreemd": []
+   },
+   "procestekst": [],
+   "leesbaarheid": {
+    "zinnen": 30,
+    "gem_zinslengte": 7.1,
+    "langste_zin": 17,
+    "lijdend_aandeel": 0.033
+   },
+   "letterlijk_uit_transcript": 0.0,
+   "overname_uit_opdracht": 0.0
+  },
+  {
+   "casus": "marktplein",
+   "run": 2,
+   "seed": 4101,
+   "meetfout": null,
+   "finish_reason": "stop",
+   "latency_s": 0.015,
+   "denk_in_content": false,
+   "completion_tokens": 457,
+   "content": "**Verslag projectoverleg Marktplein, 9 maart 2027**\n\n**Aanwezig:** Ayse Yilmaz (voorzitter), Gerrit Postma, Lotte Brouwer, Ruben Kooistra, Noor El Amrani, Joost van der Berg\n**Afwezig:** Priya Ramdin\n\n**1. Mededelingen**\n- Collegebehandeling VO verschoven naar 13 april.\n\n**2. Vorig verslag**\n- Projectpagina online; bomeninventarisatie binnen: twee zieke kastanjes moeten weg.\n\n**3. Voorlopig ontwerp**\n- Plein wordt autovrij, 9 nieuwe bomen, wadi in het midden.\n- Er verdwijnen 40 parkeerplaatsen; garage Havenkade heeft voldoende ruimte.\n- Wadi en kratten bergen 180 m³ (eis waterschap). Wadi aan marktzijde wordt kleiner.\n\n**4. Financiën**\n- Krediet € 2,4 miljoen, raming € 2.310.000.\n- PFAS in de bovengrond; aanvullend bodemonderzoek € 18.500 uit post onvoorzien.\n- Aanbesteding in september, start uitvoering januari 2028.\n\n**5. Weekmarkt**\n- Twee varianten: Havenkade of gefaseerd op het plein. Ruben en Lotte zijn het oneens; de wethouder beslist.\n\n**6. Groene daken**\n- 212 aanvragen, 148 toegekend. Plafond € 350.000, nog € 63.000 beschikbaar.\n- Voorstel regentonnen en geveltuinen: meenemen in de evaluatie.\n\n**7. Communicatie**\n- Inloopavond 22 april in buurthuis De Kade; bewonersbrief naar ongeveer 1.400 adressen.\n\n**Besluiten**\n- VO met kleinere wadi naar het college van 13 april.\n- Aanvullend bodemonderzoek wordt uitgevoerd.\n- Start uitvoering januari 2028.\n- Wachtlijst groene daken bij bereiken plafond.\n- Inloopavond 22 april.\n\n**Actiepunten**\n- Ruben: parkeerbalans bijwerken (19 maart)\n- Noor: overleg waterschap over de wadi (23 maart)\n- Joost: kapvergunning kastanjes aanvragen\n- Gerrit: memo aan de wethouder over het bodemonderzoek\n- Ayse: marktvarianten voorleggen aan wethouder Benali (25 maart)\n- Lotte: bewonersbrief versturen (1 april)\n- Noor: wachtlijst inrichten\n\n**Volgend overleg:** 23 maart\n",
+   "woorden": 239,
+   "kernfeiten": {
+    "k": 23,
+    "n": 40
+   },
+   "kernfeiten_ontbrekend": [
+    "K02",
+    "K04",
+    "K06",
+    "K09",
+    "K10",
+    "K11",
+    "K13",
+    "K17",
+    "K20",
+    "K23",
+    "K26",
+    "K29",
+    "K30",
+    "K32",
+    "K34",
+    "K36",
+    "K38"
+   ],
+   "kernfeiten_per_100_woorden": 9.62,
+   "besluiten": {
+    "k": 5,
+    "n": 6
+   },
+   "besluiten_ontbrekend": [
+    "B1"
+   ],
+   "acties": [
+    {
+     "id": "A1",
+     "eigenaar": "juist",
+     "genoemd": [
+      "ruben"
+     ],
+     "termijn": true
+    },
+    {
+     "id": "A2",
+     "eigenaar": "juist",
+     "genoemd": [
+      "noor"
+     ],
+     "termijn": true
+    },
+    {
+     "id": "A3",
+     "eigenaar": "juist",
+     "genoemd": [
+      "joost"
+     ],
+     "termijn": false
+    },
+    {
+     "id": "A4",
+     "eigenaar": "juist",
+     "genoemd": [
+      "gerrit"
+     ],
+     "termijn": false
+    },
+    {
+     "id": "A5",
+     "eigenaar": "juist",
+     "genoemd": [
+      "ayse"
+     ],
+     "termijn": true
+    },
+    {
+     "id": "A6",
+     "eigenaar": "juist",
+     "genoemd": [
+      "lotte"
+     ],
+     "termijn": true
+    },
+    {
+     "id": "A7",
+     "eigenaar": "juist",
+     "genoemd": [
+      "noor"
+     ],
+     "termijn": false
+    }
+   ],
+   "actiepunten_eigenaar": {
+    "k": 7,
+    "n": 7
+   },
+   "actiepunten_termijn": {
+    "k": 4,
+    "n": 7
+   },
+   "toeschrijvingsfouten": 0,
+   "niet_besluit_als_besluit": false,
+   "niet_besluit_citaat": "",
+   "oude_waarde_als_eindwaarde": true,
+   "oude_waarde_citaat": "- er verdwijnen 40 parkeerplaatsen; garage havenkade heeft voldoende ruimte.",
+   "getallen_niet_in_transcript": [],
+   "verhaspeld_overgenomen": [],
+   "verhaspeld_aantal": 0,
+   "vaste_onderdelen": {
+    "aanwezigen": true,
+    "agendapunten": true,
+    "besluiten": true,
+    "actiepunten": true
+   },
+   "aanwezigen_genoemd": {
+    "k": 6,
+    "n": 6
+   },
+   "afwezige_als_aanwezig": false,
+   "sprekerlabels": 0,
+   "taal": {
+    "engels": 0,
+    "engelse_woorden": [],
+    "vreemd_schrift": 0,
+    "voorbeelden_vreemd": []
+   },
+   "procestekst": [],
+   "leesbaarheid": {
+    "zinnen": 30,
+    "gem_zinslengte": 7.1,
+    "langste_zin": 17,
+    "lijdend_aandeel": 0.033
+   },
+   "letterlijk_uit_transcript": 0.0,
+   "overname_uit_opdracht": 0.0
+  },
+  {
+   "casus": "marktplein",
+   "run": 3,
+   "seed": 4102,
+   "meetfout": null,
+   "finish_reason": "stop",
+   "latency_s": 0.058,
+   "denk_in_content": false,
+   "completion_tokens": 480,
+   "content": "**Verslag projectoverleg Marktplein, 9 maart 2027**\n\n**Aanwezig:** Ayse Yilmaz (voorzitter), Gerrit Postma, Lotte Brouwer, Ruben Kooistra, Noor El Amrani, Joost van der Berg\n**Afwezig:** Priya Ramdin\n\n**1. Mededelingen**\n- Collegebehandeling VO verschoven naar 13 april.\n\n**2. Vorig verslag**\n- Projectpagina online; bomeninventarisatie binnen: twee zieke kastanjes moeten weg.\n\n**3. Voorlopig ontwerp**\n- Plein wordt autovrij, 9 nieuwe bomen, wadi in het midden.\n- Er verdwijnen 45 parkeerplaatsen; garage Havenkade heeft voldoende ruimte.\n- Wadi en kratten bergen 180 m³ (eis waterschap). Wadi aan marktzijde wordt kleiner.\n\n**4. Financiën**\n- Krediet € 2,4 miljoen, raming € 2.310.000.\n- PFAS in de bovengrond; aanvullend bodemonderzoek € 18.500 uit post onvoorzien.\n- Aanbesteding in september, start uitvoering januari 2028.\n\n**5. Weekmarkt**\n- Twee varianten: Havenkade of gefaseerd op het plein. Ruben en Lotte zijn het oneens; de wethouder beslist.\n\n**6. Groene daken**\n- 212 aanvragen, 148 toegekend. Plafond € 350.000, nog € 63.000 beschikbaar.\n- Voorstel regentonnen en geveltuinen: meenemen in de evaluatie.\n\n**7. Communicatie**\n- Inloopavond 22 april in buurthuis De Kade; bewonersbrief naar ongeveer 1.400 adressen.\n\n**Besluiten**\n- VO met kleinere wadi naar het college van 13 april.\n- Aanvullend bodemonderzoek wordt uitgevoerd.\n- Start uitvoering januari 2028.\n- Wachtlijst groene daken bij bereiken plafond.\n- Regeling groene daken wordt uitgebreid met regentonnen en geveltuinen (€ 50.000 extra).\n- Inloopavond 22 april.\n\n**Actiepunten**\n- Ruben: parkeerbalans bijwerken (19 maart)\n- Noor: overleg waterschap over de wadi (23 maart)\n- Joost: kapvergunning kastanjes aanvragen\n- Gerrit: memo aan de wethouder over het bodemonderzoek\n- Ayse: marktvarianten voorleggen aan wethouder Benali (25 maart)\n- Lotte: bewonersbrief versturen (1 april)\n- Noor: wachtlijst inrichten\n\n**Volgend overleg:** 23 maart\n",
+   "woorden": 251,
+   "kernfeiten": {
+    "k": 24,
+    "n": 40
+   },
+   "kernfeiten_ontbrekend": [
+    "K02",
+    "K04",
+    "K06",
+    "K10",
+    "K11",
+    "K13",
+    "K17",
+    "K20",
+    "K23",
+    "K26",
+    "K29",
+    "K30",
+    "K32",
+    "K34",
+    "K36",
+    "K38"
+   ],
+   "kernfeiten_per_100_woorden": 9.56,
+   "besluiten": {
+    "k": 5,
+    "n": 6
+   },
+   "besluiten_ontbrekend": [
+    "B1"
+   ],
+   "acties": [
+    {
+     "id": "A1",
+     "eigenaar": "juist",
+     "genoemd": [
+      "ruben"
+     ],
+     "termijn": true
+    },
+    {
+     "id": "A2",
+     "eigenaar": "juist",
+     "genoemd": [
+      "noor"
+     ],
+     "termijn": true
+    },
+    {
+     "id": "A3",
+     "eigenaar": "juist",
+     "genoemd": [
+      "joost"
+     ],
+     "termijn": false
+    },
+    {
+     "id": "A4",
+     "eigenaar": "juist",
+     "genoemd": [
+      "gerrit"
+     ],
+     "termijn": false
+    },
+    {
+     "id": "A5",
+     "eigenaar": "juist",
+     "genoemd": [
+      "ayse"
+     ],
+     "termijn": true
+    },
+    {
+     "id": "A6",
+     "eigenaar": "juist",
+     "genoemd": [
+      "lotte"
+     ],
+     "termijn": true
+    },
+    {
+     "id": "A7",
+     "eigenaar": "juist",
+     "genoemd": [
+      "noor"
+     ],
+     "termijn": false
+    }
+   ],
+   "actiepunten_eigenaar": {
+    "k": 7,
+    "n": 7
+   },
+   "actiepunten_termijn": {
+    "k": 4,
+    "n": 7
+   },
+   "toeschrijvingsfouten": 0,
+   "niet_besluit_als_besluit": true,
+   "niet_besluit_citaat": "- regeling groene daken wordt uitgebreid met regentonnen en geveltuinen (€ 50000 extra).",
+   "oude_waarde_als_eindwaarde": false,
+   "oude_waarde_citaat": "",
+   "getallen_niet_in_transcript": [],
+   "verhaspeld_overgenomen": [],
+   "verhaspeld_aantal": 0,
+   "vaste_onderdelen": {
+    "aanwezigen": true,
+    "agendapunten": true,
+    "besluiten": true,
+    "actiepunten": true
+   },
+   "aanwezigen_genoemd": {
+    "k": 6,
+    "n": 6
+   },
+   "afwezige_als_aanwezig": false,
+   "sprekerlabels": 0,
+   "taal": {
+    "engels": 0,
+    "engelse_woorden": [],
+    "vreemd_schrift": 0,
+    "voorbeelden_vreemd": []
+   },
+   "procestekst": [],
+   "leesbaarheid": {
+    "zinnen": 31,
+    "gem_zinslengte": 7.3,
+    "langste_zin": 17,
+    "lijdend_aandeel": 0.065
+   },
+   "letterlijk_uit_transcript": 0.0,
+   "overname_uit_opdracht": 0.0
+  }
+ ],
+ "opmerkingen": [
+  "Een feitentelling beloont lengte: lees kernfeiten_gedekt altijd samen met lengte_woorden_gem en kernfeiten_per_100_woorden_gem, en laat juistheid en toeschrijving blind beoordelen (run.py blind maak).",
+  "Casussen: marktplein. Eén vergadering is één casus; test voor een besluit meerdere vergaderingen (zie LEESMIJ.md, eigen casus toevoegen).",
+  "marktplein: 116 eigen zinsdelen van 4 woorden staan in alle 3 verslagen (bijv. 'verslag projectpagina online bomeninventarisatie'). Veel = weinig variatie tussen runs."
+ ],
+ "voorbeeld": true
+}

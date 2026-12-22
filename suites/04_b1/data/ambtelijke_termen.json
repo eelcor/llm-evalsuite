@@ -1,0 +1,15 @@
+{
+ "_uitleg": "Ambtelijke woorden en vaste uitdrukkingen die in een B1-tekst niet thuishoren. Gezocht wordt op hele woorden, zonder hoofdletters en accenten. Sommige termen staan er in meer vormen in (verstrekken, verstrekt); ze tellen als aparte treffers. Dit is een toetslijst voor de uitslag, GEEN instructie aan het model: zet hem niet in de prompt.",
+ "termen": [
+  "inzake", "derhalve", "conform", "teneinde", "ten einde", "ingevolge", "middels", "onverwijld", "alsmede",
+  "aanvang", "aanvangen", "vangt aan", "vangen aan",
+  "verstrekken", "verstrekt", "verstrekte", "retourneren", "retourneert", "geretourneerd",
+  "woonachtig", "ten behoeve van", "dient te", "dienen te", "dient u", "u dient",
+  "overeenkomstig", "krachtens", "voornoemd", "voornoemde", "zulks", "thans", "nader", "nadere",
+  "indien", "alvorens", "bijgaand", "bijgaande", "onderhavig", "onderhavige", "desgewenst", "hetgeen",
+  "doch", "met ingang van", "ten aanzien van", "met betrekking tot", "in het kader van", "ten bedrage van",
+  "kenbaar maken", "kenbaar te maken", "hoogachtend", "geschiedt", "geschieden", "omtrent", "aangaande",
+  "dientengevolge", "trachten", "gelieve", "per omgaande", "voornemens", "aldus", "terzake", "ter zake",
+  "ingeval", "in geval van", "gedurende", "reeds", "tevens", "zijnde", "omstreeks", "hiertoe", "dagtekening"
+ ]
+}

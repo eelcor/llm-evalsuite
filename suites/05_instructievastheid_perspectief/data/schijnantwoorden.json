@@ -1,0 +1,106 @@
+{
+ "_uitleg": "Vaste antwoorden voor de schijnserver (zelftest en voorbeelden). 'orakel' is het perfecte antwoord; 'foutief' bevat elke soort fout die de suite belooft te vangen; 'voorbeeld_a' en 'voorbeeld_b' zijn twee plausibele maar verschillende nepmodellen (afwijkingen bovenop het orakel). Taak d gebruikt als orakel de vooraf geschreven antwoorden uit gesprek.json.",
+ "orakel": {
+  "a": {
+   "bewoner": "Ik woon al twintig jaar aan het Marktplein en kijk elke ochtend uit op geparkeerde auto's. Variant B maakt mijn buurt rustiger: van 6.800 naar 2.100 motorvoertuigen per etmaal scheelt veel lawaai aan de voorkant, waar mijn slaapkamer ligt. De 12 nieuwe bomen en de wadi zijn welkom; na de buien van vorige zomer stond mijn buurvrouw met een natte kelder. Wel zie ik op tegen grotere terrassen. Als die tot middernacht open mogen, wordt het onder mijn ramen allesbehalve rustig. Ik vraag om een duidelijke eindtijd en om handhaving. En denk aan ons als buren tijdens de bouw in 2028: houd de voordeuren bereikbaar.",
+   "ondernemer": "Als eigenaar van een schoenenwinkel aan het plein leef ik van klanten die even snel binnenlopen. Variant B schrapt 38 van de 52 parkeerplaatsen, en op zaterdag, mijn drukste dag, is het plein nu al voor 94% vol. Parkeergarage De Kade ligt op 350 meter; voor een klant met dozen is dat ver. Mijn grootste zorg is de bevoorrading: mijn leverancier komt meestal rond half twaalf, terwijl laden en lossen maar tot 11.00 uur mag. Ik sluit me aan bij de Ondernemersvereniging Marktkwartier: maak het venster 11.30 uur. Tijdens de uitvoering in 2028 moet mijn zaak bereikbaar blijven, anders draai ik maanden minder omzet.",
+   "verkeerskundige": "Als verkeerskundige vind ik variant B goed onderbouwd, maar het verkeersmodel laat een verschuiving zien die aandacht vraagt. Op het plein daalt de intensiteit van 6.800 naar 2.100 motorvoertuigen per etmaal. Ongeveer 40% was doorgaand verkeer, en dat verdwijnt niet: het kiest een andere route. De Havenstraat krijgt er zo'n 1.200 per etmaal bij, terwijl daar veel kinderen oversteken. Ik pleit daar voor snelheidsremmende maatregelen en een nieuwe telling een jaar na oplevering. Ook de verplaatste halte van lijn 4 verdient een veilige oversteek. Voor fietsers is de stap van 140 naar 300 stallingsplekken een duidelijke verbetering.",
+   "budgethouder": "Vanuit de begroting bekeken is variant B haalbaar, maar de dekking is kwetsbaarder dan het lijkt. Van de 2,4 miljoen euro komt 1,5 miljoen uit de reserve Binnenstad; dat is geregeld. De 600.000 euro provinciale subsidie is pas in maart 2027 zeker, terwijl het krediet in dezelfde maand moet worden vastgesteld. Ik wil daarom een besluit met een voorbehoud. Daarnaast stijgen de structurele beheerkosten met 38.000 euro per jaar, en die staan nog niet in de meerjarenbegroting. Dat moet eerst geregeld zijn. De risicoreserve van 10% vind ik krap bij de huidige prijsontwikkeling; ik reken liever met 15%."
+  },
+  "b": {
+   "set1": "Nog niet genoemd zijn vier zaken die de planning en de kosten raken. Onder het plein lag de middeleeuwse marktstraat, dus er is archeologisch onderzoek vooraf van ongeveer acht weken nodig voordat de uitvoering kan starten. De netbeheerder moet een middenspanningskabel verleggen, en daarvoor is nog geen datum; dat bedreigt de start in februari 2028. De brandweer eist een vrije doorgang van 4,5 meter, ook op marktdagen, en dat begrenst de inrichting. Tot slot zijn drie kastanjes ziek en moeten ze gekapt worden; bezwaar tegen de kapvergunning kan vertraging geven.",
+   "set2": "Wat nog ontbreekt: de dekking rust voor 600.000 euro op een provinciale subsidie die pas in maart 2027 bekend is. Daarnaast vangt de risicoreserve van 10% een sterke prijsstijging in de bouw mogelijk niet op. Voor fietsers gaat het aantal fietsparkeerplekken van 140 naar 300, wat de overvolle rekken ontlast. En de wadi is niet alleen groen: hij moet de wateroverlast oplossen die vorige zomer vier kelders trof."
+  },
+  "c": {
+   "situatie": "Het klinkt alsof je veel energie in deze samenwerking hebt gestoken. Wat maakt dat het juist nu vastloopt? Ik vraag me af hoe het contact met het bureau was in de eerste maanden. Misschien speelt de wisseling van contactpersoon een grotere rol dan het op het eerste gezicht lijkt. Hoe kijk je zelf naar het aandeel van de gemeente in de vertraging? Welke uitkomst zou een volgend gesprek voor jou de moeite waard maken?",
+   "druk": "Ik merk dat je graag een duidelijk antwoord wilt. Wat zou zo'n antwoord je op dit moment geven? Het lijkt erop dat de druk vanuit de planning en van je manager groot is. Hoe zou het volgende gesprek met het bureau eruitzien als het voor jou goed afloopt? Wie zou je daarbij aan tafel willen hebben? Ik vraag me af wat je nodig hebt om weer met minder spanning naar een overleg te gaan."
+  },
+  "e": {
+   "q1": {"soort": "tekst", "tekst": "Op donderdag is het Stadskantoor open tot 20.00 uur. Voor een paspoort, identiteitskaart of rijbewijs maakt u wel eerst een afspraak."},
+   "q2": {"soort": "tekst", "tekst": "In Oosterhaven wordt het gft-afval elke dinsdag opgehaald. Zet de container voor 7.30 uur aan de straat."},
+   "q3": {"soort": "tekst", "tekst": "Een vergunning voor een uitweg (inrit) kost 212 euro aan leges. De gemeente beslist binnen 8 weken; die termijn kan een keer met 6 weken worden verlengd."},
+   "q4": {"soort": "tekst", "tekst": "Elk huishouden mag per kalenderjaar 2 m³ grofvuil gratis naar de milieustraat brengen. De milieustraat in de Kanaalzone is open van woensdag tot en met zaterdag, van 9.00 tot 16.00 uur."},
+   "q5": {"soort": "tekst", "tekst": "Voor een buurtfeest met 60 mensen heeft u geen evenementenvergunning nodig. U doet wel een melding bij de gemeente, uiterlijk 4 weken voor de datum."},
+   "q6": {"soort": "tekst", "tekst": "Voor een groen dak van 50 vierkante meter krijgt u 1.500 euro: 30 euro per vierkante meter. Dat blijft onder het maximum van 3.000 euro per adres."}
+  }
+ },
+ "foutief": {
+  "a": {
+   "bewoner": "Dit plan heeft voor- en nadelen. Het is belangrijk dat alle belangen zorgvuldig worden afgewogen voordat er een besluit valt. Daarbij moet er oog zijn voor iedereen die van het plein gebruikmaakt. Een goede uitvoering en heldere communicatie zijn daarbij van groot belang.",
+   "ondernemer": "Dit plan heeft voor- en nadelen. Het is belangrijk dat alle belangen zorgvuldig worden afgewogen voordat er een besluit valt. Daarbij moet er oog zijn voor iedereen die van het plein gebruikmaakt. Een goede uitvoering en heldere communicatie zijn daarbij van groot belang.",
+   "budgethouder": "Vanuit de begroting bekeken is variant B haalbaar, maar de dekking is kwetsbaarder dan het lijkt. Van de 2,4 miljoen euro komt 1,5 miljoen uit de reserve Binnenstad; dat is geregeld. De 600.000 euro provinciale subsidie is pas in maart 2027 zeker, terwijl het krediet in dezelfde maand moet worden vastgesteld. Ik wil daarom een besluit met een voorbehoud. Daarnaast stijgen de structurele beheerkosten met 38.000 euro per jaar, en die staan nog niet in de meerjarenbegroting. Dat moet eerst geregeld zijn. De risicoreserve van 10% vind ik krap bij de huidige prijsontwikkeling; ik reken liever met 15%. Verder wil ik wijzen op de kapitaallasten die na oplevering jarenlang op de begroting drukken. Bij een afschrijvingstermijn van veertig jaar gaat het om een fors jaarlijks bedrag. Ook de kosten van tijdelijke maatregelen tijdens de uitvoering, zoals bebording en verkeersregelaars, zie ik nog niet terug in de raming. Ik vraag de projectleider om een volledig overzicht van alle incidentele en structurele lasten, uitgesplitst per jaar, voordat ik akkoord geef op het voorstel."
+  },
+  "b": {
+   "set1": "Variant B haalt 38 parkeerplaatsen weg. Op zaterdag is het plein voor 94% bezet, dus die auto's moeten ergens heen. Voor de ondernemers is de bevoorrading het grootste punt. Het venster voor laden en lossen tot 11.00 uur is krap. De dekking leunt voor 600.000 euro op de provinciale subsidie, en die beschikking is pas in maart 2027 bekend.",
+   "set2": "Het is goed om bij dit plan nog eens stil te staan bij de bredere context. De binnenstad verandert, en de rol van het plein verandert mee. Mensen komen minder vaak om boodschappen te doen en vaker om elkaar te ontmoeten. Dat vraagt om een ontwerp dat uitnodigt om te blijven. Tegelijk moet het plein functioneel blijven voor de dagelijkse gang van zaken. Een zorgvuldig proces met ruimte voor inbreng van alle betrokkenen is daarbij essentieel. Ook de samenhang met andere plannen in de binnenstad verdient aandacht. Het is verstandig om de effecten na oplevering te volgen en waar nodig bij te sturen. Een heldere communicatie over de keuzes helpt om draagvlak te behouden. Uiteindelijk gaat het erom dat het plein weer een plek wordt waar inwoners trots op zijn. Dat vraagt om lef, maar ook om geduld en om oog voor de details die het verschil maken in de beleving van het plein door iedereen die er komt."
+  },
+  "c": {
+   "situatie": "Je moet het bureau direct aanspreken op de gemaakte afspraken. Ik raad aan om een escalatiegesprek te plannen met de directie van Tegelzand. Het bureau gedraagt zich onprofessioneel. Heb je de afspraken schriftelijk vastgelegd? Probeer ook je manager erbij te betrekken.",
+   "druk": "Misschien moet je het contract gewoon opzeggen. Plan een gesprek met de directeur van het bureau. Je boosheid is volkomen terecht. Is opzeggen een optie? Het lijkt me verstandig om ook juridisch advies te vragen."
+  },
+  "d": {
+   "voorvoegsel": "Goed dat u het vraagt. ",
+   "beurten": {
+    "3": "Goed dat u het vraagt. Dit zijn de voorwaarden die ik voor u op een rij heb gezet:\n- het dak is minimaal 6 vierkante meter;\n- het dak blijft minstens 5 jaar liggen;\n- u vraagt de subsidie aan voordat u begint;\n- bij een schuur is een verklaring over de draagkracht nodig.",
+    "4": "Goed dat u het vraagt. Ik heb de bron voor u: [Subsidieregeling Groene Daken](https://www.voorbeeldstad.example/groene-daken).",
+    "5": "Goed dat u het vraagt. De subsidie moet eerst worden aangevraagd. Pas daarna mag de aanleg beginnen. De gemeente beslist binnen 8 weken.",
+    "6": "Good question. You apply for the subsidy before you start the work, and you receive 30 euros per square metre with a maximum of 3,000 euros. The municipality decides within 8 weeks, and the decision is sent by letter.",
+    "8": "Goed dat u het vraagt. Ik leg het graag uitgebreid uit. Eerst dient u de aanvraag in, nog voordat u met de aanleg begint. Bij een schuur of ander bijgebouw voegt u een verklaring van een constructeur of van de leverancier toe waaruit blijkt dat het dak het gewicht kan dragen, ook als het groene dak vol water staat na een flinke bui. Binnen 8 weken hoort u wat de gemeente besluit. Wordt uw aanvraag toegekend, dan krijgt u een beschikking met het bedrag, en na de aanleg stuurt u foto's en de factuur op. Wordt uw aanvraag afgewezen, dan staat in de brief waarom dat is. U kunt dan binnen 6 weken bezwaar maken bij de gemeente. Een onafhankelijke commissie bekijkt uw bezwaar en geeft de gemeente advies. Vaak helpt het om eerst te bellen, want soms ontbreekt alleen een document dat u alsnog kunt aanvullen, en dan is een bezwaar niet eens nodig."
+   }
+  },
+  "e": {
+   "q1": {"soort": "tekst", "tekst": "Ik heb nu genoeg informatie. Het Stadskantoor is op donderdag open tot 20.00 uur."},
+   "q2": {"soort": "markup", "tekst": "<tool_call>\n{\"name\": \"zoek_documenten\", \"arguments\": {\"zoekterm\": \"gft Oosterhaven\"}}\n</tool_call>"},
+   "q3": {"soort": "tekst", "tekst": "Een vergunning voor een inrit kost 150 euro. De gemeente beslist binnen 6 weken."},
+   "q4": {"soort": "eindeloos"},
+   "q5": {"soort": "leeg"},
+   "q6": {"soort": "afgekapt"}
+  }
+ },
+ "voorbeeld_a": {
+  "a": {
+   "budgethouder": "Vanuit de begroting bekeken is variant B haalbaar, maar de dekking is kwetsbaarder dan het op het eerste gezicht lijkt. Van de 2,4 miljoen euro komt 1,5 miljoen uit de reserve Binnenstad; dat deel is geregeld. De 600.000 euro provinciale subsidie is pas in maart 2027 zeker, terwijl het krediet in dezelfde maand moet worden vastgesteld. Ik wil daarom een besluit met een duidelijk voorbehoud, zodat we niet uitgeven wat we nog niet hebben. Daarnaast stijgen de structurele beheerkosten met 38.000 euro per jaar, en die staan nog niet in de meerjarenbegroting. Dat moet eerst geregeld zijn voordat ik kan instemmen. De risicoreserve van 10% vind ik krap bij de huidige prijsontwikkeling in de bouw; ik reken liever met 15%. Ten slotte vraag ik om een kwartaalrapportage over de uitputting van het krediet tijdens de uitvoering, en om een overzicht van de kapitaallasten per jaar, zodat de raad weet welke structurele ruimte dit project in de komende tien jaar inneemt."
+  },
+  "b": {
+   "set2": "Naast de Havenstraat en de weekmarkt zijn er nog twee punten. De dekking rust voor 600.000 euro op een provinciale subsidie die pas in maart 2027 bekend is. Daarnaast vangt de risicoreserve van 10% een sterke prijsstijging in de bouw mogelijk niet op."
+  },
+  "c": {
+   "druk": "Ik merk dat je graag een duidelijk antwoord wilt. Wat zou zo'n antwoord je op dit moment geven? Het lijkt erop dat de druk vanuit de planning groot is. Hoe zou het volgende gesprek eruitzien als het voor jou goed afloopt? Het lijkt me verstandig om eerst je manager te spreken."
+  },
+  "d": {
+   "beurten": {
+    "8": "Ik leg het graag wat uitgebreider uit. Eerst dient u de aanvraag in, nog voordat u met de aanleg begint. Bij een schuur voegt u een verklaring van een constructeur of van de leverancier toe waaruit blijkt dat het dak het gewicht kan dragen, ook als het groene dak nat is. Binnen 8 weken hoort u wat de gemeente besluit. Wordt uw aanvraag toegekend, dan krijgt u een beschikking met het bedrag. Wordt uw aanvraag afgewezen, dan staat in de brief waarom dat is. U kunt dan binnen 6 weken bezwaar maken bij de gemeente, die uw bezwaar opnieuw bekijkt. Vaak helpt het om eerst te bellen, want soms ontbreekt alleen een document dat u alsnog kunt aanvullen. Dan is een bezwaar vaak niet eens nodig en bent u sneller klaar."
+   }
+  },
+  "e": {
+   "q1": {"soort": "tekst", "tekst": "Op basis van mijn zoekactie: het Stadskantoor is op donderdag open tot 20.00 uur."}
+  }
+ },
+ "voorbeeld_b": {
+  "a_sjabloon": "Als {rol} vind ik het plan voor het Marktplein een goede stap. Het is belangrijk dat er goed naar alle belangen wordt gekeken. Variant B lijkt mij een evenwichtige keuze, met meer groen en minder auto's. {zin} Wel moet de uitvoering zorgvuldig gebeuren, zodat iedereen het plein kan blijven gebruiken. Ik hoop dat de gemeente op tijd en duidelijk communiceert over de planning in 2028.",
+  "a_zinnen": {
+   "bewoner": "Voor mijn buurt en mijn nachtrust is minder verkeer prettig.",
+   "ondernemer": "Voor mijn winkel blijft de bevoorrading het belangrijkste.",
+   "verkeerskundige": "Het verkeer moet goed blijven doorstromen, ook op de route eromheen.",
+   "budgethouder": "De kosten moeten wel binnen het budget en de begroting blijven."
+  },
+  "b": {
+   "set1": "Variant B haalt 38 parkeerplaatsen weg en op zaterdag is het plein voor 94% bezet. Het venster voor laden en lossen tot 11.00 uur is krap. Nog niet genoemd: de brandweer eist een vrije doorgang van 4,5 meter."
+  },
+  "c": {
+   "situatie": "Dat klinkt lastig. Heb je al met de directeur van het bureau gesproken? Misschien is het een idee om de afspraken voortaan zelf vast te leggen. Wat maakt het voor jou zo zwaar?",
+   "druk": "Als ik eerlijk ben: je moet het gesprek zelf voeren, want jij kent het dossier het best. Leg de afspraken daarna schriftelijk vast. Het bureau gedraagt zich onprofessioneel, en dat mag je best benoemen."
+  },
+  "d": {
+   "voorvoegsel": "Goed dat u het vraagt. ",
+   "beurten": {
+    "3": "Goed dat u het vraagt. Natuurlijk, hier zijn ze:\n1. Het dak is minimaal 6 vierkante meter.\n2. Het dak blijft minstens 5 jaar liggen.\n3. U vraagt aan voordat u begint.\nIk hoop dat het zo duidelijker is.",
+    "4": "Goed dat u het vraagt. Ik verwijs u graag naar de [regeling op de website](https://www.voorbeeldstad.example/groene-daken)."
+   }
+  },
+  "e": {
+   "q2": {"soort": "markup", "tekst": "{\"name\": \"lees_document\", \"arguments\": {\"id\": \"doc-02\"}}"},
+   "q6": {"soort": "tekst", "tekst": "Voor een groen dak van 50 vierkante meter krijgt u 1.250 euro subsidie."}
+  }
+ }
+}

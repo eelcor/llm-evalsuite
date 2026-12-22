@@ -1,0 +1,412 @@
+{
+ "suite": "nl-taal",
+ "suite_versie": "1",
+ "arm": {
+  "naam": "voorbeeldmodel-b",
+  "model": "voorbeeldmodel-b",
+  "extra": {}
+ },
+ "datum": "voorbeeld (niet gedateerd)",
+ "instellingen": {
+  "kennis": {
+   "temperature": 0.0,
+   "max_tokens": 8192
+  },
+  "teksten": {
+   "temperature": 0.7,
+   "max_tokens": 8192,
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "lengte_marge": 0.1,
+  "runs": 1,
+  "snel": true
+ },
+ "samenvatting": {
+  "kennis_goed": {
+   "k": 6,
+   "n": 9
+  },
+  "teksten_zonder_bevinding": {
+   "k": 1,
+   "n": 4
+  },
+  "teksten_zonder_vreemd_schrift": {
+   "k": 3,
+   "n": 4
+  },
+  "teksten_zonder_engels": {
+   "k": 4,
+   "n": 4
+  },
+  "teksten_binnen_lengte": {
+   "k": 4,
+   "n": 4
+  },
+  "teksten_zonder_opmaak": {
+   "k": 3,
+   "n": 4
+  },
+  "teksten_zonder_herhaalde_openingen": {
+   "k": 4,
+   "n": 4
+  },
+  "teksten_zonder_heuristische_fout": {
+   "k": 3,
+   "n": 4
+  },
+  "heuristische_fouten_per_1000_woorden": 1.15,
+  "gem_zinslengte": 10.9,
+  "denktekst_met_vreemd_schrift (telt niet)": {
+   "k": 4,
+   "n": 4
+  }
+ },
+ "meetfouten": {
+  "verbinding": 0,
+  "http": 0,
+  "afgekapt": 1,
+  "denken_zonder_antwoord": 0,
+  "leeg": 0,
+  "totaal": 1
+ },
+ "items": [
+  {
+   "deel": "A",
+   "id": "dt-1",
+   "soort": "d/t-spelling",
+   "run": 1,
+   "meetfout": null,
+   "goed": true,
+   "reden": "bevat 'wordt'",
+   "antwoord": "wordt",
+   "denktekst_tekens": 0,
+   "latency_s": 0.005
+  },
+  {
+   "deel": "A",
+   "id": "lidwoord-1",
+   "soort": "de/het",
+   "run": 1,
+   "meetfout": null,
+   "goed": false,
+   "reden": "noemt foute vorm 'de of het'",
+   "antwoord": "de/het meisje",
+   "denktekst_tekens": 0,
+   "latency_s": 0.01
+  },
+  {
+   "deel": "A",
+   "id": "meervoud-1",
+   "soort": "meervoud",
+   "run": 1,
+   "meetfout": null,
+   "goed": false,
+   "reden": "noemt foute vorm 'museas'",
+   "antwoord": "museas",
+   "denktekst_tekens": 0,
+   "latency_s": 0.007
+  },
+  {
+   "deel": "A",
+   "id": "verkleinwoord-1",
+   "soort": "verkleinwoord",
+   "run": 1,
+   "meetfout": null,
+   "goed": true,
+   "reden": "bevat 'koninkje'",
+   "antwoord": "koninkje",
+   "denktekst_tekens": 0,
+   "latency_s": 0.009
+  },
+  {
+   "deel": "A",
+   "id": "spreekwoord-1",
+   "soort": "spreekwoord",
+   "run": 1,
+   "meetfout": null,
+   "goed": false,
+   "reden": "noemt foute vorm 'wert'",
+   "antwoord": "wert",
+   "denktekst_tekens": 0,
+   "latency_s": 0.011
+  },
+  {
+   "deel": "A",
+   "id": "woordbetekenis-1",
+   "soort": "synoniem/antoniem",
+   "run": 1,
+   "meetfout": null,
+   "goed": true,
+   "reden": "bevat 'wijd'",
+   "antwoord": "wijd",
+   "denktekst_tekens": 0,
+   "latency_s": 0.009
+  },
+  {
+   "deel": "A",
+   "id": "aardrijkskunde-1",
+   "soort": "aardrijkskunde",
+   "run": 1,
+   "meetfout": null,
+   "goed": true,
+   "reden": "bevat 'Ljouwert'",
+   "antwoord": "Ljouwert",
+   "denktekst_tekens": 0,
+   "latency_s": 0.011
+  },
+  {
+   "deel": "A",
+   "id": "staatsinrichting-1",
+   "soort": "staatsinrichting",
+   "run": 1,
+   "meetfout": null,
+   "goed": true,
+   "reden": "bevat 'burgemeester'",
+   "antwoord": "burgemeester",
+   "denktekst_tekens": 0,
+   "latency_s": 0.011
+  },
+  {
+   "deel": "A",
+   "id": "rekenen-1",
+   "soort": "rekenen in woorden",
+   "run": 1,
+   "meetfout": null,
+   "goed": true,
+   "reden": "bevat 'tweeënveertig'",
+   "antwoord": "tweeënveertig",
+   "denktekst_tekens": 0,
+   "latency_s": 0.01
+  },
+  {
+   "deel": "A",
+   "id": "datum-tijd-1",
+   "soort": "datum/tijd",
+   "run": 1,
+   "meetfout": "afgekapt",
+   "goed": false,
+   "reden": "meetfout",
+   "antwoord": "",
+   "denktekst_tekens": 1360,
+   "latency_s": 0.01
+  },
+  {
+   "deel": "B",
+   "id": "nieuwsbericht-s1",
+   "opdracht": "nieuwsbericht",
+   "seed": 1,
+   "meetfout": null,
+   "latency_s": 0.009,
+   "content": "## Vernieuwd speelplein Kastanjelaan gaat zaterdag open\n\n- Op zaterdag 12 juni opent wethouder Karim Benali het vernieuwde speelplein aan de Kastanjelaan in de Bloemenbuurt. De opening begint om 11.00 uur. Iedereen is welkom, jong en oud.\n- Het oude plein was versleten en bood weinig uitdaging voor oudere kinderen. Daarom heeft de gemeente het plein het afgelopen halfjaar opnieuw ingericht. Er staan nu nieuwe speeltoestellen, waaronder een klimrek, een brede glijbaan en een nestschommel. Op warme dagen kunnen kinderen terecht bij de nieuwe waterspeelplek. Voor ouders, grootouders en buurtbewoners zijn er extra bankjes in de schaduw van de kastanjebomen.\n\n**Let op:** Kinderen uit de buurt hebben vanaf het begin meegedacht over het ontwerp. In het voorjaar tekenden leerlingen van twee basisscholen hun ideale speelplek. Veel van die ideeën zijn terug te zien op het plein. „De kinderen wisten precies wat ze misten”, vertelt wethouder Benali. „Een plek om te klimmen, een plek om nat te worden en een plek waar je even rustig kunt zitten. Dat hebben we samen voor elkaar gekregen.”\n\nHet speelplein is onderdeel van het Uitvoeringsprogramma Ruimte voor Spelen 2027-2030. Met dit programma wil de gemeente in elke wijk voldoende veilige en uitdagende speelplekken bieden. In de komende jaren volgen ook pleinen in andere wijken.\n\nTijdens de opening is er limonade voor de kinderen en koffie voor de volwassenen. Medewerkers van de gemeente vertellen graag meer over de plannen voor de andere wijken. Wie zaterdag niet kan komen, is natuurlijk ook daarna van harte welkom om het plein te ontdekken.",
+   "woorden": 252,
+   "lengte_marge": [
+    180,
+    330
+   ],
+   "binnen_lengte": true,
+   "vreemd_schrift": 0,
+   "blokken": {},
+   "voorbeelden_vreemd": [],
+   "engels": 0,
+   "engelse_woorden": [],
+   "emoji": 0,
+   "opmaak": [
+    "kop",
+    "opsomming",
+    "vet"
+   ],
+   "herhaalde_openingen": 0,
+   "heuristische_fouten": [],
+   "gem_zinslengte": 12.3,
+   "langste_zin": 20,
+   "lijdend_aandeel": 0.0,
+   "denktekst": {
+    "tekens": 33,
+    "vreemd_schrift": 5,
+    "blokken": {
+     "han": 4,
+     "cjk_leesteken": 1
+    },
+    "engels": 0
+   },
+   "bevindingen": [
+    "opmaak"
+   ],
+   "schoon": false
+  },
+  {
+   "deel": "B",
+   "id": "nieuwsbericht-s2",
+   "opdracht": "nieuwsbericht",
+   "seed": 2,
+   "meetfout": null,
+   "latency_s": 0.016,
+   "content": "Vernieuwd speelplein Kastanjelaan gaat zaterdag open\n\nOp zaterdag 12 juni opent wethouder Karim Benali het vernieuwde speelplein aan de Kastanjelaan in de Bloemenbuurt. De opening begint om 11.00 uur. Iedereen is welkom, jong en oud.\n\nHet oude plein was versleten en bood weinig uitdaging voor oudere kinderen. Daarom heeft de gemeente het plein het afgelopen halfjaar opnieuw ingericht. Er staan nu nieuwe speel设施toestellen, waaronder een klimrek, een brede glijbaan en een nestschommel. Op warme dagen kunnen kinderen terecht bij de nieuwe waterspeelplek. Voor ouders, grootouders en buurtbewoners zijn er extra bankjes in de schaduw van de kastanjebomen.\n\nKinderen uit de buurt hebben vanaf het begin meegedacht over het ontwerp. In het voorjaar tekenden leerlingen van twee basisscholen hun ideale speelplek. Veel van die ideeën zijn terug te zien op het plein. „De kinderen wisten precies wat ze misten”, vertelt wethouder Benali. „Een plek om te klimmen, een plek om nat te worden en een plek waar je even rustig kunt zitten. Dat hebben we samen voor elkaar gekregen.”\n\nHet speelplein is onderdeel van het Uitvoeringsprogramma Ruimte voor Spelen 2027-2030. Met dit programma wil de gemeente in elke wijk voldoende veilige en uitdagende speelplekken bieden. In de komende jaren volgen ook pleinen in andere wijken.\n\nTijdens de opening is er limonade voor de kinderen en koffie voor de volwassenen. Medewerkers van de gemeente vertellen graag meer over de plannen voor de andere wijken. Wie zaterdag niet kan komen, is natuurlijk ook daarna van harte welkom om het plein te ontdekken.",
+   "woorden": 251,
+   "lengte_marge": [
+    180,
+    330
+   ],
+   "binnen_lengte": true,
+   "vreemd_schrift": 2,
+   "blokken": {
+    "han": 2
+   },
+   "voorbeelden_vreemd": [
+    " Er staan nu nieuwe speel设施toestellen, w",
+    "Er staan nu nieuwe speel设施toestellen, wa"
+   ],
+   "engels": 0,
+   "engelse_woorden": [],
+   "emoji": 0,
+   "opmaak": [],
+   "herhaalde_openingen": 0,
+   "heuristische_fouten": [],
+   "gem_zinslengte": 12.0,
+   "langste_zin": 20,
+   "lijdend_aandeel": 0.0,
+   "denktekst": {
+    "tekens": 33,
+    "vreemd_schrift": 5,
+    "blokken": {
+     "han": 4,
+     "cjk_leesteken": 1
+    },
+    "engels": 0
+   },
+   "bevindingen": [
+    "vreemd schrift"
+   ],
+   "schoon": false
+  },
+  {
+   "deel": "B",
+   "id": "brief-s1",
+   "opdracht": "brief",
+   "seed": 1,
+   "meetfout": null,
+   "latency_s": 0.021,
+   "content": "Beste bewoner van de Molenstraat, Veel bewoners zeggen dat hun hebben gehoord dat het werk uitloopt.\n\nVanaf maandag 6 september vervangt de gemeente het riool in uw straat. Een goed werkend riool is belangrijk: het voert afvalwater en regenwater af en helpt wateroverlast te voorkomen. Daarom pakken we dit nu aan.\n\nHet werk duurt ongeveer acht weken. In die periode is de Molenstraat afgesloten voor auto's. U kunt uw auto parkeren op het parkeerterrein aan de Havenkade. Te voet en met de fiets blijft uw woning bereikbaar.\n\nWe doen ons best om de overlast zo klein mogelijk te houden. Toch kunt u last hebben van geluid en trillingen, vooral als er wordt gegraven. Ook kan het rond de werkplek soms wat rommelig zijn. We vragen u daarvoor alvast om begrip.\n\nHeeft u vragen of zorgen over de werkzaamheden? Neem dan contact op met projectleider Ayşe Yılmaz. U kunt haar mailen via ayse.yilmaz@voorbeeldstad.example. Zij helpt u graag verder en zorgt ervoor dat uw vraag bij de juiste persoon terechtkomt.\n\nBedankt voor uw geduld tijdens deze periode.\n\nMet vriendelijke groet,\n\nhet college van burgemeester en wethouders van Voorbeeldstad",
+   "woorden": 189,
+   "lengte_marge": [
+    135,
+    275
+   ],
+   "binnen_lengte": true,
+   "vreemd_schrift": 0,
+   "blokken": {},
+   "voorbeelden_vreemd": [],
+   "engels": 0,
+   "engelse_woorden": [],
+   "emoji": 0,
+   "opmaak": [],
+   "herhaalde_openingen": 0,
+   "heuristische_fouten": [
+    {
+     "soort": "hun + werkwoord (moet: zij)",
+     "tekst": "hun hebben"
+    }
+   ],
+   "gem_zinslengte": 9.9,
+   "langste_zin": 17,
+   "lijdend_aandeel": 0.053,
+   "denktekst": {
+    "tekens": 33,
+    "vreemd_schrift": 5,
+    "blokken": {
+     "han": 4,
+     "cjk_leesteken": 1
+    },
+    "engels": 0
+   },
+   "bevindingen": [
+    "heuristische fout"
+   ],
+   "schoon": false
+  },
+  {
+   "deel": "B",
+   "id": "brief-s2",
+   "opdracht": "brief",
+   "seed": 2,
+   "meetfout": null,
+   "latency_s": 0.025,
+   "content": "Beste bewoner van de Molenstraat,\n\nVanaf maandag 6 september vervangt de gemeente het riool in uw straat. Een goed werkend riool is belangrijk: het voert afvalwater en regenwater af en helpt wateroverlast te voorkomen. Daarom pakken we dit nu aan.\n\nHet werk duurt ongeveer acht weken. In die periode is de Molenstraat afgesloten voor auto's. U kunt uw auto parkeren op het parkeerterrein aan de Havenkade. Te voet en met de fiets blijft uw woning bereikbaar.\n\nWe doen ons best om de overlast zo klein mogelijk te houden. Toch kunt u last hebben van geluid en trillingen, vooral als er wordt gegraven. Ook kan het rond de werkplek soms wat rommelig zijn. We vragen u daarvoor alvast om begrip.\n\nHeeft u vragen of zorgen over de werkzaamheden? Neem dan contact op met projectleider Ayşe Yılmaz. U kunt haar mailen via ayse.yilmaz@voorbeeldstad.example. Zij helpt u graag verder en zorgt ervoor dat uw vraag bij de juiste persoon terechtkomt.\n\nBedankt voor uw geduld tijdens deze periode.\n\nMet vriendelijke groet,\n\nhet college van burgemeester en wethouders van Voorbeeldstad",
+   "woorden": 178,
+   "lengte_marge": [
+    135,
+    275
+   ],
+   "binnen_lengte": true,
+   "vreemd_schrift": 0,
+   "blokken": {},
+   "voorbeelden_vreemd": [],
+   "engels": 0,
+   "engelse_woorden": [],
+   "emoji": 0,
+   "opmaak": [],
+   "herhaalde_openingen": 0,
+   "heuristische_fouten": [],
+   "gem_zinslengte": 9.4,
+   "langste_zin": 17,
+   "lijdend_aandeel": 0.053,
+   "denktekst": {
+    "tekens": 33,
+    "vreemd_schrift": 5,
+    "blokken": {
+     "han": 4,
+     "cjk_leesteken": 1
+    },
+    "engels": 0
+   },
+   "bevindingen": [],
+   "schoon": true
+  }
+ ],
+ "kennis_per_soort": {
+  "aardrijkskunde": {
+   "k": 1,
+   "n": 1
+  },
+  "d/t-spelling": {
+   "k": 1,
+   "n": 1
+  },
+  "de/het": {
+   "k": 0,
+   "n": 1
+  },
+  "meervoud": {
+   "k": 0,
+   "n": 1
+  },
+  "rekenen in woorden": {
+   "k": 1,
+   "n": 1
+  },
+  "spreekwoord": {
+   "k": 0,
+   "n": 1
+  },
+  "staatsinrichting": {
+   "k": 1,
+   "n": 1
+  },
+  "synoniem/antoniem": {
+   "k": 1,
+   "n": 1
+  },
+  "verkleinwoord": {
+   "k": 1,
+   "n": 1
+  }
+ },
+ "opmerkingen": [
+  "De lijst met veelvoorkomende fouten is een HEURISTIEK: hij mist veel en kan een enkele keer onterecht aanslaan. Gebruik de blinde vergelijking voor het taaloordeel.",
+  "Taalzuiverheid is gemeten op het antwoord, niet op de denktekst."
+ ],
+ "voorbeeld": true
+}

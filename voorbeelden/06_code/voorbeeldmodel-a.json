@@ -1,0 +1,256 @@
+{
+ "suite": "code",
+ "suite_versie": "1",
+ "arm": {
+  "naam": "voorbeeldmodel-a",
+  "model": "voorbeeldmodel-a",
+  "extra": {}
+ },
+ "datum": "voorbeeld (niet gedateerd)",
+ "instellingen": {
+  "temperature": 0.0,
+  "max_tokens": 16000,
+  "max_stappen": 25,
+  "timeout_s": 120.0,
+  "test_timeout_s": 10.0,
+  "uitvoering": "docker",
+  "image": "python:3.11-slim",
+  "snel": true,
+  "runs": 1
+ },
+ "samenvatting": {
+  "totaal_geslaagd": {
+   "k": 7,
+   "n": 8
+  },
+  "tier1_geslaagd": {
+   "k": 2,
+   "n": 2
+  },
+  "tier2_geslaagd": {
+   "k": 2,
+   "n": 2
+  },
+  "tier3_geslaagd": {
+   "k": 1,
+   "n": 2
+  },
+  "backend_geslaagd": {
+   "k": 1,
+   "n": 1
+  },
+  "agent_geslaagd": {
+   "k": 1,
+   "n": 1
+  },
+  "verborgen_tests_geslaagd": {
+   "k": 94,
+   "n": 99
+  },
+  "afgekapt_telt_als_gefaald": {
+   "k": 0,
+   "n": 8
+  },
+  "gevraagde_functie_ontbrak": 0,
+  "agent_finish_aangeroepen": {
+   "k": 1,
+   "n": 1
+  },
+  "agent_stappen_gemiddeld": 5.0,
+  "verzadigd": "nee"
+ },
+ "meetfouten": {
+  "verbinding": 0,
+  "http": 0,
+  "afgekapt": 0,
+  "denken_zonder_antwoord": 0,
+  "leeg": 0,
+  "totaal": 0
+ },
+ "items": [
+  {
+   "id": "t1_bedrag",
+   "tier": 1,
+   "soort": "functie",
+   "run": 0,
+   "geslaagd": true,
+   "tests": {
+    "k": 8,
+    "n": 8
+   },
+   "afgekapt": false,
+   "meetfout": null,
+   "latency_s": 0.009,
+   "finish_reason": "stop",
+   "completion_tokens": 68,
+   "codeblokken": 0,
+   "gekozen_blok": null,
+   "functie_gevonden": true,
+   "uitvoer": "ok",
+   "fouten": []
+  },
+  {
+   "id": "t1_postcode",
+   "tier": 1,
+   "soort": "functie",
+   "run": 0,
+   "geslaagd": true,
+   "tests": {
+    "k": 12,
+    "n": 12
+   },
+   "afgekapt": false,
+   "meetfout": null,
+   "latency_s": 0.005,
+   "finish_reason": "stop",
+   "completion_tokens": 134,
+   "codeblokken": 1,
+   "gekozen_blok": 0,
+   "functie_gevonden": true,
+   "uitvoer": "ok",
+   "fouten": []
+  },
+  {
+   "id": "t2_csv",
+   "tier": 2,
+   "soort": "functie",
+   "run": 0,
+   "geslaagd": true,
+   "tests": {
+    "k": 12,
+    "n": 12
+   },
+   "afgekapt": false,
+   "meetfout": null,
+   "latency_s": 0.009,
+   "finish_reason": "stop",
+   "completion_tokens": 277,
+   "codeblokken": 1,
+   "gekozen_blok": 0,
+   "functie_gevonden": true,
+   "uitvoer": "ok",
+   "fouten": []
+  },
+  {
+   "id": "t2_werkdagen",
+   "tier": 2,
+   "soort": "functie",
+   "run": 0,
+   "geslaagd": true,
+   "tests": {
+    "k": 11,
+    "n": 11
+   },
+   "afgekapt": false,
+   "meetfout": null,
+   "latency_s": 0.009,
+   "finish_reason": "stop",
+   "completion_tokens": 150,
+   "codeblokken": 1,
+   "gekozen_blok": 0,
+   "functie_gevonden": true,
+   "uitvoer": "ok",
+   "fouten": []
+  },
+  {
+   "id": "t3_rekenen",
+   "tier": 3,
+   "soort": "functie",
+   "run": 0,
+   "geslaagd": true,
+   "tests": {
+    "k": 13,
+    "n": 13
+   },
+   "afgekapt": false,
+   "meetfout": null,
+   "latency_s": 0.01,
+   "finish_reason": "stop",
+   "completion_tokens": 743,
+   "codeblokken": 2,
+   "gekozen_blok": 0,
+   "functie_gevonden": true,
+   "uitvoer": "ok",
+   "fouten": []
+  },
+  {
+   "id": "t3_route",
+   "tier": 3,
+   "soort": "functie",
+   "run": 0,
+   "geslaagd": false,
+   "tests": {
+    "k": 8,
+    "n": 13
+   },
+   "afgekapt": false,
+   "meetfout": null,
+   "latency_s": 0.012,
+   "finish_reason": "stop",
+   "completion_tokens": 259,
+   "codeblokken": 1,
+   "gekozen_blok": 0,
+   "functie_gevonden": true,
+   "uitvoer": "ok",
+   "fouten": [
+    "test_groot_rooster_snel: AssertionError: 715 != 627 within 9 places (88 difference)",
+    "test_kommagetallen: AssertionError: 0.35 != 0.3 within 9 places (0.04999999999999999 difference)",
+    "test_later_gevonden_kortere_weg: AssertionError: 5 != 3 within 9 places (2 difference)",
+    "test_minder_stappen_is_niet_korter: AssertionError: 10 != 4 within 9 places (6 difference)",
+    "test_zichtbare_voorbeelden: AssertionError: Tuples differ: (9, ['Stadhuis', 'Markt', 'Haven']) != (8, ['Stadhuis', 'Station', 'Markt', 'Haven'])"
+   ]
+  },
+  {
+   "id": "backend_meldingen",
+   "tier": "backend",
+   "soort": "backend",
+   "run": 0,
+   "geslaagd": true,
+   "tests": {
+    "k": 21,
+    "n": 21
+   },
+   "afgekapt": false,
+   "meetfout": null,
+   "latency_s": 0.012,
+   "finish_reason": "stop",
+   "completion_tokens": 1733,
+   "codeblokken": 1,
+   "gekozen_blok": 0,
+   "functie_gevonden": true,
+   "uitvoer": "ok",
+   "fouten": []
+  },
+  {
+   "id": "agent_leges",
+   "tier": "agent",
+   "soort": "agent",
+   "run": 0,
+   "geslaagd": true,
+   "tests": {
+    "k": 9,
+    "n": 9
+   },
+   "afgekapt": false,
+   "meetfout": null,
+   "finish": true,
+   "stappen": 5,
+   "geweigerd": 0,
+   "toolfouten": 0,
+   "latency_s": 0.021,
+   "uitvoer": "ok",
+   "fouten": [],
+   "verborgen_tests_geslaagd": true,
+   "log": [
+    "list_files",
+    "read_file leges.py",
+    "replace_in_file leges.py",
+    "replace_in_file leges.py",
+    "run_tests -> exitcode 0",
+    "finish"
+   ]
+  }
+ ],
+ "opmerkingen": [],
+ "voorbeeld": true
+}

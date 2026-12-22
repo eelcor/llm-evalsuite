@@ -1,0 +1,74 @@
+{
+ "_uitleg": "Fictieve, generieke tools van de gemeente Voorbeeldstad. Parameters van verschillende soorten: integer, boolean, enum, array van objecten, genest object, en parameters met anyOf of oneOf ZONDER type op het hoogste niveau (opmerking, huisnummer, periode, locatie, kanaal).",
+ "tools": [
+  {"type": "function", "function": {
+   "name": "afspraak_inplannen",
+   "description": "Plant een afspraak in bij de publieksbalie.",
+   "parameters": {"type": "object", "properties": {
+     "onderwerp": {"type": "string", "enum": ["paspoort", "identiteitskaart", "rijbewijs", "verhuizing", "huwelijk"]},
+     "datum": {"type": "string", "description": "datum als JJJJ-MM-DD"},
+     "tijd": {"type": "string", "description": "tijd als UU:MM"},
+     "aantal_personen": {"type": "integer", "minimum": 1, "maximum": 6},
+     "tolk_nodig": {"type": "boolean"},
+     "opmerking": {"anyOf": [{"type": "string"}, {"type": "null"}], "description": "vrije opmerking, of null als er geen is"}},
+    "required": ["onderwerp", "datum", "tijd", "aantal_personen", "tolk_nodig"]}}},
+  {"type": "function", "function": {
+   "name": "melding_registreren",
+   "description": "Registreert een melding over de openbare ruimte.",
+   "parameters": {"type": "object", "properties": {
+     "categorie": {"type": "string", "enum": ["verlichting", "afval", "groen", "wegdek", "overlast"]},
+     "omschrijving": {"type": "string", "minLength": 5},
+     "locatie": {"description": "een adres (straat + huisnummer) OF een punt in het kaartraster van de gemeente (x, y in meters)",
+      "oneOf": [
+       {"type": "object", "properties": {"straat": {"type": "string"}, "huisnummer": {"type": "integer"}},
+        "required": ["straat", "huisnummer"], "additionalProperties": false},
+       {"type": "object", "properties": {"x": {"type": "integer"}, "y": {"type": "integer"}},
+        "required": ["x", "y"], "additionalProperties": false}]},
+     "spoed": {"type": "boolean"}},
+    "required": ["categorie", "omschrijving", "locatie", "spoed"]}}},
+  {"type": "function", "function": {
+   "name": "adres_opzoeken",
+   "description": "Zoekt een adres op in de adresregistratie.",
+   "parameters": {"type": "object", "properties": {
+     "postcode": {"type": "string", "description": "postcode, bijv. 1234 AB"},
+     "huisnummer": {"anyOf": [{"type": "integer"}, {"type": "string"}], "description": "huisnummer, eventueel met letter: 12 of \"12a\""}},
+    "required": ["postcode", "huisnummer"]}}},
+  {"type": "function", "function": {
+   "name": "rapport_genereren",
+   "description": "Maakt een overzichtsrapport van meldingen.",
+   "parameters": {"type": "object", "properties": {
+     "soort": {"type": "string", "enum": ["maand", "kwartaal", "jaar"]},
+     "jaar": {"type": "integer", "minimum": 2020, "maximum": 2035},
+     "periode": {"anyOf": [{"type": "integer"}, {"type": "string"}, {"type": "null"}], "description": "maand- of kwartaalnummer; null bij een jaarrapport"},
+     "wijken": {"type": "array", "items": {"type": "string", "enum": ["Oude Centrum", "Oosterhaven", "De Weiden", "Kanaalzone", "Bloemenbuurt", "Polderzicht"]}},
+     "opties": {"type": "object", "properties": {
+       "grafieken": {"type": "boolean"},
+       "formaat": {"type": "string", "enum": ["pdf", "csv"]}},
+      "required": ["grafieken", "formaat"], "additionalProperties": false}},
+    "required": ["soort", "jaar", "periode", "wijken", "opties"]}}},
+  {"type": "function", "function": {
+   "name": "materiaal_bestellen",
+   "description": "Bestelt afvalbakken of zakken voor een adres.",
+   "parameters": {"type": "object", "properties": {
+     "regels": {"type": "array", "minItems": 1, "items": {"type": "object", "properties": {
+       "artikel": {"type": "string", "enum": ["gft-bak", "papierbak", "restafvalbak", "afvalzakken"]},
+       "aantal": {"type": "integer", "minimum": 1}},
+      "required": ["artikel", "aantal"], "additionalProperties": false}},
+     "afleveradres": {"type": "object", "properties": {
+       "straat": {"type": "string"}, "huisnummer": {"type": "integer"}, "postcode": {"type": "string"}},
+      "required": ["straat", "huisnummer", "postcode"]},
+     "spoed": {"type": "boolean"}},
+    "required": ["regels", "afleveradres"]}}},
+  {"type": "function", "function": {
+   "name": "herinnering_versturen",
+   "description": "Verstuurt een herinnering aan een inwoner, per e-mail of per sms.",
+   "parameters": {"type": "object", "properties": {
+     "kanaal": {"description": "precies een van beide: {\"email\": ...} of {\"telefoon\": ...}",
+      "oneOf": [
+       {"type": "object", "properties": {"email": {"type": "string"}}, "required": ["email"], "additionalProperties": false},
+       {"type": "object", "properties": {"telefoon": {"type": "string"}}, "required": ["telefoon"], "additionalProperties": false}]},
+     "onderwerp": {"type": "string", "minLength": 3},
+     "dagen_vooraf": {"type": "integer", "minimum": 0, "maximum": 14}},
+    "required": ["kanaal", "onderwerp", "dagen_vooraf"]}}}
+ ]
+}

@@ -1,0 +1,13 @@
+# lokale instellingen en sleutels
+config.lokaal.json
+.env
+.env.*
+*.key
+# uitvoer van echte runs (kan endpoint- en modelinformatie bevatten)
+resultaten/
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
+# werkmappen
+.werk/

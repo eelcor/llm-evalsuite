@@ -1,0 +1,253 @@
+{
+ "suite": "extractie",
+ "suite_versie": "1",
+ "arm": {
+  "naam": "voorbeeldmodel-a",
+  "model": "voorbeeldmodel-a",
+  "extra": {}
+ },
+ "datum": "voorbeeld (niet gedateerd)",
+ "instellingen": {
+  "temperature": 0.0,
+  "max_tokens": 4096,
+  "json_modus": true,
+  "runs": 1
+ },
+ "samenvatting": {
+  "f1_gemiddeld": 0.979,
+  "geldige_json": {
+   "k": 5,
+   "n": 5
+  },
+  "entiteit_recall": {
+   "k": 81,
+   "n": 81
+  },
+  "entiteit_precisie": {
+   "k": 81,
+   "n": 83
+  },
+  "entiteit_precisie_mild": {
+   "k": 81,
+   "n": 82
+  },
+  "type_correct": {
+   "k": 80,
+   "n": 81
+  },
+  "verzonnen_entiteiten": 0,
+  "extra_entiteiten_in_bron": 1,
+  "dubbele_entiteiten": 1,
+  "relatie_recall": {
+   "k": 68,
+   "n": 72
+  },
+  "relatie_precisie": {
+   "k": 68,
+   "n": 68
+  },
+  "predicaat_buiten_lijst": 0,
+  "f1_entiteiten_gem": 0.987,
+  "f1_relaties_gem": 0.972,
+  "ongeldige_json": 0,
+  "schema_afwijkingen": 0
+ },
+ "meetfouten": {
+  "verbinding": 0,
+  "http": 0,
+  "afgekapt": 0,
+  "denken_zonder_antwoord": 0,
+  "leeg": 0,
+  "totaal": 0
+ },
+ "items": [
+  {
+   "id": "01_subsidieregeling_groene_daken",
+   "meetfout": null,
+   "content": "{\"entiteiten\": [{\"naam\": \"Gemeente Voorbeeldstad\", \"type\": \"organisatie\"}, {\"naam\": \"Stimuleringsregeling Dakgroen 2022\", \"type\": \"regeling\"}, {\"naam\": \"Subsidieregeling Groene Daken Voorbeeldstad 2027\", \"type\": \"regeling\"}, {\"naam\": \"De Weiden\", \"type\": \"locatie\"}, {\"naam\": \"Kanaalzone\", \"type\": \"locatie\"}, {\"naam\": \"Programma Klimaatbestendig Voorbeeldstad\", \"type\": \"regeling\"}, {\"naam\": \"Waterschap De Lage Landen\", \"type\": \"organisatie\"}, {\"naam\": \"Omgevingsdienst Midden-Polder\", \"type\": \"organisatie\"}, {\"naam\": \"Karim Benali\", \"type\": \"persoon\"}, {\"naam\": \"Noor El Amrani\", \"type\": \"persoon\"}, {\"naam\": \"Pilot Groene Bushokjes\", \"type\": \"project\"}, {\"naam\": \"Oude Centrum\", \"type\": \"locatie\"}, {\"naam\": \"Voorbeeldstad\", \"type\": \"locatie\"}], \"relaties\": [{\"subject\": \"Subsidieregeling Groene Daken Voorbeeldstad 2027\", \"predikaat\": \"vervangt\", \"object\": \"Stimuleringsregeling Dakgroen 2022\"}, {\"subject\": \"Subsidieregeling Groene Daken Voorbeeldstad 2027\", \"predikaat\": \"valt_onder\", \"object\": \"Programma Klimaatbestendig Voorbeeldstad\"}, {\"subject\": \"Gemeente Voorbeeldstad\", \"predikaat\": \"financiert\", \"object\": \"Subsidieregeling Groene Daken Voorbeeldstad 2027\"}, {\"subject\": \"Waterschap De Lage Landen\", \"predikaat\": \"financiert\", \"object\": \"Subsidieregeling Groene Daken Voorbeeldstad 2027\"}, {\"subject\": \"Gemeente Voorbeeldstad\", \"predikaat\": \"werkt_samen_met\", \"object\": \"Waterschap De Lage Landen\"}, {\"subject\": \"Omgevingsdienst Midden-Polder\", \"predikaat\": \"voert_uit\", \"object\": \"Subsidieregeling Groene Daken Voorbeeldstad 2027\"}, {\"subject\": \"Karim Benali\", \"predikaat\": \"is_verantwoordelijk_voor\", \"object\": \"Subsidieregeling Groene Daken Voorbeeldstad 2027\"}, {\"subject\": \"Noor El Amrani\", \"predikaat\": \"is_verantwoordelijk_voor\", \"object\": \"Subsidieregeling Groene Daken Voorbeeldstad 2027\"}, {\"subject\": \"Pilot Groene Bushokjes\", \"predikaat\": \"valt_onder\", \"object\": \"Programma Klimaatbestendig Voorbeeldstad\"}, {\"subject\": \"Noor El Amrani\", \"predikaat\": \"is_verantwoordelijk_voor\", \"object\": \"Pilot Groene Bushokjes\"}, {\"subject\": \"Pilot Groene Bushokjes\", \"predikaat\": \"ligt_in\", \"object\": \"Oude Centrum\"}]}",
+   "geldige_json": true,
+   "json_fout": null,
+   "schema_afwijkingen": 0,
+   "entiteiten": {
+    "goud": 13,
+    "voorspeld": 13,
+    "juist": 13,
+    "type_goed": 13,
+    "recall": 1.0,
+    "precisie": 1.0,
+    "precisie_mild": 1.0,
+    "f1": 1.0,
+    "verzonnen": [],
+    "extra_in_bron": [],
+    "dubbel": [],
+    "gemist": [],
+    "type_fout": []
+   },
+   "relaties": {
+    "goud": 11,
+    "voorspeld": 11,
+    "juist": 11,
+    "recall": 1.0,
+    "precisie": 1.0,
+    "f1": 1.0,
+    "buiten_lijst": [],
+    "gemist": []
+   },
+   "f1": 1.0,
+   "run": 0
+  },
+  {
+   "id": "02_convenant_wonen_en_zorg",
+   "meetfout": null,
+   "content": "{\"entiteiten\": [{\"naam\": \"Oosterhaven\", \"type\": \"locatie\"}, {\"naam\": \"Gemeente Voorbeeldstad\", \"type\": \"organisatie\"}, {\"naam\": \"Convenant Wonen en Zorg Oosterhaven\", \"type\": \"regeling\"}, {\"naam\": \"Woonstichting Thuisgoed\", \"type\": \"organisatie\"}, {\"naam\": \"Stichting Welzijn Voorbeeldstad\", \"type\": \"organisatie\"}, {\"naam\": \"Zorggroep Havenlicht\", \"type\": \"organisatie\"}, {\"naam\": \"Intentieverklaring Langer Thuis 2023\", \"type\": \"regeling\"}, {\"naam\": \"Henk-Jan Bosma\", \"type\": \"persoon\"}, {\"naam\": \"Marloes Verhagen\", \"type\": \"persoon\"}, {\"naam\": \"Woonzorgcomplex De Meerval\", \"type\": \"project\"}, {\"naam\": \"Buurtkamer Oosterhaven\", \"type\": \"project\"}, {\"naam\": \"Project Slimme Woningaanpassing\", \"type\": \"project\"}, {\"naam\": \"de woningcorporatie\", \"type\": \"organisatie\"}], \"relaties\": [{\"subject\": \"Convenant Wonen en Zorg Oosterhaven\", \"predikaat\": \"vervangt\", \"object\": \"Intentieverklaring Langer Thuis 2023\"}, {\"subject\": \"Henk-Jan Bosma\", \"predikaat\": \"is_verantwoordelijk_voor\", \"object\": \"Convenant Wonen en Zorg Oosterhaven\"}, {\"subject\": \"Marloes Verhagen\", \"predikaat\": \"is_verantwoordelijk_voor\", \"object\": \"Woonzorgcomplex De Meerval\"}, {\"subject\": \"Woonzorgcomplex De Meerval\", \"predikaat\": \"ligt_in\", \"object\": \"Oosterhaven\"}, {\"subject\": \"Woonstichting Thuisgoed\", \"predikaat\": \"voert_uit\", \"object\": \"Woonzorgcomplex De Meerval\"}, {\"subject\": \"Woonstichting Thuisgoed\", \"predikaat\": \"financiert\", \"object\": \"Woonzorgcomplex De Meerval\"}, {\"subject\": \"Woonstichting Thuisgoed\", \"predikaat\": \"werkt_samen_met\", \"object\": \"Zorggroep Havenlicht\"}, {\"subject\": \"Woonzorgcomplex De Meerval\", \"predikaat\": \"valt_onder\", \"object\": \"Convenant Wonen en Zorg Oosterhaven\"}, {\"subject\": \"Stichting Welzijn Voorbeeldstad\", \"predikaat\": \"voert_uit\", \"object\": \"Buurtkamer Oosterhaven\"}, {\"subject\": \"Gemeente Voorbeeldstad\", \"predikaat\": \"financiert\", \"object\": \"Buurtkamer Oosterhaven\"}, {\"subject\": \"Buurtkamer Oosterhaven\", \"predikaat\": \"valt_onder\", \"object\": \"Convenant Wonen en Zorg Oosterhaven\"}, {\"subject\": \"Zorggroep Havenlicht\", \"predikaat\": \"voert_uit\", \"object\": \"Project Slimme Woningaanpassing\"}, {\"subject\": \"Gemeente Voorbeeldstad\", \"predikaat\": \"financiert\", \"object\": \"Project Slimme Woningaanpassing\"}, {\"subject\": \"Project Slimme Woningaanpassing\", \"predikaat\": \"valt_onder\", \"object\": \"Convenant Wonen en Zorg Oosterhaven\"}, {\"subject\": \"Gemeente Voorbeeldstad\", \"predikaat\": \"werkt_samen_met\", \"object\": \"Stichting Welzijn Voorbeeldstad\"}, {\"subject\": \"Stichting Welzijn Voorbeeldstad\", \"predikaat\": \"werkt_samen_met\", \"object\": \"Zorggroep Havenlicht\"}]}",
+   "geldige_json": true,
+   "json_fout": null,
+   "schema_afwijkingen": 0,
+   "entiteiten": {
+    "goud": 12,
+    "voorspeld": 13,
+    "juist": 12,
+    "type_goed": 12,
+    "recall": 1.0,
+    "precisie": 0.923,
+    "precisie_mild": 0.923,
+    "f1": 0.96,
+    "verzonnen": [],
+    "extra_in_bron": [],
+    "dubbel": [
+     "de woningcorporatie"
+    ],
+    "gemist": [],
+    "type_fout": []
+   },
+   "relaties": {
+    "goud": 16,
+    "voorspeld": 16,
+    "juist": 16,
+    "recall": 1.0,
+    "precisie": 1.0,
+    "f1": 1.0,
+    "buiten_lijst": [],
+    "gemist": []
+   },
+   "f1": 0.98,
+   "run": 0
+  },
+  {
+   "id": "03_uitvoeringsprogramma_spelen",
+   "meetfout": null,
+   "content": "{\"entiteiten\": [{\"naam\": \"Voorbeeldstad\", \"type\": \"locatie\"}, {\"naam\": \"Gemeente Voorbeeldstad\", \"type\": \"organisatie\"}, {\"naam\": \"Uitvoeringsprogramma Ruimte voor Spelen 2027-2030\", \"type\": \"regeling\"}, {\"naam\": \"Speelruimteplan 2019-2026\", \"type\": \"regeling\"}, {\"naam\": \"Karim Benali\", \"type\": \"persoon\"}, {\"naam\": \"Joost van der Berg\", \"type\": \"persoon\"}, {\"naam\": \"Natuurspeelplaats Tulpenhof\", \"type\": \"project\"}, {\"naam\": \"Bloemenbuurt\", \"type\": \"locatie\"}, {\"naam\": \"Provincie Middenland\", \"type\": \"organisatie\"}, {\"naam\": \"Woonstichting Thuisgoed\", \"type\": \"organisatie\"}, {\"naam\": \"Vernieuwing Speeltuin Weidepark\", \"type\": \"project\"}, {\"naam\": \"De Weiden\", \"type\": \"locatie\"}, {\"naam\": \"Stichting Speeltuinwerk Voorbeeldstad\", \"type\": \"organisatie\"}, {\"naam\": \"Groen Schoolplein De Vlieger\", \"type\": \"project\"}, {\"naam\": \"Basisschool De Vlieger\", \"type\": \"organisatie\"}, {\"naam\": \"Polderzicht\", \"type\": \"locatie\"}, {\"naam\": \"Oosterhaven\", \"type\": \"locatie\"}, {\"naam\": \"Kanaalzone\", \"type\": \"locatie\"}, {\"naam\": \"Oude Centrum\", \"type\": \"locatie\"}], \"relaties\": [{\"subject\": \"Uitvoeringsprogramma Ruimte voor Spelen 2027-2030\", \"predikaat\": \"vervangt\", \"object\": \"Speelruimteplan 2019-2026\"}, {\"subject\": \"Karim Benali\", \"predikaat\": \"is_verantwoordelijk_voor\", \"object\": \"Uitvoeringsprogramma Ruimte voor Spelen 2027-2030\"}, {\"subject\": \"Joost van der Berg\", \"predikaat\": \"is_verantwoordelijk_voor\", \"object\": \"Uitvoeringsprogramma Ruimte voor Spelen 2027-2030\"}, {\"subject\": \"Gemeente Voorbeeldstad\", \"predikaat\": \"financiert\", \"object\": \"Uitvoeringsprogramma Ruimte voor Spelen 2027-2030\"}, {\"subject\": \"Provincie Middenland\", \"predikaat\": \"financiert\", \"object\": \"Natuurspeelplaats Tulpenhof\"}, {\"subject\": \"Woonstichting Thuisgoed\", \"predikaat\": \"financiert\", \"object\": \"Natuurspeelplaats Tulpenhof\"}, {\"subject\": \"Natuurspeelplaats Tulpenhof\", \"predikaat\": \"valt_onder\", \"object\": \"Uitvoeringsprogramma Ruimte voor Spelen 2027-2030\"}, {\"subject\": \"Stichting Speeltuinwerk Voorbeeldstad\", \"predikaat\": \"voert_uit\", \"object\": \"Vernieuwing Speeltuin Weidepark\"}, {\"subject\": \"Vernieuwing Speeltuin Weidepark\", \"predikaat\": \"valt_onder\", \"object\": \"Uitvoeringsprogramma Ruimte voor Spelen 2027-2030\"}, {\"subject\": \"Gemeente Voorbeeldstad\", \"predikaat\": \"werkt_samen_met\", \"object\": \"Basisschool De Vlieger\"}, {\"subject\": \"Gemeente Voorbeeldstad\", \"predikaat\": \"financiert\", \"object\": \"Groen Schoolplein De Vlieger\"}, {\"subject\": \"Groen Schoolplein De Vlieger\", \"predikaat\": \"valt_onder\", \"object\": \"Uitvoeringsprogramma Ruimte voor Spelen 2027-2030\"}]}",
+   "geldige_json": true,
+   "json_fout": null,
+   "schema_afwijkingen": 0,
+   "entiteiten": {
+    "goud": 19,
+    "voorspeld": 19,
+    "juist": 19,
+    "type_goed": 19,
+    "recall": 1.0,
+    "precisie": 1.0,
+    "precisie_mild": 1.0,
+    "f1": 1.0,
+    "verzonnen": [],
+    "extra_in_bron": [],
+    "dubbel": [],
+    "gemist": [],
+    "type_fout": []
+   },
+   "relaties": {
+    "goud": 15,
+    "voorspeld": 12,
+    "juist": 12,
+    "recall": 0.8,
+    "precisie": 1.0,
+    "f1": 0.889,
+    "buiten_lijst": [],
+    "gemist": [
+     "Groen Schoolplein De Vlieger ligt_in Polderzicht",
+     "Natuurspeelplaats Tulpenhof ligt_in Bloemenbuurt",
+     "Vernieuwing Speeltuin Weidepark ligt_in De Weiden"
+    ]
+   },
+   "f1": 0.945,
+   "run": 0
+  },
+  {
+   "id": "04_reorganisatie_dienstverlening",
+   "meetfout": null,
+   "content": "{\"entiteiten\": [{\"naam\": \"Voorbeeldstad\", \"type\": \"locatie\"}, {\"naam\": \"Gemeente Voorbeeldstad\", \"type\": \"organisatie\"}, {\"naam\": \"Afdeling Burgerzaken\", \"type\": \"organisatie\"}, {\"naam\": \"Afdeling Klantcontact\", \"type\": \"organisatie\"}, {\"naam\": \"Afdeling Publiekszaken\", \"type\": \"organisatie\"}, {\"naam\": \"Bart Oosting\", \"type\": \"persoon\"}, {\"naam\": \"Stadskantoor\", \"type\": \"organisatie\"}, {\"naam\": \"Oude Centrum\", \"type\": \"locatie\"}, {\"naam\": \"Wijkpost Polderzicht\", \"type\": \"locatie\"}, {\"naam\": \"Polderzicht\", \"type\": \"locatie\"}, {\"naam\": \"Reorganisatie Dienstverlening 2027\", \"type\": \"project\"}, {\"naam\": \"Programma Dienstverlening Dichtbij\", \"type\": \"regeling\"}, {\"naam\": \"Petra van Leeuwen\", \"type\": \"persoon\"}, {\"naam\": \"Femke Dijkstra\", \"type\": \"persoon\"}, {\"naam\": \"Bureau Kompasroos Organisatieadvies\", \"type\": \"organisatie\"}, {\"naam\": \"Ondernemingsraad\", \"type\": \"organisatie\"}, {\"naam\": \"Digitale Balie\", \"type\": \"project\"}, {\"naam\": \"Priya Ramdin\", \"type\": \"persoon\"}, {\"naam\": \"Afdeling Informatievoorziening\", \"type\": \"organisatie\"}], \"relaties\": [{\"subject\": \"Afdeling Publiekszaken\", \"predikaat\": \"vervangt\", \"object\": \"Afdeling Burgerzaken\"}, {\"subject\": \"Afdeling Publiekszaken\", \"predikaat\": \"vervangt\", \"object\": \"Afdeling Klantcontact\"}, {\"subject\": \"Bart Oosting\", \"predikaat\": \"is_verantwoordelijk_voor\", \"object\": \"Afdeling Publiekszaken\"}, {\"subject\": \"Stadskantoor\", \"predikaat\": \"ligt_in\", \"object\": \"Oude Centrum\"}, {\"subject\": \"Wijkpost Polderzicht\", \"predikaat\": \"ligt_in\", \"object\": \"Polderzicht\"}, {\"subject\": \"Reorganisatie Dienstverlening 2027\", \"predikaat\": \"valt_onder\", \"object\": \"Programma Dienstverlening Dichtbij\"}, {\"subject\": \"Petra van Leeuwen\", \"predikaat\": \"is_verantwoordelijk_voor\", \"object\": \"Programma Dienstverlening Dichtbij\"}, {\"subject\": \"Femke Dijkstra\", \"predikaat\": \"is_verantwoordelijk_voor\", \"object\": \"Reorganisatie Dienstverlening 2027\"}, {\"subject\": \"Bureau Kompasroos Organisatieadvies\", \"predikaat\": \"voert_uit\", \"object\": \"Reorganisatie Dienstverlening 2027\"}, {\"subject\": \"Digitale Balie\", \"predikaat\": \"valt_onder\", \"object\": \"Programma Dienstverlening Dichtbij\"}, {\"subject\": \"Priya Ramdin\", \"predikaat\": \"is_verantwoordelijk_voor\", \"object\": \"Digitale Balie\"}, {\"subject\": \"Afdeling Publiekszaken\", \"predikaat\": \"werkt_samen_met\", \"object\": \"Afdeling Informatievoorziening\"}, {\"subject\": \"Gemeente Voorbeeldstad\", \"predikaat\": \"financiert\", \"object\": \"Reorganisatie Dienstverlening 2027\"}]}",
+   "geldige_json": true,
+   "json_fout": null,
+   "schema_afwijkingen": 0,
+   "entiteiten": {
+    "goud": 19,
+    "voorspeld": 19,
+    "juist": 19,
+    "type_goed": 18,
+    "recall": 1.0,
+    "precisie": 1.0,
+    "precisie_mild": 1.0,
+    "f1": 1.0,
+    "verzonnen": [],
+    "extra_in_bron": [],
+    "dubbel": [],
+    "gemist": [],
+    "type_fout": [
+     "Stadskantoor"
+    ]
+   },
+   "relaties": {
+    "goud": 13,
+    "voorspeld": 13,
+    "juist": 13,
+    "recall": 1.0,
+    "precisie": 1.0,
+    "f1": 1.0,
+    "buiten_lijst": [],
+    "gemist": []
+   },
+   "f1": 1.0,
+   "run": 0
+  },
+  {
+   "id": "05_gebiedsontwikkeling_kanaaloever",
+   "meetfout": null,
+   "content": "{\"entiteiten\": [{\"naam\": \"Kanaalzone\", \"type\": \"locatie\"}, {\"naam\": \"Gemeente Voorbeeldstad\", \"type\": \"organisatie\"}, {\"naam\": \"Gebiedsontwikkeling Kanaaloever\", \"type\": \"project\"}, {\"naam\": \"Oosterhaven\", \"type\": \"locatie\"}, {\"naam\": \"Karim Benali\", \"type\": \"persoon\"}, {\"naam\": \"Ontwikkelcombinatie Kanaaloever\", \"type\": \"organisatie\"}, {\"naam\": \"Woningbouwplan Kadehuizen\", \"type\": \"project\"}, {\"naam\": \"Ruud Kamsteeg\", \"type\": \"persoon\"}, {\"naam\": \"Woonstichting Thuisgoed\", \"type\": \"organisatie\"}, {\"naam\": \"Energiecoöperatie Zonnewei Voorbeeldstad\", \"type\": \"organisatie\"}, {\"naam\": \"Bodemsanering Kanaaloever\", \"type\": \"project\"}, {\"naam\": \"Regeling Binnenstedelijke Versnelling Middenland\", \"type\": \"regeling\"}, {\"naam\": \"Provincie Middenland\", \"type\": \"organisatie\"}, {\"naam\": \"Ayşe Yılmaz\", \"type\": \"persoon\"}, {\"naam\": \"Waterschap De Lage Landen\", \"type\": \"organisatie\"}, {\"naam\": \"Vernieuwing Kademuur Kanaaloever\", \"type\": \"project\"}, {\"naam\": \"Omgevingsplan Kanaalzone 2026\", \"type\": \"regeling\"}, {\"naam\": \"Bestemmingsplan Kanaalzone 2011\", \"type\": \"regeling\"}, {\"naam\": \"graanloods\", \"type\": \"locatie\"}], \"relaties\": [{\"subject\": \"Gebiedsontwikkeling Kanaaloever\", \"predikaat\": \"ligt_in\", \"object\": \"Kanaalzone\"}, {\"subject\": \"Karim Benali\", \"predikaat\": \"is_verantwoordelijk_voor\", \"object\": \"Gebiedsontwikkeling Kanaaloever\"}, {\"subject\": \"Gemeente Voorbeeldstad\", \"predikaat\": \"financiert\", \"object\": \"Gebiedsontwikkeling Kanaaloever\"}, {\"subject\": \"Gemeente Voorbeeldstad\", \"predikaat\": \"werkt_samen_met\", \"object\": \"Ontwikkelcombinatie Kanaaloever\"}, {\"subject\": \"Ontwikkelcombinatie Kanaaloever\", \"predikaat\": \"voert_uit\", \"object\": \"Woningbouwplan Kadehuizen\"}, {\"subject\": \"Ruud Kamsteeg\", \"predikaat\": \"is_verantwoordelijk_voor\", \"object\": \"Woningbouwplan Kadehuizen\"}, {\"subject\": \"Woningbouwplan Kadehuizen\", \"predikaat\": \"valt_onder\", \"object\": \"Gebiedsontwikkeling Kanaaloever\"}, {\"subject\": \"Woonstichting Thuisgoed\", \"predikaat\": \"werkt_samen_met\", \"object\": \"Ontwikkelcombinatie Kanaaloever\"}, {\"subject\": \"Energiecoöperatie Zonnewei Voorbeeldstad\", \"predikaat\": \"werkt_samen_met\", \"object\": \"Woonstichting Thuisgoed\"}, {\"subject\": \"Bodemsanering Kanaaloever\", \"predikaat\": \"valt_onder\", \"object\": \"Gebiedsontwikkeling Kanaaloever\"}, {\"subject\": \"Bodemsanering Kanaaloever\", \"predikaat\": \"valt_onder\", \"object\": \"Regeling Binnenstedelijke Versnelling Middenland\"}, {\"subject\": \"Provincie Middenland\", \"predikaat\": \"financiert\", \"object\": \"Bodemsanering Kanaaloever\"}, {\"subject\": \"Ayşe Yılmaz\", \"predikaat\": \"is_verantwoordelijk_voor\", \"object\": \"Bodemsanering Kanaaloever\"}, {\"subject\": \"Waterschap De Lage Landen\", \"predikaat\": \"voert_uit\", \"object\": \"Vernieuwing Kademuur Kanaaloever\"}, {\"subject\": \"Vernieuwing Kademuur Kanaaloever\", \"predikaat\": \"valt_onder\", \"object\": \"Gebiedsontwikkeling Kanaaloever\"}, {\"subject\": \"Omgevingsplan Kanaalzone 2026\", \"predikaat\": \"vervangt\", \"object\": \"Bestemmingsplan Kanaalzone 2011\"}]}",
+   "geldige_json": true,
+   "json_fout": null,
+   "schema_afwijkingen": 0,
+   "entiteiten": {
+    "goud": 18,
+    "voorspeld": 19,
+    "juist": 18,
+    "type_goed": 18,
+    "recall": 1.0,
+    "precisie": 0.947,
+    "precisie_mild": 1.0,
+    "f1": 0.973,
+    "verzonnen": [],
+    "extra_in_bron": [
+     "graanloods"
+    ],
+    "dubbel": [],
+    "gemist": [],
+    "type_fout": []
+   },
+   "relaties": {
+    "goud": 17,
+    "voorspeld": 16,
+    "juist": 16,
+    "recall": 0.941,
+    "precisie": 1.0,
+    "f1": 0.97,
+    "buiten_lijst": [],
+    "gemist": [
+     "Waterschap De Lage Landen financiert Vernieuwing Kademuur Kanaaloever"
+    ]
+   },
+   "f1": 0.972,
+   "run": 0
+  }
+ ],
+ "voorbeeld": true
+}

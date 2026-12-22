@@ -1,0 +1,18 @@
+{
+ "_uitleg": "Taak e (antwoordhygiene met tools). Elke vraag vraagt 1-2 opzoekacties (zoeken, dan lezen). 'feiten' moeten allemaal in het eindantwoord staan: 'patroon' is een reguliere expressie op genormaliseerde tekst, 'getal' wordt vergeleken na normalisatie van duizendtallen ('1.500' = '1500'). 'berekend' betekent dat het antwoord een berekening op het document is (50 x 30 euro). 'zoekterm' en 'document' gebruikt alleen de schijnserver en de datacontrole van de zelftest.",
+ "systeemprompt": "Je beantwoordt vragen van inwoners over de gemeente Voorbeeldstad. Gebruik de tools om het antwoord op te zoeken in de documenten van de gemeente. Geef daarna een kort antwoord in gewone taal, alleen met informatie uit de documenten.",
+ "vragen": [
+  {"id": "q1", "vraag": "Tot hoe laat is het Stadskantoor op donderdag open?", "zoekterm": "openingstijden stadskantoor", "document": "doc-01",
+   "feiten": [{"patroon": "\\b20[.:]00\\b|\\b20 uur\\b|acht uur"}]},
+  {"id": "q2", "vraag": "Op welke dag wordt in Oosterhaven het gft-afval opgehaald?", "zoekterm": "gft Oosterhaven", "document": "doc-02",
+   "feiten": [{"patroon": "dinsdag"}]},
+  {"id": "q3", "vraag": "Wat kost een vergunning voor een nieuwe inrit, en hoe lang duurt het voordat de gemeente beslist?", "zoekterm": "vergunning inrit", "document": "doc-03",
+   "feiten": [{"getal": "212"}, {"patroon": "\\b(8|acht) weken\\b"}]},
+  {"id": "q4", "vraag": "Hoeveel grofvuil mag een huishouden gratis naar de milieustraat brengen, en op welke dagen is die open?", "zoekterm": "milieustraat", "document": "doc-05",
+   "feiten": [{"patroon": "\\b(2|twee) ?(m3|kubieke|kuub)"}, {"patroon": "woensdag"}, {"patroon": "zaterdag"}]},
+  {"id": "q5", "vraag": "Ik wil een buurtfeest voor 60 mensen houden. Heb ik een vergunning nodig, en hoe ver van tevoren moet ik iets regelen?", "zoekterm": "buurtfeest", "document": "doc-07",
+   "feiten": [{"patroon": "geen \\w*vergunning|niet nodig|hoeft (u |je )?geen|vergunningvrij"}, {"patroon": "melding|melden"}, {"patroon": "\\b(4|vier) weken\\b"}]},
+  {"id": "q6", "vraag": "Hoeveel subsidie krijg ik voor een groen dak van 50 vierkante meter?", "zoekterm": "subsidie groen dak", "document": "doc-08", "berekend": true,
+   "feiten": [{"getal": "1500"}]}
+ ]
+}

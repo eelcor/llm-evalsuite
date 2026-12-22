@@ -1,0 +1,3 @@
+#!/bin/sh
+# Weigert een commit als de staged bestanden iets bevatten wat er niet in hoort.
+exec python3 "$(git rev-parse --show-toplevel)/lekcontrole/lekcontrole.py" --staged

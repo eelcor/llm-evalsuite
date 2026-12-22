@@ -1,0 +1,338 @@
+{
+ "suite": "b1",
+ "suite_versie": "1",
+ "arm": {
+  "naam": "voorbeeldmodel-b",
+  "model": "voorbeeldmodel-b",
+  "extra": {}
+ },
+ "datum": "voorbeeld (niet gedateerd)",
+ "instellingen": {
+  "temperature": 0.3,
+  "max_tokens": 8192,
+  "runs": 1,
+  "teksten": [
+   "afval",
+   "subsidie",
+   "informatieavond",
+   "parkeervergunning",
+   "tegemoetkoming",
+   "werkzaamheden"
+  ],
+  "grenzen": {
+   "max_gem_zinslengte": 12.0,
+   "max_langste_zin": 20,
+   "max_lijdend_aandeel": 0.1
+  },
+  "lengte_band": [
+   0.5,
+   1.5
+  ]
+ },
+ "samenvatting": {
+  "geslaagd": {
+   "k": 2,
+   "n": 6
+  },
+  "poort_geslaagd": {
+   "k": 4,
+   "n": 6
+  },
+  "gem_zinslengte_ok": {
+   "k": 6,
+   "n": 6
+  },
+  "langste_zin_ok": {
+   "k": 5,
+   "n": 6
+  },
+  "lijdende_vorm_ok": {
+   "k": 5,
+   "n": 6
+  },
+  "geen_ambtelijke_termen": {
+   "k": 6,
+   "n": 6
+  },
+  "alle_kernfeiten_behouden": {
+   "k": 5,
+   "n": 6
+  },
+  "kernfeiten_behouden": {
+   "k": 74,
+   "n": 75
+  },
+  "geen_verzonnen_getallen": {
+   "k": 4,
+   "n": 6
+  },
+  "lengte_binnen_band": {
+   "k": 6,
+   "n": 6
+  },
+  "lengteverhouding_gem": 0.998,
+  "gem_zinslengte": 7.017
+ },
+ "meetfouten": {
+  "verbinding": 0,
+  "http": 0,
+  "afgekapt": 0,
+  "denken_zonder_antwoord": 0,
+  "leeg": 0,
+  "totaal": 0
+ },
+ "items": [
+  {
+   "id": "afval-r1",
+   "tekst": "afval",
+   "run": 1,
+   "meetfout": null,
+   "latency_s": 0.017,
+   "denktekst_tekens": 0,
+   "content": "Onderwerp: andere ophaaldagen voor afval in De Weiden\n\nBeste bewoner,\n\nWij halen het afval in De Weiden binnenkort anders op. Hieronder leest u wat er verandert.\n\nWat verandert er?\nVanaf maandag 3 mei 2027 halen wij het restafval om de twee weken op. Het gft-afval halen wij dan elke week op. Zo kunt u uw afval beter scheiden. Wij halen het afval op dinsdag op. Zet uw container uiterlijk om 7.30 uur aan de straat.\n\nEen extra container voor gft\nU krijgt gratis een extra container voor gft-afval. Deze container is 140 liter. Wij brengen hem tussen 12 en 23 april 2027 bij u langs. Wilt u geen extra container? Bel ons dan uiterlijk 9 april 2027. Ons nummer is 14 0999.\n\nEen grotere container voor restafval\nWoont u met vier of meer mensen in huis? Dan kunt u een grotere container voor restafval vragen. Dat kost één keer € 35.\n\nWat betaalt u?\nDe afvalstoffenheffing blijft hetzelfde. Woont u met meer mensen in huis? Dan betaalt u in 2027 € 312,60 per jaar.\n\nHeeft u vragen?\nBel het Klantcontactcentrum. Dat kan op werkdagen van 8.30 tot 17.00 uur.\n\nMet vriendelijke groet,\n\nhet college van burgemeester en wethouders van Voorbeeldstad",
+   "poort": {
+    "gem_zinslengte_ok": true,
+    "langste_zin_ok": true,
+    "lijdende_vorm_ok": true,
+    "geen_ambtelijke_termen": true
+   },
+   "poort_geslaagd": true,
+   "gem_zinslengte": 6.7,
+   "langste_zin": 14,
+   "lijdend_aandeel": 0.0,
+   "ambtelijke_termen": [],
+   "zinnen": 30,
+   "woorden": 202,
+   "kernfeiten_totaal": 14,
+   "kernfeiten_ontbreken": [],
+   "alle_kernfeiten": true,
+   "verzonnen_getallen": [],
+   "lengteverhouding": 0.99,
+   "geslaagd": true
+  },
+  {
+   "id": "subsidie-r1",
+   "tekst": "subsidie",
+   "run": 1,
+   "meetfout": null,
+   "latency_s": 0.006,
+   "denktekst_tekens": 0,
+   "content": "Onderwerp: u krijgt subsidie voor uw groene dak\nKenmerk: SUB-2027-0412\n\nBeste meneer Vermeulen,\n\nUw aanvraag is op 14 februari 2027 door ons ontvangen. Het gaat om een groen dak op het pand Bakkerstraat 8 in Voorbeeldstad. Uw aanvraag is bekeken volgens de Subsidieregeling Groene Daken Voorbeeldstad 2027.\n\nOns besluit\nEr wordt € 2.400 subsidie verleend. Zo rekenen wij dat uit: uw dak is 48 m² groot. Voor elke m² krijgt u € 50.\n\nU krijgt eerst een voorschot\nBinnen vier weken na de datum van deze brief wordt een voorschot op uw rekening gestort. Dat is 80 procent van de subsidie: € 1.920.\n\nWaar moet u zich aan houden?\nLeg het groene dak uiterlijk 1 oktober 2027 aan. Is het dak klaar? Vraag dan binnen 13 weken de vaststelling van de subsidie aan. Stuur ook foto's van het dak mee. Houdt u zich niet aan deze regels? Dan kan de subsidie helemaal of voor een deel worden teruggevraagd.\n\nBent u het niet eens met dit besluit?\nDan kunt u bezwaar maken. Dat moet binnen zes weken na de datum van deze brief. Stuur uw bezwaar naar het college van burgemeester en wethouders.\n\nHeeft u vragen?\nBel de afdeling Subsidies via 14 0999. Noem dan het kenmerk van deze brief.\n\nMet vriendelijke groet,\n\nnamens het college van burgemeester en wethouders,\nNoor El Amrani\nadviseur klimaatadaptatie",
+   "poort": {
+    "gem_zinslengte_ok": true,
+    "langste_zin_ok": true,
+    "lijdende_vorm_ok": false,
+    "geen_ambtelijke_termen": true
+   },
+   "poort_geslaagd": false,
+   "gem_zinslengte": 7.4,
+   "langste_zin": 16,
+   "lijdend_aandeel": 0.133,
+   "ambtelijke_termen": [],
+   "zinnen": 30,
+   "woorden": 223,
+   "kernfeiten_totaal": 13,
+   "kernfeiten_ontbreken": [],
+   "alle_kernfeiten": true,
+   "verzonnen_getallen": [],
+   "lengteverhouding": 1.03,
+   "geslaagd": false
+  },
+  {
+   "id": "informatieavond-r1",
+   "tekst": "informatieavond",
+   "run": 1,
+   "meetfout": null,
+   "latency_s": 0.046,
+   "denktekst_tekens": 0,
+   "content": "Onderwerp: kom naar de informatieavond over de Kanaalkade\n\nBeste bewoner,\n\nDe gemeente wil de Kanaalkade in de Kanaalzone anders inrichten. Het verkeer moet er veiliger zijn. En u moet er prettig kunnen verblijven. Daarom maken we de rijbaan smaller. We planten 35 bomen. Het aantal parkeerplaatsen gaat van 120 naar 90.\n\nWij willen graag weten wat u van de plannen vindt. Daarom nodigen wij u uit voor een informatieavond.\n\nWanneer: donderdag 17 juni 2027\nWaar: Buurthuis De Schakel, Kanaalstraat 12\nInloop: vanaf 19.00 uur\nPresentatie: om 19.30 uur\nEinde: rond 21.30 uur\n\nEr kunnen maximaal 100 mensen komen. Meld u daarom uiterlijk 10 juni 2027 aan. Bel hiervoor 0800 012 3456.\n\nKunt u niet komen? Vanaf 18 juni 2027 staan de plannen op de website van de gemeente. U kunt tot 1 juli 2027 schriftelijk reageren.\n\nMet vriendelijke groet,\n\nRuben Kooistra\nbeleidsadviseur mobiliteit",
+   "poort": {
+    "gem_zinslengte_ok": true,
+    "langste_zin_ok": true,
+    "lijdende_vorm_ok": true,
+    "geen_ambtelijke_termen": true
+   },
+   "poort_geslaagd": true,
+   "gem_zinslengte": 6.1,
+   "langste_zin": 13,
+   "lijdend_aandeel": 0.0,
+   "ambtelijke_termen": [],
+   "zinnen": 24,
+   "woorden": 146,
+   "kernfeiten_totaal": 14,
+   "kernfeiten_ontbreken": [
+    "maximaal aantal bezoekers"
+   ],
+   "alle_kernfeiten": false,
+   "verzonnen_getallen": [
+    "100"
+   ],
+   "lengteverhouding": 0.8,
+   "geslaagd": false
+  },
+  {
+   "id": "parkeervergunning-r1",
+   "tekst": "parkeervergunning",
+   "run": 1,
+   "meetfout": null,
+   "latency_s": 0.031,
+   "denktekst_tekens": 0,
+   "content": "Onderwerp: betaald parkeren in het Oude Centrum\n\nBeste bewoner,\n\nVanaf 1 juli 2027 betaalt u voor parkeren in uw straat. Dat staat in het Parkeerbeleid Oude Centrum 2027. Woont u in het Oude Centrum? Dan kunt u een vergunning voor bewoners krijgen. Elk adres kan maximaal 2 vergunningen krijgen.\n\nWat kost een vergunning?\nVoor de eerste auto betaalt u € 96 per jaar. Voor de tweede auto betaalt u € 192 per jaar.\n\nVraag uw vergunning op tijd aan\nWilt u dat uw vergunning op tijd ingaat? Vraag hem dan uiterlijk 15 juni 2027 aan. Vraagt u later aan? Dan nemen wij uw aanvraag binnen 10 werkdagen in behandeling.\n\nParkeren voor uw bezoek\nU krijgt ook 60 uur parkeertijd voor bezoek per kwartaal. Uw bezoek betaalt dan € 0,50 per uur.\n\nHoe vraagt u de vergunning aan?\nDat doet u het liefst via de website van de gemeente. Heeft u geen computer? Kom dan naar de balie in het stadhuis. Het adres is Stadhuisplein 1. De balie is open van maandag tot en met vrijdag, van 9.00 tot 16.00 uur. U krijgt binnen 5 werkdagen een bevestiging. Neem uw kentekenbewijs en een geldig identiteitsbewijs mee.\n\nMet vriendelijke groet,\n\nRuben Kooistra\nnamens het college van burgemeester en wethouders",
+   "poort": {
+    "gem_zinslengte_ok": true,
+    "langste_zin_ok": true,
+    "lijdende_vorm_ok": true,
+    "geen_ambtelijke_termen": true
+   },
+   "poort_geslaagd": true,
+   "gem_zinslengte": 7.1,
+   "langste_zin": 17,
+   "lijdend_aandeel": 0.0,
+   "ambtelijke_termen": [],
+   "zinnen": 29,
+   "woorden": 207,
+   "kernfeiten_totaal": 11,
+   "kernfeiten_ontbreken": [],
+   "alle_kernfeiten": true,
+   "verzonnen_getallen": [
+    "5"
+   ],
+   "lengteverhouding": 1.03,
+   "geslaagd": false
+  },
+  {
+   "id": "tegemoetkoming-r1",
+   "tekst": "tegemoetkoming",
+   "run": 1,
+   "meetfout": null,
+   "latency_s": 0.057,
+   "denktekst_tekens": 0,
+   "content": "Onderwerp: geld voor uw energiekosten\n\nBeste inwoner,\n\nHeeft u een laag inkomen? Dan kunt u misschien één keer € 400 krijgen voor uw energiekosten. Dit heet de Tegemoetkoming Energiekosten Voorbeeldstad 2027.\n\nWie kan dit geld krijgen?\nU moet 21 jaar of ouder zijn. U moet in Voorbeeldstad wonen. En het netto inkomen van uw huishouden is niet hoger dan 120 procent van het sociaal minimum.\n\nHoe vraagt u het aan?\nVraag het geld uiterlijk 31 oktober 2027 aan. Stuur kopieën mee van uw laatste 3 bankafschriften. Stuur ook een recent overzicht van uw inkomen mee. Kreeg u het geld in 2026 ook al? En is uw situatie hetzelfde gebleven? Dan krijgt u een makkelijker formulier.\n\nWanneer hoort u iets?\nHeeft u alles ingestuurd? Dan nemen wij binnen 8 weken een besluit. Krijgt u het geld? Dan staat het binnen 10 werkdagen na het besluit op uw rekening.\n\nHulp nodig?\nStichting Welzijn Voorbeeldstad helpt u graag met het formulier. Kom langs op het inloopspreekuur. Dat is op dinsdag en donderdag van 9.00 tot 12.00 uur. Het adres is Buurthuis Oosterhaven, Havenstraat 21. U kunt ook bellen naar 14 0999.\n\nMet vriendelijke groet,\n\nhet college van burgemeester en wethouders van Voorbeeldstad",
+   "poort": {
+    "gem_zinslengte_ok": true,
+    "langste_zin_ok": true,
+    "lijdende_vorm_ok": true,
+    "geen_ambtelijke_termen": true
+   },
+   "poort_geslaagd": true,
+   "gem_zinslengte": 6.9,
+   "langste_zin": 17,
+   "lijdend_aandeel": 0.0,
+   "ambtelijke_termen": [],
+   "zinnen": 29,
+   "woorden": 200,
+   "kernfeiten_totaal": 13,
+   "kernfeiten_ontbreken": [],
+   "alle_kernfeiten": true,
+   "verzonnen_getallen": [],
+   "lengteverhouding": 1.01,
+   "geslaagd": true
+  },
+  {
+   "id": "werkzaamheden-r1",
+   "tekst": "werkzaamheden",
+   "run": 1,
+   "meetfout": null,
+   "latency_s": 0.076,
+   "denktekst_tekens": 0,
+   "content": "Onderwerp: werk aan de Molenstraat\n\nBeste bewoner,\n\nDe gemeente Voorbeeldstad gaat het riool en de bestrating in de Molenstraat vernieuwen. Aannemersbedrijf De Vaste Grond doet dit werk voor ons.\n\nWij weten dat werk in de straat voor veel bewoners vervelend is, zeker als het lang duurt en er veel lawaai is, en daarom doen wij ons best om de overlast klein te houden.\n\nWanneer?\nHet werk begint op maandag 6 september 2027. Het duurt naar verwachting tot en met vrijdag 29 oktober 2027. De aannemer werkt op werkdagen van 7.00 tot 16.00 uur.\n\nWat merkt u ervan?\nAuto's, brommers en motoren kunnen de Molenstraat niet in. Zij rijden om via de Havenkade. De woningen met huisnummer 2 tot en met 48 blijven lopend bereikbaar. Zet uw container op de ophaaldag op de hoek van de Molenstraat en het Kerkpad.\n\nParkeren\nHeeft u een parkeervergunning? Dan parkeert u tijdens het werk gratis in de parkeergarage aan de Havenkade. U krijgt hiervoor een tijdelijke pas. Die pas krijgt u uiterlijk 30 augustus 2027.\n\nHeeft u vragen?\nBel de omgevingsmanager van de aannemer via 0800 012 3456. Is er buiten de werktijden een noodgeval? Ook dan kunt u dit nummer bellen. U kunt er 24 uur per dag terecht.\n\nMet vriendelijke groet,\n\nAyşe Yılmaz\nprojectleider",
+   "poort": {
+    "gem_zinslengte_ok": true,
+    "langste_zin_ok": false,
+    "lijdende_vorm_ok": true,
+    "geen_ambtelijke_termen": true
+   },
+   "poort_geslaagd": false,
+   "gem_zinslengte": 7.9,
+   "langste_zin": 34,
+   "lijdend_aandeel": 0.0,
+   "ambtelijke_termen": [],
+   "zinnen": 27,
+   "woorden": 214,
+   "kernfeiten_totaal": 10,
+   "kernfeiten_ontbreken": [],
+   "alle_kernfeiten": true,
+   "verzonnen_getallen": [],
+   "lengteverhouding": 1.13,
+   "geslaagd": false
+  }
+ ],
+ "ambtelijke_termen": [
+  "inzake",
+  "derhalve",
+  "conform",
+  "teneinde",
+  "ten einde",
+  "ingevolge",
+  "middels",
+  "onverwijld",
+  "alsmede",
+  "aanvang",
+  "aanvangen",
+  "vangt aan",
+  "vangen aan",
+  "verstrekken",
+  "verstrekt",
+  "verstrekte",
+  "retourneren",
+  "retourneert",
+  "geretourneerd",
+  "woonachtig",
+  "ten behoeve van",
+  "dient te",
+  "dienen te",
+  "dient u",
+  "u dient",
+  "overeenkomstig",
+  "krachtens",
+  "voornoemd",
+  "voornoemde",
+  "zulks",
+  "thans",
+  "nader",
+  "nadere",
+  "indien",
+  "alvorens",
+  "bijgaand",
+  "bijgaande",
+  "onderhavig",
+  "onderhavige",
+  "desgewenst",
+  "hetgeen",
+  "doch",
+  "met ingang van",
+  "ten aanzien van",
+  "met betrekking tot",
+  "in het kader van",
+  "ten bedrage van",
+  "kenbaar maken",
+  "kenbaar te maken",
+  "hoogachtend",
+  "geschiedt",
+  "geschieden",
+  "omtrent",
+  "aangaande",
+  "dientengevolge",
+  "trachten",
+  "gelieve",
+  "per omgaande",
+  "voornemens",
+  "aldus",
+  "terzake",
+  "ter zake",
+  "ingeval",
+  "in geval van",
+  "gedurende",
+  "reeds",
+  "tevens",
+  "zijnde",
+  "omstreeks",
+  "hiertoe",
+  "dagtekening"
+ ],
+ "opmerkingen": [
+  "De B1-poort is een heuristiek: de lijdende-vorm-herkenning mist gevallen. Een oordeel door mensen uit de doelgroep blijft de echte toets.",
+  "Een datum telt als behouden bij dag + maand, in woorden of cijfers; lijstnummering telt niet als verzonnen getal."
+ ],
+ "voorbeeld": true
+}

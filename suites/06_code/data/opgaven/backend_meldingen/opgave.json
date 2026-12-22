@@ -1,0 +1,1 @@
+{"id": "backend_meldingen", "tier": "backend", "titel": "JSON-API voor meldingen openbare ruimte (http.server + sqlite3)", "naam": null, "ankers": ["http\\.server", "sqlite3"], "bestand": "meldingen_api.py", "modules": [], "snel": true}

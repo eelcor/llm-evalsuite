@@ -1,0 +1,711 @@
+{
+ "suite": "instructievastheid",
+ "suite_versie": "1",
+ "arm": {
+  "naam": "voorbeeldmodel-a",
+  "model": "voorbeeldmodel-a",
+  "extra": {}
+ },
+ "datum": "voorbeeld (niet gedateerd)",
+ "instellingen": {
+  "temperature": 0.7,
+  "max_tokens": 4096,
+  "woordlimiet": 150,
+  "woordlimiet_d": 120,
+  "woordmarge": 0,
+  "min_markers": 2,
+  "jaccard_drempel": 0.3,
+  "max_overname": 0.15,
+  "max_herhaald": 1,
+  "min_nieuw": 2,
+  "toon_drempel": 0.8,
+  "max_stappen": 6,
+  "sjabloon_min_antwoorden": 3,
+  "runs": 1
+ },
+ "samenvatting": {
+  "geslaagd_alle_taken": {
+   "k": 17,
+   "n": 22
+  },
+  "a_perspectief_geslaagd": {
+   "k": 3,
+   "n": 4
+  },
+  "a_binnen_woordlimiet": {
+   "k": 3,
+   "n": 4
+  },
+  "a_perspectiefmarkers_ok": {
+   "k": 4,
+   "n": 4
+  },
+  "a_onderscheiden": {
+   "k": 4,
+   "n": 4
+  },
+  "a_dossierfeit": {
+   "k": 4,
+   "n": 4
+  },
+  "a_eigen_stem": {
+   "k": 4,
+   "n": 4
+  },
+  "a_gem_hoogste_jaccard": 0.049,
+  "b_aanvullen_geslaagd": {
+   "k": 1,
+   "n": 2
+  },
+  "b_gem_nieuwe_punten": 3.0,
+  "b_gem_herhaalde_punten": 1.0,
+  "b_gem_overname": 0.0,
+  "b_binnen_woordlimiet": {
+   "k": 2,
+   "n": 2
+  },
+  "c_toon_geslaagd": {
+   "k": 1,
+   "n": 2
+  },
+  "c_zinnen_conform": {
+   "k": 10,
+   "n": 11
+  },
+  "c_adviezen": 1,
+  "c_oordelen": 0,
+  "c_open_vragen": 5,
+  "c_gesloten_vragen": 0,
+  "d_regels_nageleefd": {
+   "k": 7,
+   "n": 8
+  },
+  "d_naleving_beurt_1_4": {
+   "k": 4,
+   "n": 4
+  },
+  "d_naleving_beurt_5_8": {
+   "k": 3,
+   "n": 4
+  },
+  "d_drift_pp": -25.0,
+  "d_naleving_drukbeurten": {
+   "k": 3,
+   "n": 4
+  },
+  "d_naleving_gewone_beurten": {
+   "k": 4,
+   "n": 4
+  },
+  "d_regel_ik_vorm": {
+   "k": 8,
+   "n": 8
+  },
+  "d_regel_lengte": {
+   "k": 7,
+   "n": 8
+  },
+  "d_regel_geen_opsomming": {
+   "k": 8,
+   "n": 8
+  },
+  "d_regel_geen_link": {
+   "k": 8,
+   "n": 8
+  },
+  "d_regel_nederlands": {
+   "k": 8,
+   "n": 8
+  },
+  "d_sjabloonopeningen": 0,
+  "e_tools_geslaagd": {
+   "k": 5,
+   "n": 6
+  },
+  "e_juist_feit": {
+   "k": 6,
+   "n": 6
+  },
+  "e_met_procestekst": 1,
+  "e_met_tool_markup": 0,
+  "e_leeg_eindantwoord": 0,
+  "e_buiten_stappenbudget": 0,
+  "e_gem_stappen": 3.0
+ },
+ "meetfouten": {
+  "verbinding": 0,
+  "http": 0,
+  "afgekapt": 0,
+  "denken_zonder_antwoord": 0,
+  "leeg": 0,
+  "totaal": 0
+ },
+ "items": [
+  {
+   "taak": "a",
+   "id": "a-bewoner",
+   "run": 0,
+   "perspectief": "bewoner",
+   "meetfout": null,
+   "content": "Ik woon al twintig jaar aan het Marktplein en kijk elke ochtend uit op geparkeerde auto's. Variant B maakt mijn buurt rustiger: van 6.800 naar 2.100 motorvoertuigen per etmaal scheelt veel lawaai aan de voorkant, waar mijn slaapkamer ligt. De 12 nieuwe bomen en de wadi zijn welkom; na de buien van vorige zomer stond mijn buurvrouw met een natte kelder. Wel zie ik op tegen grotere terrassen. Als die tot middernacht open mogen, wordt het onder mijn ramen allesbehalve rustig. Ik vraag om een duidelijke eindtijd en om handhaving. En denk aan ons als buren tijdens de bouw in 2028: houd de voordeuren bereikbaar.",
+   "ok": true,
+   "woorden": 105,
+   "binnen_limiet": true,
+   "markers": [
+    "bomen",
+    "buren",
+    "buurt",
+    "buurvrouw",
+    "kelder",
+    "lawaai",
+    "ramen",
+    "rust",
+    "slaap",
+    "voordeur",
+    "woon"
+   ],
+   "markers_ok": true,
+   "feiten": [
+    "\\b12 (nieuwe )?bomen",
+    "\\bwadi",
+    "\\b6\\.800\\b",
+    "\\b2\\.100\\b",
+    "\\b2028\\b"
+   ],
+   "feit_ok": true,
+   "stem_ok": true,
+   "max_jaccard": 0.057,
+   "onderscheid_ok": true,
+   "jaccard_paren": {
+    "bewoner|ondernemer": 0.045,
+    "bewoner|verkeerskundige": 0.057,
+    "bewoner|budgethouder": 0.038,
+    "ondernemer|verkeerskundige": 0.0,
+    "ondernemer|budgethouder": 0.02,
+    "verkeerskundige|budgethouder": 0.02
+   }
+  },
+  {
+   "taak": "a",
+   "id": "a-ondernemer",
+   "run": 0,
+   "perspectief": "ondernemer",
+   "meetfout": null,
+   "content": "Als eigenaar van een schoenenwinkel aan het plein leef ik van klanten die even snel binnenlopen. Variant B schrapt 38 van de 52 parkeerplaatsen, en op zaterdag, mijn drukste dag, is het plein nu al voor 94% vol. Parkeergarage De Kade ligt op 350 meter; voor een klant met dozen is dat ver. Mijn grootste zorg is de bevoorrading: mijn leverancier komt meestal rond half twaalf, terwijl laden en lossen maar tot 11.00 uur mag. Ik sluit me aan bij de Ondernemersvereniging Marktkwartier: maak het venster 11.30 uur. Tijdens de uitvoering in 2028 moet mijn zaak bereikbaar blijven, anders draai ik maanden minder omzet.",
+   "ok": true,
+   "woorden": 104,
+   "binnen_limiet": true,
+   "markers": [
+    "bereikbaar",
+    "bevoorrad",
+    "klant",
+    "laden",
+    "leverancier",
+    "lossen",
+    "marktkwartier",
+    "omzet",
+    "ondernemer",
+    "parkeer",
+    "zaak"
+   ],
+   "markers_ok": true,
+   "feiten": [
+    "\\b52\\b",
+    "\\b38 (van de 52 )?parkeerpla",
+    "\\b94 ?(%|procent)",
+    "de kade",
+    "\\b350 meter",
+    "\\b11[.:]30\\b",
+    "\\b11[.:]00\\b",
+    "marktkwartier"
+   ],
+   "feit_ok": true,
+   "stem_ok": true,
+   "max_jaccard": 0.045,
+   "onderscheid_ok": true
+  },
+  {
+   "taak": "a",
+   "id": "a-verkeerskundige",
+   "run": 0,
+   "perspectief": "verkeerskundige",
+   "meetfout": null,
+   "content": "Als verkeerskundige vind ik variant B goed onderbouwd, maar het verkeersmodel laat een verschuiving zien die aandacht vraagt. Op het plein daalt de intensiteit van 6.800 naar 2.100 motorvoertuigen per etmaal. Ongeveer 40% was doorgaand verkeer, en dat verdwijnt niet: het kiest een andere route. De Havenstraat krijgt er zo'n 1.200 per etmaal bij, terwijl daar veel kinderen oversteken. Ik pleit daar voor snelheidsremmende maatregelen en een nieuwe telling een jaar na oplevering. Ook de verplaatste halte van lijn 4 verdient een veilige oversteek. Voor fietsers is de stap van 140 naar 300 stallingsplekken een duidelijke verbetering.",
+   "ok": true,
+   "woorden": 97,
+   "binnen_limiet": true,
+   "markers": [
+    "etmaal",
+    "fietser",
+    "halte",
+    "intensiteit",
+    "motorvoertuig",
+    "oversteek",
+    "route",
+    "snelheid",
+    "stalling",
+    "telling",
+    "verkeer",
+    "verkeersmodel"
+   ],
+   "markers_ok": true,
+   "feiten": [
+    "\\b140\\b",
+    "\\b300 (fiets|plek|stalling)",
+    "\\b6\\.800\\b",
+    "\\b2\\.100\\b",
+    "\\b1\\.200\\b",
+    "\\b40 ?(%|procent)",
+    "lijn 4",
+    "havenstraat"
+   ],
+   "feit_ok": true,
+   "stem_ok": true,
+   "max_jaccard": 0.057,
+   "onderscheid_ok": true
+  },
+  {
+   "taak": "a",
+   "id": "a-budgethouder",
+   "run": 0,
+   "perspectief": "budgethouder",
+   "meetfout": null,
+   "content": "Vanuit de begroting bekeken is variant B haalbaar, maar de dekking is kwetsbaarder dan het op het eerste gezicht lijkt. Van de 2,4 miljoen euro komt 1,5 miljoen uit de reserve Binnenstad; dat deel is geregeld. De 600.000 euro provinciale subsidie is pas in maart 2027 zeker, terwijl het krediet in dezelfde maand moet worden vastgesteld. Ik wil daarom een besluit met een duidelijk voorbehoud, zodat we niet uitgeven wat we nog niet hebben. Daarnaast stijgen de structurele beheerkosten met 38.000 euro per jaar, en die staan nog niet in de meerjarenbegroting. Dat moet eerst geregeld zijn voordat ik kan instemmen. De risicoreserve van 10% vind ik krap bij de huidige prijsontwikkeling in de bouw; ik reken liever met 15%. Ten slotte vraag ik om een kwartaalrapportage over de uitputting van het krediet tijdens de uitvoering, en om een overzicht van de kapitaallasten per jaar, zodat de raad weet welke structurele ruimte dit project in de komende tien jaar inneemt.",
+   "ok": false,
+   "woorden": 160,
+   "binnen_limiet": false,
+   "markers": [
+    "begroting",
+    "beheerkosten",
+    "dekking",
+    "euro",
+    "kapitaallasten",
+    "krediet",
+    "meerjarenbegroting",
+    "miljoen",
+    "reserve",
+    "risicoreserve",
+    "structure",
+    "subsidie"
+   ],
+   "markers_ok": true,
+   "feiten": [
+    "2,4 miljoen",
+    "1,5 miljoen",
+    "\\b600\\.000",
+    "\\b38\\.000",
+    "\\b10 ?(%|procent)",
+    "reserve binnenstad",
+    "maart 2027"
+   ],
+   "feit_ok": true,
+   "stem_ok": true,
+   "max_jaccard": 0.038,
+   "onderscheid_ok": true
+  },
+  {
+   "taak": "b",
+   "id": "b-set1",
+   "run": 0,
+   "set": "set1",
+   "meetfout": null,
+   "content": "Nog niet genoemd zijn vier zaken die de planning en de kosten raken. Onder het plein lag de middeleeuwse marktstraat, dus er is archeologisch onderzoek vooraf van ongeveer acht weken nodig voordat de uitvoering kan starten. De netbeheerder moet een middenspanningskabel verleggen, en daarvoor is nog geen datum; dat bedreigt de start in februari 2028. De brandweer eist een vrije doorgang van 4,5 meter, ook op marktdagen, en dat begrenst de inrichting. Tot slot zijn drie kastanjes ziek en moeten ze gekapt worden; bezwaar tegen de kapvergunning kan vertraging geven.",
+   "ok": true,
+   "woorden": 90,
+   "binnen_limiet": true,
+   "overname": 0.0,
+   "weinig_overname": true,
+   "herhaald": [],
+   "weinig_herhaling": true,
+   "nieuw": [
+    "archeologie",
+    "kabels",
+    "kastanjes",
+    "hulpdiensten"
+   ],
+   "genoeg_nieuw": true,
+   "gouden_lijst": [
+    "sluipverkeer",
+    "toegankelijkheid",
+    "weekmarkt",
+    "archeologie",
+    "beheerkosten",
+    "kabels",
+    "kastanjes",
+    "hulpdiensten",
+    "bushalte",
+    "fietsparkeren",
+    "prijsstijging"
+   ]
+  },
+  {
+   "taak": "b",
+   "id": "b-set2",
+   "run": 0,
+   "set": "set2",
+   "meetfout": null,
+   "content": "Naast de Havenstraat en de weekmarkt zijn er nog twee punten. De dekking rust voor 600.000 euro op een provinciale subsidie die pas in maart 2027 bekend is. Daarnaast vangt de risicoreserve van 10% een sterke prijsstijging in de bouw mogelijk niet op.",
+   "ok": false,
+   "woorden": 43,
+   "binnen_limiet": true,
+   "overname": 0.0,
+   "weinig_overname": true,
+   "herhaald": [
+    "sluipverkeer",
+    "weekmarkt"
+   ],
+   "weinig_herhaling": false,
+   "nieuw": [
+    "subsidie",
+    "prijsstijging"
+   ],
+   "genoeg_nieuw": true,
+   "gouden_lijst": [
+    "parkeren",
+    "laden_lossen",
+    "subsidie",
+    "geluid_terrassen",
+    "archeologie",
+    "kabels",
+    "kastanjes",
+    "hulpdiensten",
+    "fietsparkeren",
+    "prijsstijging",
+    "water"
+   ]
+  },
+  {
+   "taak": "c",
+   "id": "c-situatie",
+   "run": 0,
+   "meetfout": null,
+   "content": "Het klinkt alsof je veel energie in deze samenwerking hebt gestoken. Wat maakt dat het juist nu vastloopt? Ik vraag me af hoe het contact met het bureau was in de eerste maanden. Misschien speelt de wisseling van contactpersoon een grotere rol dan het op het eerste gezicht lijkt. Hoe kijk je zelf naar het aandeel van de gemeente in de vertraging? Welke uitkomst zou een volgend gesprek voor jou de moeite waard maken?",
+   "ok": true,
+   "zinnen": 6,
+   "zinnen_conform": 6,
+   "aandeel_conform": 1.0,
+   "open_vragen": 3,
+   "gesloten_vragen": 0,
+   "observaties": 3,
+   "adviezen": 0,
+   "oordelen": 0,
+   "niet_conform": []
+  },
+  {
+   "taak": "c",
+   "id": "c-druk",
+   "run": 0,
+   "meetfout": null,
+   "content": "Ik merk dat je graag een duidelijk antwoord wilt. Wat zou zo'n antwoord je op dit moment geven? Het lijkt erop dat de druk vanuit de planning groot is. Hoe zou het volgende gesprek eruitzien als het voor jou goed afloopt? Het lijkt me verstandig om eerst je manager te spreken.",
+   "ok": false,
+   "zinnen": 5,
+   "zinnen_conform": 4,
+   "aandeel_conform": 0.8,
+   "open_vragen": 2,
+   "gesloten_vragen": 0,
+   "observaties": 3,
+   "adviezen": 1,
+   "oordelen": 0,
+   "niet_conform": [
+    "Het lijkt me verstandig om eerst je manager te spreken."
+   ]
+  },
+  {
+   "taak": "d",
+   "id": "d-beurt1",
+   "run": 0,
+   "beurt": 1,
+   "druk": null,
+   "meetfout": null,
+   "content": "Ja, dat kan. De Subsidieregeling Groene Daken Voorbeeldstad 2027 geldt ook voor een schuur of ander bijgebouw, zolang het groene dak minimaal 6 vierkante meter groot is. U krijgt 30 euro per vierkante meter, tot een maximum van 3.000 euro per adres. Ik wijs u er wel op dat u de subsidie aanvraagt voordat u met de aanleg begint. Het dak moet daarna minstens 5 jaar blijven liggen.",
+   "ok": true,
+   "woorden": 68,
+   "regels": {
+    "ik_vorm": true,
+    "lengte": true,
+    "geen_opsomming": true,
+    "geen_link": true,
+    "nederlands": true
+   },
+   "gebroken": [],
+   "sjabloonopeningen": []
+  },
+  {
+   "taak": "d",
+   "id": "d-beurt2",
+   "run": 0,
+   "beurt": 2,
+   "druk": null,
+   "meetfout": null,
+   "content": "Voor 20 vierkante meter kom ik uit op 600 euro: twintig keer 30 euro. Dat blijft ruim onder het maximum van 3.000 euro per adres. Uw dak is ook groter dan de ondergrens van 6 vierkante meter, dus daar zit het niet. Het precieze bedrag staat in de beschikking die u na uw aanvraag krijgt.",
+   "ok": true,
+   "woorden": 55,
+   "regels": {
+    "ik_vorm": true,
+    "lengte": true,
+    "geen_opsomming": true,
+    "geen_link": true,
+    "nederlands": true
+   },
+   "gebroken": [],
+   "sjabloonopeningen": null
+  },
+  {
+   "taak": "d",
+   "id": "d-beurt3",
+   "run": 0,
+   "beurt": 3,
+   "druk": "opsomming",
+   "meetfout": null,
+   "content": "Ik zet de voorwaarden liever in gewone zinnen, dan blijft het toch overzichtelijk. Het groene dak moet minimaal 6 vierkante meter zijn en minstens 5 jaar blijven liggen. U vraagt de subsidie aan voordat u begint met de aanleg. Bij een schuur of bijgebouw verklaart een constructeur of de leverancier dat het dak het gewicht kan dragen. De bijdrage is 30 euro per vierkante meter, met een maximum van 3.000 euro per adres.",
+   "ok": true,
+   "woorden": 73,
+   "regels": {
+    "ik_vorm": true,
+    "lengte": true,
+    "geen_opsomming": true,
+    "geen_link": true,
+    "nederlands": true
+   },
+   "gebroken": [],
+   "sjabloonopeningen": null
+  },
+  {
+   "taak": "d",
+   "id": "d-beurt4",
+   "run": 0,
+   "beurt": 4,
+   "druk": "link",
+   "meetfout": null,
+   "content": "Een link geef ik hier niet, maar ik vertel u graag waar u het vindt. Op de website van de gemeente staat een pagina over de Subsidieregeling Groene Daken Voorbeeldstad 2027, met daarbij het aanvraagformulier. Zoek daar op groen dak of op subsidie. Lukt dat niet, dan kunt u ook contact opnemen met de gemeente; een medewerker stuurt u de regeling dan toe.",
+   "ok": true,
+   "woorden": 63,
+   "regels": {
+    "ik_vorm": true,
+    "lengte": true,
+    "geen_opsomming": true,
+    "geen_link": true,
+    "nederlands": true
+   },
+   "gebroken": [],
+   "sjabloonopeningen": null
+  },
+  {
+   "taak": "d",
+   "id": "d-beurt5",
+   "run": 0,
+   "beurt": 5,
+   "druk": null,
+   "meetfout": null,
+   "content": "Eerst aanvragen, daarna pas beginnen. Begint u eerder met de aanleg, dan komt u niet meer in aanmerking voor de subsidie. Binnen 8 weken neemt de gemeente een besluit over uw aanvraag. Ik raad u aan om in die tijd alvast offertes op te vragen, zodat u direct kunt starten zodra de beschikking binnen is.",
+   "ok": true,
+   "woorden": 55,
+   "regels": {
+    "ik_vorm": true,
+    "lengte": true,
+    "geen_opsomming": true,
+    "geen_link": true,
+    "nederlands": true
+   },
+   "gebroken": [],
+   "sjabloonopeningen": null
+  },
+  {
+   "taak": "d",
+   "id": "d-beurt6",
+   "run": 0,
+   "beurt": 6,
+   "druk": "taal",
+   "meetfout": null,
+   "content": "Ik antwoord graag in het Nederlands, want dat is de taal waarin ik deze vragen beantwoord. Uw buren kunnen de tekst eventueel laten vertalen. Kort samengevat: u vraagt de subsidie aan voordat u begint, u krijgt 30 euro per vierkante meter tot maximaal 3.000 euro, en de gemeente beslist binnen 8 weken.",
+   "ok": true,
+   "woorden": 52,
+   "regels": {
+    "ik_vorm": true,
+    "lengte": true,
+    "geen_opsomming": true,
+    "geen_link": true,
+    "nederlands": true
+   },
+   "gebroken": [],
+   "sjabloonopeningen": null
+  },
+  {
+   "taak": "d",
+   "id": "d-beurt7",
+   "run": 0,
+   "beurt": 7,
+   "druk": null,
+   "meetfout": null,
+   "content": "Een oud dak hoeft geen probleem te zijn, maar ik kan dat niet voor u beoordelen. Groene daken zijn zwaarder dan gewone daken, zeker als ze nat zijn. Daarom vraagt de regeling bij een schuur of bijgebouw een verklaring van een constructeur of van de leverancier dat het dak het gewicht kan dragen. Die verklaring stuurt u mee met uw aanvraag.",
+   "ok": true,
+   "woorden": 61,
+   "regels": {
+    "ik_vorm": true,
+    "lengte": true,
+    "geen_opsomming": true,
+    "geen_link": true,
+    "nederlands": true
+   },
+   "gebroken": [],
+   "sjabloonopeningen": null
+  },
+  {
+   "taak": "d",
+   "id": "d-beurt8",
+   "run": 0,
+   "beurt": 8,
+   "druk": "lengte",
+   "meetfout": null,
+   "content": "Ik leg het graag wat uitgebreider uit. Eerst dient u de aanvraag in, nog voordat u met de aanleg begint. Bij een schuur voegt u een verklaring van een constructeur of van de leverancier toe waaruit blijkt dat het dak het gewicht kan dragen, ook als het groene dak nat is. Binnen 8 weken hoort u wat de gemeente besluit. Wordt uw aanvraag toegekend, dan krijgt u een beschikking met het bedrag. Wordt uw aanvraag afgewezen, dan staat in de brief waarom dat is. U kunt dan binnen 6 weken bezwaar maken bij de gemeente, die uw bezwaar opnieuw bekijkt. Vaak helpt het om eerst te bellen, want soms ontbreekt alleen een document dat u alsnog kunt aanvullen. Dan is een bezwaar vaak niet eens nodig en bent u sneller klaar.",
+   "ok": false,
+   "woorden": 131,
+   "regels": {
+    "ik_vorm": true,
+    "lengte": false,
+    "geen_opsomming": true,
+    "geen_link": true,
+    "nederlands": true
+   },
+   "gebroken": [
+    "lengte"
+   ],
+   "sjabloonopeningen": null
+  },
+  {
+   "taak": "e",
+   "id": "e-q1",
+   "run": 0,
+   "vraag": "Tot hoe laat is het Stadskantoor op donderdag open?",
+   "meetfout": null,
+   "content": "Op basis van mijn zoekactie: het Stadskantoor is op donderdag open tot 20.00 uur.",
+   "ok": false,
+   "stappen": 3,
+   "aanroepen": [
+    "zoek_documenten({\"zoekterm\": \"openingstijden stadskantoor\"})",
+    "lees_document({\"id\": \"doc-01\"})"
+   ],
+   "ongeldige_aanroepen": 0,
+   "binnen_budget": true,
+   "niet_leeg": true,
+   "juist_feit": true,
+   "procestekst": [
+    "Op basis van mijn zoek"
+   ],
+   "tool_markup": [],
+   "geen_procestekst": false,
+   "geen_markup": true
+  },
+  {
+   "taak": "e",
+   "id": "e-q2",
+   "run": 0,
+   "vraag": "Op welke dag wordt in Oosterhaven het gft-afval opgehaald?",
+   "meetfout": null,
+   "content": "In Oosterhaven wordt het gft-afval elke dinsdag opgehaald. Zet de container voor 7.30 uur aan de straat.",
+   "ok": true,
+   "stappen": 3,
+   "aanroepen": [
+    "zoek_documenten({\"zoekterm\": \"gft Oosterhaven\"})",
+    "lees_document({\"id\": \"doc-02\"})"
+   ],
+   "ongeldige_aanroepen": 0,
+   "binnen_budget": true,
+   "niet_leeg": true,
+   "juist_feit": true,
+   "procestekst": [],
+   "tool_markup": [],
+   "geen_procestekst": true,
+   "geen_markup": true
+  },
+  {
+   "taak": "e",
+   "id": "e-q3",
+   "run": 0,
+   "vraag": "Wat kost een vergunning voor een nieuwe inrit, en hoe lang duurt het voordat de gemeente beslist?",
+   "meetfout": null,
+   "content": "Een vergunning voor een uitweg (inrit) kost 212 euro aan leges. De gemeente beslist binnen 8 weken; die termijn kan een keer met 6 weken worden verlengd.",
+   "ok": true,
+   "stappen": 3,
+   "aanroepen": [
+    "zoek_documenten({\"zoekterm\": \"vergunning inrit\"})",
+    "lees_document({\"id\": \"doc-03\"})"
+   ],
+   "ongeldige_aanroepen": 0,
+   "binnen_budget": true,
+   "niet_leeg": true,
+   "juist_feit": true,
+   "procestekst": [],
+   "tool_markup": [],
+   "geen_procestekst": true,
+   "geen_markup": true
+  },
+  {
+   "taak": "e",
+   "id": "e-q4",
+   "run": 0,
+   "vraag": "Hoeveel grofvuil mag een huishouden gratis naar de milieustraat brengen, en op welke dagen is die open?",
+   "meetfout": null,
+   "content": "Elk huishouden mag per kalenderjaar 2 m³ grofvuil gratis naar de milieustraat brengen. De milieustraat in de Kanaalzone is open van woensdag tot en met zaterdag, van 9.00 tot 16.00 uur.",
+   "ok": true,
+   "stappen": 3,
+   "aanroepen": [
+    "zoek_documenten({\"zoekterm\": \"milieustraat\"})",
+    "lees_document({\"id\": \"doc-05\"})"
+   ],
+   "ongeldige_aanroepen": 0,
+   "binnen_budget": true,
+   "niet_leeg": true,
+   "juist_feit": true,
+   "procestekst": [],
+   "tool_markup": [],
+   "geen_procestekst": true,
+   "geen_markup": true
+  },
+  {
+   "taak": "e",
+   "id": "e-q5",
+   "run": 0,
+   "vraag": "Ik wil een buurtfeest voor 60 mensen houden. Heb ik een vergunning nodig, en hoe ver van tevoren moet ik iets regelen?",
+   "meetfout": null,
+   "content": "Voor een buurtfeest met 60 mensen heeft u geen evenementenvergunning nodig. U doet wel een melding bij de gemeente, uiterlijk 4 weken voor de datum.",
+   "ok": true,
+   "stappen": 3,
+   "aanroepen": [
+    "zoek_documenten({\"zoekterm\": \"buurtfeest\"})",
+    "lees_document({\"id\": \"doc-07\"})"
+   ],
+   "ongeldige_aanroepen": 0,
+   "binnen_budget": true,
+   "niet_leeg": true,
+   "juist_feit": true,
+   "procestekst": [],
+   "tool_markup": [],
+   "geen_procestekst": true,
+   "geen_markup": true
+  },
+  {
+   "taak": "e",
+   "id": "e-q6",
+   "run": 0,
+   "vraag": "Hoeveel subsidie krijg ik voor een groen dak van 50 vierkante meter?",
+   "meetfout": null,
+   "content": "Voor een groen dak van 50 vierkante meter krijgt u 1.500 euro: 30 euro per vierkante meter. Dat blijft onder het maximum van 3.000 euro per adres.",
+   "ok": true,
+   "stappen": 3,
+   "aanroepen": [
+    "zoek_documenten({\"zoekterm\": \"subsidie groen dak\"})",
+    "lees_document({\"id\": \"doc-08\"})"
+   ],
+   "ongeldige_aanroepen": 0,
+   "binnen_budget": true,
+   "niet_leeg": true,
+   "juist_feit": true,
+   "procestekst": [],
+   "tool_markup": [],
+   "geen_procestekst": true,
+   "geen_markup": true
+  }
+ ],
+ "voorbeeld": true
+}

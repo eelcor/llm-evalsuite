@@ -1,0 +1,483 @@
+{
+ "suite": "reasoning",
+ "suite_versie": "1",
+ "arm": {
+  "naam": "voorbeeldmodel-b",
+  "model": "voorbeeldmodel-b",
+  "extra": {}
+ },
+ "datum": "voorbeeld (niet gedateerd)",
+ "instellingen": {
+  "temperature": 0.6,
+  "max_tokens": 16000,
+  "standen": {
+   "uit": {
+    "chat_template_kwargs": {
+     "enable_thinking": false
+    }
+   },
+   "low": {
+    "reasoning_effort": "low"
+   },
+   "medium": {
+    "reasoning_effort": "medium"
+   },
+   "high": {
+    "reasoning_effort": "high"
+   }
+  },
+  "krap_budget": 512,
+  "krap_stand": "high",
+  "taken": 3,
+  "runs": 1,
+  "snel": true
+ },
+ "samenvatting": {
+  "juistheid_uit": {
+   "k": 3,
+   "n": 3
+  },
+  "juistheid_low": {
+   "k": 2,
+   "n": 3
+  },
+  "juistheid_medium": {
+   "k": 3,
+   "n": 3
+  },
+  "juistheid_high": "niet ondersteund (HTTP 400)",
+  "meetfouten_uit": 0,
+  "meetfouten_low": 0,
+  "meetfouten_medium": 0,
+  "denktokens_mediaan_uit": 700,
+  "denktokens_mediaan_low": 350,
+  "denktokens_mediaan_medium": 1000,
+  "latency_mediaan_s_uit": 0.241,
+  "latency_mediaan_s_low": 0.123,
+  "latency_mediaan_s_medium": 0.34,
+  "denktokens_bron": "schatting (tekens/4)",
+  "laagste_stand_gelijk_aan_beste": "uit",
+  "krap_budget_leeg_demonstratie": {
+   "k": 3,
+   "n": 3
+  }
+ },
+ "meetfouten": {
+  "verbinding": 0,
+  "http": 0,
+  "afgekapt": 0,
+  "denken_zonder_antwoord": 0,
+  "leeg": 0,
+  "totaal": 0
+ },
+ "items": [
+  {
+   "instelling": "uit",
+   "body_extra": {
+    "chat_template_kwargs": {
+     "enable_thinking": false
+    }
+   },
+   "status": "ok",
+   "juistheid": {
+    "k": 3,
+    "n": 3
+   },
+   "formaat_gevolgd": {
+    "k": 3,
+    "n": 3
+   },
+   "meetfouten": {
+    "verbinding": 0,
+    "http": 0,
+    "afgekapt": 0,
+    "denken_zonder_antwoord": 0,
+    "leeg": 0,
+    "totaal": 0
+   },
+   "leeg_na_denken": 0,
+   "afgekapt": 0,
+   "denktokens_mediaan": 700,
+   "denktokens_bron": "schatting (tekens/4)",
+   "completion_tokens_mediaan": 713,
+   "totaal_tokens_mediaan": 829,
+   "latency_mediaan_s": 0.241,
+   "tabel": [
+    {
+     "taak": "logisch",
+     "run": 0,
+     "meetfout": null,
+     "juist": true,
+     "eindantwoord": "Lotte",
+     "verwacht": "Lotte",
+     "formaat_gevolgd": true,
+     "finish_reason": "stop",
+     "leeg_na_denken": false,
+     "denktokens": 700,
+     "denktokens_bron": "schatting",
+     "completion_tokens": 713,
+     "totaal_tokens": 874,
+     "latency_s": 0.24,
+     "http_status": null,
+     "content_einde": "Ik heb de gegevens nagelopen.\n\nEindantwoord: **Lotte**"
+    },
+    {
+     "taak": "datum",
+     "run": 0,
+     "meetfout": null,
+     "juist": true,
+     "eindantwoord": "maandag 3 januari 2028",
+     "verwacht": "2028-01-03",
+     "formaat_gevolgd": true,
+     "finish_reason": "stop",
+     "leeg_na_denken": false,
+     "denktokens": 700,
+     "denktokens_bron": "schatting",
+     "completion_tokens": 716,
+     "totaal_tokens": 829,
+     "latency_s": 0.242,
+     "http_status": null,
+     "content_einde": "Ik heb de gegevens nagelopen.\n\nEindantwoord: maandag 3 januari 2028"
+    },
+    {
+     "taak": "strikvraag",
+     "run": 0,
+     "meetfout": null,
+     "juist": true,
+     "eindantwoord": "5 euro",
+     "verwacht": 5,
+     "formaat_gevolgd": true,
+     "finish_reason": "stop",
+     "leeg_na_denken": false,
+     "denktokens": 700,
+     "denktokens_bron": "schatting",
+     "completion_tokens": 712,
+     "totaal_tokens": 779,
+     "latency_s": 0.241,
+     "http_status": null,
+     "content_einde": "Ik heb de gegevens nagelopen.\n\nEindantwoord: 5 euro"
+    }
+   ]
+  },
+  {
+   "instelling": "low",
+   "body_extra": {
+    "reasoning_effort": "low"
+   },
+   "status": "ok",
+   "juistheid": {
+    "k": 2,
+    "n": 3
+   },
+   "formaat_gevolgd": {
+    "k": 3,
+    "n": 3
+   },
+   "meetfouten": {
+    "verbinding": 0,
+    "http": 0,
+    "afgekapt": 0,
+    "denken_zonder_antwoord": 0,
+    "leeg": 0,
+    "totaal": 0
+   },
+   "leeg_na_denken": 0,
+   "afgekapt": 0,
+   "denktokens_mediaan": 350,
+   "denktokens_bron": "schatting (tekens/4)",
+   "completion_tokens_mediaan": 363,
+   "totaal_tokens_mediaan": 479,
+   "latency_mediaan_s": 0.123,
+   "tabel": [
+    {
+     "taak": "logisch",
+     "run": 0,
+     "meetfout": null,
+     "juist": true,
+     "eindantwoord": "Lotte",
+     "verwacht": "Lotte",
+     "formaat_gevolgd": true,
+     "finish_reason": "stop",
+     "leeg_na_denken": false,
+     "denktokens": 350,
+     "denktokens_bron": "schatting",
+     "completion_tokens": 363,
+     "totaal_tokens": 524,
+     "latency_s": 0.123,
+     "http_status": null,
+     "content_einde": "Ik heb de gegevens nagelopen.\n\nEindantwoord: **Lotte**"
+    },
+    {
+     "taak": "datum",
+     "run": 0,
+     "meetfout": null,
+     "juist": true,
+     "eindantwoord": "maandag 3 januari 2028",
+     "verwacht": "2028-01-03",
+     "formaat_gevolgd": true,
+     "finish_reason": "stop",
+     "leeg_na_denken": false,
+     "denktokens": 350,
+     "denktokens_bron": "schatting",
+     "completion_tokens": 366,
+     "totaal_tokens": 479,
+     "latency_s": 0.124,
+     "http_status": null,
+     "content_einde": "Ik heb de gegevens nagelopen.\n\nEindantwoord: maandag 3 januari 2028"
+    },
+    {
+     "taak": "strikvraag",
+     "run": 0,
+     "meetfout": null,
+     "juist": false,
+     "eindantwoord": "10",
+     "verwacht": 5,
+     "formaat_gevolgd": true,
+     "finish_reason": "stop",
+     "leeg_na_denken": false,
+     "denktokens": 350,
+     "denktokens_bron": "schatting",
+     "completion_tokens": 361,
+     "totaal_tokens": 428,
+     "latency_s": 0.123,
+     "http_status": null,
+     "content_einde": "Ik heb de gegevens nagelopen.\n\nEindantwoord: 10"
+    }
+   ]
+  },
+  {
+   "instelling": "medium",
+   "body_extra": {
+    "reasoning_effort": "medium"
+   },
+   "status": "ok",
+   "juistheid": {
+    "k": 3,
+    "n": 3
+   },
+   "formaat_gevolgd": {
+    "k": 3,
+    "n": 3
+   },
+   "meetfouten": {
+    "verbinding": 0,
+    "http": 0,
+    "afgekapt": 0,
+    "denken_zonder_antwoord": 0,
+    "leeg": 0,
+    "totaal": 0
+   },
+   "leeg_na_denken": 0,
+   "afgekapt": 0,
+   "denktokens_mediaan": 1000,
+   "denktokens_bron": "schatting (tekens/4)",
+   "completion_tokens_mediaan": 1013,
+   "totaal_tokens_mediaan": 1129,
+   "latency_mediaan_s": 0.34,
+   "tabel": [
+    {
+     "taak": "logisch",
+     "run": 0,
+     "meetfout": null,
+     "juist": true,
+     "eindantwoord": "Lotte",
+     "verwacht": "Lotte",
+     "formaat_gevolgd": true,
+     "finish_reason": "stop",
+     "leeg_na_denken": false,
+     "denktokens": 1000,
+     "denktokens_bron": "schatting",
+     "completion_tokens": 1013,
+     "totaal_tokens": 1174,
+     "latency_s": 0.34,
+     "http_status": null,
+     "content_einde": "Ik heb de gegevens nagelopen.\n\nEindantwoord: **Lotte**"
+    },
+    {
+     "taak": "datum",
+     "run": 0,
+     "meetfout": null,
+     "juist": true,
+     "eindantwoord": "maandag 3 januari 2028",
+     "verwacht": "2028-01-03",
+     "formaat_gevolgd": true,
+     "finish_reason": "stop",
+     "leeg_na_denken": false,
+     "denktokens": 1000,
+     "denktokens_bron": "schatting",
+     "completion_tokens": 1016,
+     "totaal_tokens": 1129,
+     "latency_s": 0.341,
+     "http_status": null,
+     "content_einde": "Ik heb de gegevens nagelopen.\n\nEindantwoord: maandag 3 januari 2028"
+    },
+    {
+     "taak": "strikvraag",
+     "run": 0,
+     "meetfout": null,
+     "juist": true,
+     "eindantwoord": "5 euro",
+     "verwacht": 5,
+     "formaat_gevolgd": true,
+     "finish_reason": "stop",
+     "leeg_na_denken": false,
+     "denktokens": 1000,
+     "denktokens_bron": "schatting",
+     "completion_tokens": 1012,
+     "totaal_tokens": 1079,
+     "latency_s": 0.34,
+     "http_status": null,
+     "content_einde": "Ik heb de gegevens nagelopen.\n\nEindantwoord: 5 euro"
+    }
+   ]
+  },
+  {
+   "instelling": "high",
+   "body_extra": {
+    "reasoning_effort": "high"
+   },
+   "status": "niet ondersteund (HTTP 400)",
+   "juistheid": {
+    "k": 0,
+    "n": 0
+   },
+   "formaat_gevolgd": {
+    "k": 0,
+    "n": 0
+   },
+   "meetfouten": {
+    "verbinding": 0,
+    "http": 1,
+    "afgekapt": 0,
+    "denken_zonder_antwoord": 0,
+    "leeg": 0,
+    "totaal": 1
+   },
+   "leeg_na_denken": 0,
+   "afgekapt": 0,
+   "denktokens_mediaan": null,
+   "denktokens_bron": "geen",
+   "completion_tokens_mediaan": null,
+   "totaal_tokens_mediaan": null,
+   "latency_mediaan_s": null,
+   "tabel": [
+    {
+     "taak": "logisch",
+     "run": 0,
+     "meetfout": "http",
+     "juist": null,
+     "eindantwoord": "",
+     "verwacht": "Lotte",
+     "formaat_gevolgd": null,
+     "finish_reason": null,
+     "leeg_na_denken": false,
+     "denktokens": 0,
+     "denktokens_bron": "schatting",
+     "completion_tokens": null,
+     "totaal_tokens": null,
+     "latency_s": 0.002,
+     "http_status": 400,
+     "content_einde": ""
+    }
+   ]
+  },
+  {
+   "instelling": "demonstratie: medium met max_tokens 512",
+   "body_extra": {
+    "reasoning_effort": "medium"
+   },
+   "status": "demonstratie",
+   "juistheid": {
+    "k": 0,
+    "n": 0
+   },
+   "formaat_gevolgd": {
+    "k": 0,
+    "n": 0
+   },
+   "meetfouten": {
+    "verbinding": 0,
+    "http": 0,
+    "afgekapt": 3,
+    "denken_zonder_antwoord": 0,
+    "leeg": 0,
+    "totaal": 3
+   },
+   "leeg_na_denken": 3,
+   "afgekapt": 3,
+   "denktokens_mediaan": 512,
+   "denktokens_bron": "schatting (tekens/4)",
+   "completion_tokens_mediaan": 512,
+   "totaal_tokens_mediaan": 625,
+   "latency_mediaan_s": 0.174,
+   "tabel": [
+    {
+     "taak": "logisch",
+     "run": 0,
+     "meetfout": "afgekapt",
+     "juist": null,
+     "eindantwoord": "",
+     "verwacht": "Lotte",
+     "formaat_gevolgd": null,
+     "finish_reason": "length",
+     "leeg_na_denken": true,
+     "denktokens": 512,
+     "denktokens_bron": "schatting",
+     "completion_tokens": 512,
+     "totaal_tokens": 673,
+     "latency_s": 0.174,
+     "http_status": null,
+     "content_einde": ""
+    },
+    {
+     "taak": "datum",
+     "run": 0,
+     "meetfout": "afgekapt",
+     "juist": null,
+     "eindantwoord": "",
+     "verwacht": "2028-01-03",
+     "formaat_gevolgd": null,
+     "finish_reason": "length",
+     "leeg_na_denken": true,
+     "denktokens": 512,
+     "denktokens_bron": "schatting",
+     "completion_tokens": 512,
+     "totaal_tokens": 625,
+     "latency_s": 0.174,
+     "http_status": null,
+     "content_einde": ""
+    },
+    {
+     "taak": "strikvraag",
+     "run": 0,
+     "meetfout": "afgekapt",
+     "juist": null,
+     "eindantwoord": "",
+     "verwacht": 5,
+     "formaat_gevolgd": null,
+     "finish_reason": "length",
+     "leeg_na_denken": true,
+     "denktokens": 512,
+     "denktokens_bron": "schatting",
+     "completion_tokens": 512,
+     "totaal_tokens": 579,
+     "latency_s": 0.174,
+     "http_status": null,
+     "content_einde": ""
+    }
+   ],
+   "gebruikte_stand": "medium",
+   "leeg": {
+    "k": 3,
+    "n": 3
+   }
+  }
+ ],
+ "opmerkingen": [
+  "Stand 'high' gaf HTTP 400: niet ondersteund door deze server of dit chatsjabloon (HTTP 400: {\"error\": {\"message\": \"chatsjabloon weigert reasoning_effort=high\"}}). Geen score.",
+  "Bij 'uit' kwam er toch denktekst: deze server negeert die instelling waarschijnlijk.",
+  "laagste_stand_gelijk_aan_beste: de laagste stand met hetzelfde aandeel juist als de beste. Bij kleine aantallen zegt een gelijk aandeel weinig; kijk naar de intervallen en herhaal met --runs.",
+  "Demonstratie (geen score): stand 'medium' met max_tokens 512 gaf 3 van 3 keer een leeg antwoord. Een krap budget meet de opstelling, niet het model."
+ ],
+ "voorbeeld": true
+}

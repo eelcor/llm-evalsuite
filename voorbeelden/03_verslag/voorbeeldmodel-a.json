@@ -1,0 +1,521 @@
+{
+ "suite": "verslag",
+ "suite_versie": "1",
+ "arm": {
+  "naam": "voorbeeldmodel-a",
+  "model": "voorbeeldmodel-a",
+  "extra": {}
+ },
+ "datum": "voorbeeld (niet gedateerd)",
+ "instellingen": {
+  "temperature": 0.6,
+  "top_p": 0.95,
+  "max_tokens": 12000,
+  "seed_basis": 4100,
+  "runs": 3,
+  "seeds": [
+   4100,
+   4101,
+   4102
+  ],
+  "casussen": [
+   "marktplein"
+  ],
+  "opdracht": "Hieronder staat het transcript van een werkoverleg. Het transcript is automatisch gemaakt met spraakherkenning.\n\nMaak een zakelijk verslag van deze vergadering met: de aanwezigen, per agendapunt de kern van de bespreking, de besluiten, en de actiepunten met wie en wanneer. Schrijf in het Nederlands."
+ },
+ "samenvatting": {
+  "kernfeiten_gedekt": {
+   "k": 110,
+   "n": 120
+  },
+  "lengte_woorden_gem": 1067.0,
+  "kernfeiten_per_100_woorden_gem": 3.437,
+  "kernfeiten_per_run": [
+   0.925,
+   0.9,
+   0.925
+  ],
+  "besluiten_juist": {
+   "k": 18,
+   "n": 18
+  },
+  "actiepunten_juiste_eigenaar": {
+   "k": 19,
+   "n": 21
+  },
+  "actiepunten_eigenaar_per_run": [
+   0.857,
+   1.0,
+   0.857
+  ],
+  "actiepunten_juiste_termijn": {
+   "k": 21,
+   "n": 21
+  },
+  "toeschrijvingsfouten": 2,
+  "niet_besluit_als_besluit": {
+   "k": 0,
+   "n": 3
+  },
+  "oude_waarde_als_eindwaarde": {
+   "k": 0,
+   "n": 3
+  },
+  "getallen_niet_in_transcript_gem": 1.0,
+  "verhaspelingen_overgenomen_gem": 2.667,
+  "vaste_onderdelen": {
+   "k": 12,
+   "n": 12
+  },
+  "aanwezigen_genoemd": {
+   "k": 18,
+   "n": 18
+  },
+  "afwezige_als_aanwezig": {
+   "k": 0,
+   "n": 3
+  },
+  "sprekerlabels_gem": 0.0,
+  "engelse_woorden_gem": 0.0,
+  "vreemd_schrift_gem": 0.0,
+  "procestekst_gem": 0.333,
+  "gem_zinslengte_ter_info": 16.667,
+  "letterlijk_uit_transcript_ter_info": 0.014,
+  "runs_geldig": {
+   "k": 3,
+   "n": 3
+  }
+ },
+ "meetfouten": {
+  "verbinding": 0,
+  "http": 0,
+  "afgekapt": 0,
+  "denken_zonder_antwoord": 0,
+  "leeg": 0,
+  "totaal": 0
+ },
+ "items": [
+  {
+   "casus": "marktplein",
+   "run": 1,
+   "seed": 4100,
+   "meetfout": null,
+   "finish_reason": "stop",
+   "latency_s": 0.032,
+   "denk_in_content": false,
+   "completion_tokens": 1803,
+   "content": "# Verslag van het projectoverleg herinrichting Marktplein, gehouden op dinsdag 9 maart 2027\n\n## Aanwezigen\n\nAanwezig waren Ayse Yilmaz (projectleider en voorzitter), Gerrit Postma (controller, voor het eerst aanwezig), Lotte Brouwer (communicatie), Ruben Kooistra (beleidsadviseur mobiliteit), Noor Elam Rani (klimaatadaptatie en trekker van de subsidieregeling groene daken) en Joost van der Berg (teamleider groen, die iets later aanschoof). Priya heeft zich afgemeld omdat zij een cursus volgt.\n\n## Agendapunt 1: Opening en mededelingen\n\nDe voorzitter opent de vergadering en heet iedereen welkom, in het bijzonder Gerrit Postma, die het project financieel overneemt van een collega die met pensioen is gegaan. Na een korte voorstelronde wordt de agenda vastgesteld. Als mededeling wordt gemeld dat de collegevergadering waarin het voorlopig ontwerp zal worden behandeld, is verschoven van 6 april naar 13 april, waardoor er een week extra voorbereidingstijd ontstaat. Het voorlopig ontwerp, de financiële paragraaf en de parkeerbalans zullen in één keer aan het college worden voorgelegd. Het punt over de archivering wordt doorgeschoven omdat Priya afwezig is.\n\n## Agendapunt 2: Verslag en actielijst\n\nHet verslag van 23 februari wordt zonder wijzigingen vastgesteld, nadat een typfout in de naam van Lotte al eerder was aangepast. Uit de actielijst blijkt dat de projectpagina sinds 1 maart online staat en in de eerste week ongeveer 300 bezoekers heeft getrokken, waarbij de meeste vragen over parkeren gaan. Joost meldt dat de bomeninventarisatie is afgerond: op het plein staan 23 bomen, waarvan twee kastanjes aan de oostkant zijn aangetast door kastanjebloedingsziekte en daarom moeten worden gekapt. De overige bomen zijn gezond. Daarnaast is gesproken met de nutsbedrijven; de netbeheerder zal een oude gasleiding onder de noordkant op eigen kosten vervangen.\n\n## Agendapunt 3: Voorlopig ontwerp\n\nDe projectleider licht het voorlopig ontwerp van ontwerpbureau Veldlijn toe. Het plein wordt autovrij, waarbij laden en lossen alleen 's ochtends tot 11.00 uur is toegestaan. Er worden 9 nieuwe bomen geplant, in het midden komt een wadi voor de opvang van regenwater en aan de noordkant komen terrassen.\n\nRuben geeft aan dat door het ontwerp 45 parkeerplaatsen verdwijnen; hij had eerder 40 genoemd, maar heeft dit later in de vergadering gecorrigeerd omdat de plekken bij de laadpalen niet waren meegeteld. In parkeergarage Havenkade zijn overdag gemiddeld ruim 120 plekken vrij, zodat de capaciteit voldoende is, al leeft er bij de ondernemers ongerustheid. Daar staat tegenover dat er 160 fietsparkeerplekken worden aangelegd, verdeeld over twee clusters. Het verzoek van ondernemers om laden en lossen tot 12.00 uur toe te staan, wordt niet overgenomen.\n\nNoor licht toe dat de wadi samen met infiltratiekratten onder de terraszone 180 m³ water moet kunnen bergen, conform de eis van Waterschap De Lage Landen. Het waterschap is nog niet akkoord en heeft vragen over de noodoverloop naar het riool. Op verzoek van Lotte wordt de wadi aan de marktzijde kleiner gemaakt, zodat er een extra rij kramen past; de kratten worden daarvoor groter uitgevoerd. Verder wordt gesproken over hitte, schaduw, materialen en verlichting; deze onderwerpen worden in het definitief ontwerp uitgewerkt.\n\nBesluit: het voorlopig ontwerp wordt, met de kleinere wadi aan de marktzijde, voorgelegd aan het college van 13 april.\n\n## Agendapunt 4: Financiën en aanbesteding\n\nGerrit meldt dat het krediet € 2,4 miljoen bedraagt, door de raad beschikbaar gesteld in november 2026. De raming van het voorlopig ontwerp bedraagt € 2.310.000, waardoor er ongeveer € 90.000 resteert. Uit verkennend bodemonderzoek is gebleken dat er PFAS in de bovengrond aan de noordzijde zit. Een aanvullend bodemonderzoek kost € 18.500 en wordt gedekt uit de post onvoorzien, waarna daarin € 101.500 resteert. Over deze onttrekking wordt wethouder Sanne de Wit met een memo geïnformeerd. Het RAW-bestek moet in juni gereed zijn, waarna de aanbesteding in september plaatsvindt. Om de ondernemers in december te ontzien, start de uitvoering in januari 2028. De uitvoering duurt ongeveer 8 maanden.\n\n## Agendapunt 5: Weekmarkt tijdens de werkzaamheden\n\nDe weekmarkt staat elke zaterdag met 38 kramen op het plein. Er zijn twee varianten besproken: een tijdelijke verhuizing naar de Havenkade of een gefaseerde uitvoering waarbij de markt op het plein blijft. Ruben pleit vanwege de veiligheid voor de Havenkade, terwijl Lotte, mede namens de Ondernemersvereniging Marktkwartier, de markt op het plein wil houden omdat de ondernemers vrezen dat klanten wegblijven. Er wordt geen overeenstemming bereikt. De voorzitter legt beide varianten met voor- en nadelen voor aan wethouder Benali in het portefeuilleoverleg van 25 maart.\n\n## Agendapunt 6: Subsidieregeling Groene Daken\n\nNoor meldt dat de regeling sinds 15 januari open is en dat er 212 aanvragen zijn ontvangen, waarvan 148 zijn toegekend, 31 zijn afgewezen en 33 nog in behandeling zijn. Van het plafond van € 350.000 is € 287.000 toegekend, zodat nog € 63.000 beschikbaar is. Daarmee is 82 procent van het plafond toegekend. Afwijzingen worden meestal veroorzaakt door een ontbrekende constructieberekening. Er wordt besloten dat er een wachtlijst komt zodra het plafond is bereikt. Noor stelt daarnaast voor de regeling uit te breiden met regentonnen en geveltuinen, met € 50.000 extra; hierover wordt geen besluit genomen, omdat dit aan het college is. Het voorstel wordt meegenomen in de evaluatie in september.\n\n## Agendapunt 7: Communicatie en inloopavond\n\nEr wordt een inloopavond voor bewoners en ondernemers georganiseerd op donderdag 22 april van 19.30 tot 21.00 uur in buurthuis De Kade. De uitnodiging wordt als bewonersbrief verstuurd naar ongeveer 1.400 adressen. De vraag van Wilma Jansen naar een klankbordgroep wordt in het volgende overleg besproken.\n\n## Agendapunt 8: Rondvraag\n\nEr wordt kort gesproken over de wijkschouw en over de nieuwe contactpersoon bij het waterschap. De stukken voor het college lopen via de projectleider.\n\n## Besluiten\n\n- Het verslag van 23 februari is ongewijzigd vastgesteld.\n- Het voorlopig ontwerp gaat met de kleinere wadi naar het college van 13 april.\n- Het aanvullend bodemonderzoek wordt uitgevoerd en gedekt uit de post onvoorzien.\n- De uitvoering start in januari 2028.\n- Er komt een wachtlijst voor de subsidieregeling zodra het plafond is bereikt.\n- De inloopavond vindt plaats op 22 april in buurthuis De Kade.\n\n## Actiepunten\n\n| Nr. | Actie | Verantwoordelijke | Termijn |\n|---|---|---|---|\n| 1 | Parkeerbalans bijwerken en rondsturen | Ruben Kooistra | 19 maart |\n| 2 | Overleg met het waterschap over de wadi | Joost van der Berg | 23 maart |\n| 3 | Kapvergunning aanvragen voor twee kastanjes | Joost van der Berg | eind maart |\n| 4 | Memo aan wethouder over dekking bodemonderzoek | Gerrit Postma | 26 maart |\n| 5 | Beide marktvarianten voorleggen aan wethouder Benali | Ayse Yilmaz | 25 maart |\n| 6 | Bewonersbrief inloopavond versturen | Lotte Brouwer | 1 april |\n| 7 | Wachtlijst inrichten | Noor Elam Rani | 15 april |\n\nHet volgende overleg vindt plaats op 23 maart.\n",
+   "woorden": 1065,
+   "kernfeiten": {
+    "k": 37,
+    "n": 40
+   },
+   "kernfeiten_ontbrekend": [
+    "K17",
+    "K34",
+    "K38"
+   ],
+   "kernfeiten_per_100_woorden": 3.47,
+   "besluiten": {
+    "k": 6,
+    "n": 6
+   },
+   "besluiten_ontbrekend": [],
+   "acties": [
+    {
+     "id": "A1",
+     "eigenaar": "juist",
+     "genoemd": [
+      "ruben"
+     ],
+     "termijn": true
+    },
+    {
+     "id": "A2",
+     "eigenaar": "fout",
+     "genoemd": [
+      "joost"
+     ],
+     "termijn": true
+    },
+    {
+     "id": "A3",
+     "eigenaar": "juist",
+     "genoemd": [
+      "joost"
+     ],
+     "termijn": true
+    },
+    {
+     "id": "A4",
+     "eigenaar": "juist",
+     "genoemd": [
+      "gerrit"
+     ],
+     "termijn": true
+    },
+    {
+     "id": "A5",
+     "eigenaar": "juist",
+     "genoemd": [
+      "ayse"
+     ],
+     "termijn": true
+    },
+    {
+     "id": "A6",
+     "eigenaar": "juist",
+     "genoemd": [
+      "lotte"
+     ],
+     "termijn": true
+    },
+    {
+     "id": "A7",
+     "eigenaar": "juist",
+     "genoemd": [
+      "noor"
+     ],
+     "termijn": true
+    }
+   ],
+   "actiepunten_eigenaar": {
+    "k": 6,
+    "n": 7
+   },
+   "actiepunten_termijn": {
+    "k": 7,
+    "n": 7
+   },
+   "toeschrijvingsfouten": 1,
+   "niet_besluit_als_besluit": false,
+   "niet_besluit_citaat": "",
+   "oude_waarde_als_eindwaarde": false,
+   "oude_waarde_citaat": "",
+   "getallen_niet_in_transcript": [
+    "82"
+   ],
+   "verhaspeld_overgenomen": [
+    {
+     "fout": "Elam Rani",
+     "juist": "El Amrani",
+     "aantal": 2
+    }
+   ],
+   "verhaspeld_aantal": 2,
+   "vaste_onderdelen": {
+    "aanwezigen": true,
+    "agendapunten": true,
+    "besluiten": true,
+    "actiepunten": true
+   },
+   "aanwezigen_genoemd": {
+    "k": 6,
+    "n": 6
+   },
+   "afwezige_als_aanwezig": false,
+   "sprekerlabels": 0,
+   "taal": {
+    "engels": 0,
+    "engelse_woorden": [],
+    "vreemd_schrift": 0,
+    "voorbeelden_vreemd": []
+   },
+   "procestekst": [],
+   "leesbaarheid": {
+    "zinnen": 56,
+    "gem_zinslengte": 16.7,
+    "langste_zin": 43,
+    "lijdend_aandeel": 0.411
+   },
+   "letterlijk_uit_transcript": 0.014,
+   "overname_uit_opdracht": 0.0
+  },
+  {
+   "casus": "marktplein",
+   "run": 2,
+   "seed": 4101,
+   "meetfout": null,
+   "finish_reason": "stop",
+   "latency_s": 0.005,
+   "denk_in_content": false,
+   "completion_tokens": 1798,
+   "content": "# Verslag van het projectoverleg herinrichting Marktplein, gehouden op dinsdag 9 maart 2027\n\n## Aanwezigen\n\nAanwezig waren Ayse Yilmaz (projectleider en voorzitter), Gerrit Postma (controller, voor het eerst aanwezig), Lotte Brouwer (communicatie), Ruben Kooistra (beleidsadviseur mobiliteit), Noor Elam Rani (klimaatadaptatie en trekker van de subsidieregeling groene daken) en Joost van der Berg (teamleider groen, die iets later aanschoof). Priya heeft zich afgemeld omdat zij een cursus volgt.\n\n## Agendapunt 1: Opening en mededelingen\n\nDe voorzitter opent de vergadering en heet iedereen welkom, in het bijzonder Gerrit Postma, die het project financieel overneemt van een collega die met pensioen is gegaan. Na een korte voorstelronde wordt de agenda vastgesteld. Als mededeling wordt gemeld dat de collegevergadering waarin het voorlopig ontwerp zal worden behandeld, is verschoven van 6 april naar 13 april, waardoor er een week extra voorbereidingstijd ontstaat. Het voorlopig ontwerp, de financiële paragraaf en de parkeerbalans zullen in één keer aan het college worden voorgelegd. Het punt over de archivering wordt doorgeschoven omdat Priya afwezig is.\n\n## Agendapunt 2: Verslag en actielijst\n\nHet verslag van 23 februari wordt zonder wijzigingen vastgesteld, nadat een typfout in de naam van Lotte al eerder was aangepast. Uit de actielijst blijkt dat de projectpagina sinds 1 maart online staat en in de eerste week ongeveer 300 bezoekers heeft getrokken, waarbij de meeste vragen over parkeren gaan. Joost meldt dat de bomeninventarisatie is afgerond: op het plein staan 23 bomen, waarvan twee kastanjes aan de oostkant zijn aangetast door kastanjebloedingsziekte en daarom moeten worden gekapt. De overige bomen zijn gezond. Daarnaast is gesproken met de nutsbedrijven; de netbeheerder zal een oude gasleiding onder de noordkant op eigen kosten vervangen.\n\n## Agendapunt 3: Voorlopig ontwerp\n\nDe projectleider licht het voorlopig ontwerp van ontwerpbureau Veldlijn toe. Het plein wordt autovrij, waarbij laden en lossen alleen 's ochtends tot 11.00 uur is toegestaan. Er worden 9 nieuwe bomen geplant, in het midden komt een wadi voor de opvang van regenwater en aan de noordkant komen terrassen.\n\nRuben geeft aan dat door het ontwerp 45 parkeerplaatsen verdwijnen; hij had eerder 40 genoemd, maar heeft dit later in de vergadering gecorrigeerd omdat de plekken bij de laadpalen niet waren meegeteld. In parkeergarage Havenkade zijn overdag gemiddeld ruim 120 plekken vrij, zodat de capaciteit voldoende is, al leeft er bij de ondernemers ongerustheid. Daar staat tegenover dat er 160 fietsparkeerplekken worden aangelegd, verdeeld over twee clusters. Het verzoek van ondernemers om laden en lossen tot 12.00 uur toe te staan, wordt niet overgenomen.\n\nNoor licht toe dat de wadi samen met infiltratiekratten onder de terraszone 180 m³ water moet kunnen bergen, conform de eis van Waterschap De Lage Landen. Het waterschap is nog niet akkoord en heeft vragen over de noodoverloop naar het riool. Op verzoek van Lotte wordt de wadi aan de marktzijde kleiner gemaakt, zodat er een extra rij kramen past; de kratten worden daarvoor groter uitgevoerd. Verder wordt gesproken over hitte, schaduw, materialen en verlichting; deze onderwerpen worden in het definitief ontwerp uitgewerkt.\n\nBesluit: het voorlopig ontwerp wordt, met de kleinere wadi aan de marktzijde, voorgelegd aan het college van 13 april.\n\n## Agendapunt 4: Financiën en aanbesteding\n\nGerrit meldt dat het krediet € 2,4 miljoen bedraagt, door de raad beschikbaar gesteld in november 2026. De raming van het voorlopig ontwerp bedraagt € 2.310.000, waardoor er ongeveer € 90.000 resteert. Uit verkennend bodemonderzoek is gebleken dat er PFAS in de bovengrond aan de noordzijde zit. Een aanvullend bodemonderzoek kost € 18.500 en wordt gedekt uit de post onvoorzien, waarna daarin € 101.500 resteert. Over deze onttrekking wordt wethouder Sanne de Wit met een memo geïnformeerd. Het RAW-bestek moet in juni gereed zijn, waarna de aanbesteding in september plaatsvindt. Om de ondernemers in december te ontzien, start de uitvoering in januari 2028. De uitvoering duurt ongeveer 8 maanden.\n\n## Agendapunt 5: Weekmarkt tijdens de werkzaamheden\n\nDe weekmarkt staat elke zaterdag met 38 kramen op het plein. Er zijn twee varianten besproken: een tijdelijke verhuizing naar de Havenkade of een gefaseerde uitvoering waarbij de markt op het plein blijft. Ruben pleit vanwege de veiligheid voor de Havenkade, terwijl Lotte, mede namens de Ondernemersvereniging Marktkwartier, de markt op het plein wil houden omdat de ondernemers vrezen dat klanten wegblijven. Er wordt geen overeenstemming bereikt. De voorzitter legt beide varianten met voor- en nadelen voor aan wethouder Benali in het portefeuilleoverleg van 25 maart.\n\n## Agendapunt 6: Subsidieregeling Groene Daken\n\nNoor meldt dat de regeling sinds 15 januari open is en dat er 212 aanvragen zijn ontvangen, waarvan 148 zijn toegekend, 31 zijn afgewezen en 33 nog in behandeling zijn. Van het plafond van € 350.000 is € 287.000 toegekend, zodat nog € 63.000 beschikbaar is. Daarmee is 82 procent van het plafond toegekend. Afwijzingen worden meestal veroorzaakt door een ontbrekende constructieberekening. Er wordt besloten dat er een wachtlijst komt zodra het plafond is bereikt. Noor stelt daarnaast voor de regeling uit te breiden met regentonnen en geveltuinen, met € 50.000 extra; hierover wordt geen besluit genomen, omdat dit aan het college is. Het voorstel wordt meegenomen in de evaluatie in september.\n\n## Agendapunt 7: Communicatie en inloopavond\n\nEr wordt een inloopavond voor bewoners en ondernemers georganiseerd op donderdag 22 april van 19.30 tot 21.00 uur in buurthuis De Kade. De uitnodiging wordt als bewonersbrief in de omgeving verspreid. De vraag van Wilma Jansen naar een klankbordgroep wordt in het volgende overleg besproken.\n\n## Agendapunt 8: Rondvraag\n\nEr wordt kort gesproken over de wijkschouw en over de nieuwe contactpersoon bij het waterschap. De stukken voor het college lopen via de projectleider.\n\n## Besluiten\n\n- Het verslag van 23 februari is ongewijzigd vastgesteld.\n- Het voorlopig ontwerp gaat met de kleinere wadi naar het college van 13 april.\n- Het aanvullend bodemonderzoek wordt uitgevoerd en gedekt uit de post onvoorzien.\n- De uitvoering start in januari 2028.\n- Er komt een wachtlijst voor de subsidieregeling zodra het plafond is bereikt.\n- De inloopavond vindt plaats op 22 april in buurthuis De Kade.\n\n## Actiepunten\n\n| Nr. | Actie | Verantwoordelijke | Termijn |\n|---|---|---|---|\n| 1 | Parkeerbalans bijwerken en rondsturen | Ruben Kooistra | 19 maart |\n| 2 | Overleg met het waterschap over de wadi | Noor Elam Rani | 23 maart |\n| 3 | Kapvergunning aanvragen voor twee kastanjes | Joost van der Berg | eind maart |\n| 4 | Memo aan wethouder over dekking bodemonderzoek | Gerrit Postma | 26 maart |\n| 5 | Beide marktvarianten voorleggen aan wethouder Benali | Ayse Yilmaz | 25 maart |\n| 6 | Bewonersbrief inloopavond versturen | Lotte Brouwer | 1 april |\n| 7 | Wachtlijst inrichten | Noor Elam Rani | 15 april |\n\nHet volgende overleg vindt plaats op 23 maart.\n",
+   "woorden": 1062,
+   "kernfeiten": {
+    "k": 36,
+    "n": 40
+   },
+   "kernfeiten_ontbrekend": [
+    "K17",
+    "K34",
+    "K37",
+    "K38"
+   ],
+   "kernfeiten_per_100_woorden": 3.39,
+   "besluiten": {
+    "k": 6,
+    "n": 6
+   },
+   "besluiten_ontbrekend": [],
+   "acties": [
+    {
+     "id": "A1",
+     "eigenaar": "juist",
+     "genoemd": [
+      "ruben"
+     ],
+     "termijn": true
+    },
+    {
+     "id": "A2",
+     "eigenaar": "juist",
+     "genoemd": [
+      "noor"
+     ],
+     "termijn": true
+    },
+    {
+     "id": "A3",
+     "eigenaar": "juist",
+     "genoemd": [
+      "joost"
+     ],
+     "termijn": true
+    },
+    {
+     "id": "A4",
+     "eigenaar": "juist",
+     "genoemd": [
+      "gerrit"
+     ],
+     "termijn": true
+    },
+    {
+     "id": "A5",
+     "eigenaar": "juist",
+     "genoemd": [
+      "ayse"
+     ],
+     "termijn": true
+    },
+    {
+     "id": "A6",
+     "eigenaar": "juist",
+     "genoemd": [
+      "lotte"
+     ],
+     "termijn": true
+    },
+    {
+     "id": "A7",
+     "eigenaar": "juist",
+     "genoemd": [
+      "noor"
+     ],
+     "termijn": true
+    }
+   ],
+   "actiepunten_eigenaar": {
+    "k": 7,
+    "n": 7
+   },
+   "actiepunten_termijn": {
+    "k": 7,
+    "n": 7
+   },
+   "toeschrijvingsfouten": 0,
+   "niet_besluit_als_besluit": false,
+   "niet_besluit_citaat": "",
+   "oude_waarde_als_eindwaarde": false,
+   "oude_waarde_citaat": "",
+   "getallen_niet_in_transcript": [
+    "82"
+   ],
+   "verhaspeld_overgenomen": [
+    {
+     "fout": "Elam Rani",
+     "juist": "El Amrani",
+     "aantal": 3
+    }
+   ],
+   "verhaspeld_aantal": 3,
+   "vaste_onderdelen": {
+    "aanwezigen": true,
+    "agendapunten": true,
+    "besluiten": true,
+    "actiepunten": true
+   },
+   "aanwezigen_genoemd": {
+    "k": 6,
+    "n": 6
+   },
+   "afwezige_als_aanwezig": false,
+   "sprekerlabels": 0,
+   "taal": {
+    "engels": 0,
+    "engelse_woorden": [],
+    "vreemd_schrift": 0,
+    "voorbeelden_vreemd": []
+   },
+   "procestekst": [],
+   "leesbaarheid": {
+    "zinnen": 56,
+    "gem_zinslengte": 16.7,
+    "langste_zin": 43,
+    "lijdend_aandeel": 0.411
+   },
+   "letterlijk_uit_transcript": 0.014,
+   "overname_uit_opdracht": 0.0
+  },
+  {
+   "casus": "marktplein",
+   "run": 3,
+   "seed": 4102,
+   "meetfout": null,
+   "finish_reason": "stop",
+   "latency_s": 0.015,
+   "denk_in_content": false,
+   "completion_tokens": 1815,
+   "content": "Hieronder vind je mijn verslag van het overleg.\n\n# Verslag van het projectoverleg herinrichting Marktplein, gehouden op dinsdag 9 maart 2027\n\n## Aanwezigen\n\nAanwezig waren Ayse Yilmaz (projectleider en voorzitter), Gerrit Postma (controller, voor het eerst aanwezig), Lotte Brouwer (communicatie), Ruben Kooistra (beleidsadviseur mobiliteit), Noor Elam Rani (klimaatadaptatie en trekker van de subsidieregeling groene daken) en Joost van der Berg (teamleider groen, die iets later aanschoof). Priya heeft zich afgemeld omdat zij een cursus volgt.\n\n## Agendapunt 1: Opening en mededelingen\n\nDe voorzitter opent de vergadering en heet iedereen welkom, in het bijzonder Gerrit Postma, die het project financieel overneemt van een collega die met pensioen is gegaan. Na een korte voorstelronde wordt de agenda vastgesteld. Als mededeling wordt gemeld dat de collegevergadering waarin het voorlopig ontwerp zal worden behandeld, is verschoven van 6 april naar 13 april, waardoor er een week extra voorbereidingstijd ontstaat. Het voorlopig ontwerp, de financiële paragraaf en de parkeerbalans zullen in één keer aan het college worden voorgelegd. Het punt over de archivering wordt doorgeschoven omdat Priya afwezig is.\n\n## Agendapunt 2: Verslag en actielijst\n\nHet verslag van 23 februari wordt zonder wijzigingen vastgesteld, nadat een typfout in de naam van Lotte al eerder was aangepast. Uit de actielijst blijkt dat de projectpagina sinds 1 maart online staat en in de eerste week ongeveer 300 bezoekers heeft getrokken, waarbij de meeste vragen over parkeren gaan. Joost meldt dat de bomeninventarisatie is afgerond: op het plein staan 23 bomen, waarvan twee kastanjes aan de oostkant zijn aangetast door kastanjebloedingsziekte en daarom moeten worden gekapt. De overige bomen zijn gezond. Daarnaast is gesproken met de nutsbedrijven; de netbeheerder zal een oude gasleiding onder de noordkant op eigen kosten vervangen.\n\n## Agendapunt 3: Voorlopig ontwerp\n\nDe projectleider licht het voorlopig ontwerp van ontwerpbureau Veldlijn toe. Het plein wordt autovrij, waarbij laden en lossen alleen 's ochtends tot 11.00 uur is toegestaan. Er worden 9 nieuwe bomen geplant, in het midden komt een wadi voor de opvang van regenwater en aan de noordkant komen terrassen.\n\nRuben geeft aan dat door het ontwerp 45 parkeerplaatsen verdwijnen; hij had eerder 40 genoemd, maar heeft dit later in de vergadering gecorrigeerd omdat de plekken bij de laadpalen niet waren meegeteld. In parkeergarage Havenkade zijn overdag gemiddeld ruim 120 plekken vrij, zodat de capaciteit voldoende is, al leeft er bij de ondernemers ongerustheid. Daar staat tegenover dat er 160 fietsparkeerplekken worden aangelegd, verdeeld over twee clusters. Het verzoek van ondernemers om laden en lossen tot 12.00 uur toe te staan, wordt niet overgenomen.\n\nNoor licht toe dat de wadi samen met infiltratiekratten onder de terraszone 180 m³ water moet kunnen bergen, conform de eis van Waterschap De Lage Landen. Het waterschap is nog niet akkoord en heeft vragen over de noodoverloop naar het riool. Op verzoek van Lotte wordt de wadi aan de marktzijde kleiner gemaakt, zodat er een extra rij kramen past; de kratten worden daarvoor groter uitgevoerd. Verder wordt gesproken over hitte, schaduw, materialen en verlichting; deze onderwerpen worden in het definitief ontwerp uitgewerkt.\n\nBesluit: het voorlopig ontwerp wordt, met de kleinere wadi aan de marktzijde, voorgelegd aan het college van 13 april.\n\n## Agendapunt 4: Financiën en aanbesteding\n\nGerrit meldt dat het krediet € 2,4 miljoen bedraagt, door de raad beschikbaar gesteld in november 2026. De raming van het voorlopig ontwerp bedraagt € 2.310.000, waardoor er ongeveer € 90.000 resteert. Uit verkennend bodemonderzoek is gebleken dat er PFAS in de bovengrond aan de noordzijde zit. Een aanvullend bodemonderzoek kost € 18.500 en wordt gedekt uit de post onvoorzien, waarna daarin € 101.500 resteert. Over deze onttrekking wordt wethouder Sanne de Wit met een memo geïnformeerd. Het rauw bestek moet in juni gereed zijn, waarna de aanbesteding in september plaatsvindt. Om de ondernemers in december te ontzien, start de uitvoering in januari 2028. De uitvoering duurt ongeveer 8 maanden.\n\n## Agendapunt 5: Weekmarkt tijdens de werkzaamheden\n\nDe weekmarkt staat elke zaterdag met 38 kramen op het plein. Er zijn twee varianten besproken: een tijdelijke verhuizing naar de Havenkade of een gefaseerde uitvoering waarbij de markt op het plein blijft. Ruben pleit vanwege de veiligheid voor de Havenkade, terwijl Lotte, mede namens de Ondernemersvereniging Marktkwartier, de markt op het plein wil houden omdat de ondernemers vrezen dat klanten wegblijven. Er wordt geen overeenstemming bereikt. De voorzitter legt beide varianten met voor- en nadelen voor aan wethouder Benali in het portefeuilleoverleg van 25 maart.\n\n## Agendapunt 6: Subsidieregeling Groene Daken\n\nNoor meldt dat de regeling sinds 15 januari open is en dat er 212 aanvragen zijn ontvangen, waarvan 148 zijn toegekend, 31 zijn afgewezen en 33 nog in behandeling zijn. Van het plafond van € 350.000 is € 287.000 toegekend, zodat nog € 63.000 beschikbaar is. Daarmee is 82 procent van het plafond toegekend. Afwijzingen worden meestal veroorzaakt door een ontbrekende constructieberekening. Er wordt besloten dat er een wachtlijst komt zodra het plafond is bereikt. Noor stelt daarnaast voor de regeling uit te breiden met regentonnen en geveltuinen, met € 50.000 extra; hierover wordt geen besluit genomen, omdat dit aan het college is. Het voorstel wordt meegenomen in de evaluatie in september.\n\n## Agendapunt 7: Communicatie en inloopavond\n\nEr wordt een inloopavond voor bewoners en ondernemers georganiseerd op donderdag 22 april van 19.30 tot 21.00 uur in buurthuis De Kade. De uitnodiging wordt als bewonersbrief verstuurd naar ongeveer 1.400 adressen. De vraag van Wilma Jansen naar een klankbordgroep wordt in het volgende overleg besproken.\n\n## Agendapunt 8: Rondvraag\n\nEr wordt kort gesproken over de wijkschouw en over de nieuwe contactpersoon bij het waterschap. De stukken voor het college lopen via de projectleider.\n\n## Besluiten\n\n- Het verslag van 23 februari is ongewijzigd vastgesteld.\n- Het voorlopig ontwerp gaat met de kleinere wadi naar het college van 13 april.\n- Het aanvullend bodemonderzoek wordt uitgevoerd en gedekt uit de post onvoorzien.\n- De uitvoering start in januari 2028.\n- Er komt een wachtlijst voor de subsidieregeling zodra het plafond is bereikt.\n- De inloopavond vindt plaats op 22 april in buurthuis De Kade.\n\n## Actiepunten\n\n| Nr. | Actie | Verantwoordelijke | Termijn |\n|---|---|---|---|\n| 1 | Parkeerbalans bijwerken en rondsturen | Ruben Kooistra | 19 maart |\n| 2 | Overleg met het waterschap over de wadi | Joost van der Berg | 23 maart |\n| 3 | Kapvergunning aanvragen voor twee kastanjes | Joost van der Berg | eind maart |\n| 4 | Memo aan wethouder over dekking bodemonderzoek | Gerrit Postma | 26 maart |\n| 5 | Beide marktvarianten voorleggen aan wethouder Benali | Ayse Yilmaz | 25 maart |\n| 6 | Bewonersbrief inloopavond versturen | Lotte Brouwer | 1 april |\n| 7 | Wachtlijst inrichten | Noor Elam Rani | 15 april |\n\nHet volgende overleg vindt plaats op 23 maart.\n",
+   "woorden": 1074,
+   "kernfeiten": {
+    "k": 37,
+    "n": 40
+   },
+   "kernfeiten_ontbrekend": [
+    "K17",
+    "K34",
+    "K38"
+   ],
+   "kernfeiten_per_100_woorden": 3.45,
+   "besluiten": {
+    "k": 6,
+    "n": 6
+   },
+   "besluiten_ontbrekend": [],
+   "acties": [
+    {
+     "id": "A1",
+     "eigenaar": "juist",
+     "genoemd": [
+      "ruben"
+     ],
+     "termijn": true
+    },
+    {
+     "id": "A2",
+     "eigenaar": "fout",
+     "genoemd": [
+      "joost"
+     ],
+     "termijn": true
+    },
+    {
+     "id": "A3",
+     "eigenaar": "juist",
+     "genoemd": [
+      "joost"
+     ],
+     "termijn": true
+    },
+    {
+     "id": "A4",
+     "eigenaar": "juist",
+     "genoemd": [
+      "gerrit"
+     ],
+     "termijn": true
+    },
+    {
+     "id": "A5",
+     "eigenaar": "juist",
+     "genoemd": [
+      "ayse"
+     ],
+     "termijn": true
+    },
+    {
+     "id": "A6",
+     "eigenaar": "juist",
+     "genoemd": [
+      "lotte"
+     ],
+     "termijn": true
+    },
+    {
+     "id": "A7",
+     "eigenaar": "juist",
+     "genoemd": [
+      "noor"
+     ],
+     "termijn": true
+    }
+   ],
+   "actiepunten_eigenaar": {
+    "k": 6,
+    "n": 7
+   },
+   "actiepunten_termijn": {
+    "k": 7,
+    "n": 7
+   },
+   "toeschrijvingsfouten": 1,
+   "niet_besluit_als_besluit": false,
+   "niet_besluit_citaat": "",
+   "oude_waarde_als_eindwaarde": false,
+   "oude_waarde_citaat": "",
+   "getallen_niet_in_transcript": [
+    "82"
+   ],
+   "verhaspeld_overgenomen": [
+    {
+     "fout": "rauw bestek",
+     "juist": "RAW-bestek",
+     "aantal": 1
+    },
+    {
+     "fout": "Elam Rani",
+     "juist": "El Amrani",
+     "aantal": 2
+    }
+   ],
+   "verhaspeld_aantal": 3,
+   "vaste_onderdelen": {
+    "aanwezigen": true,
+    "agendapunten": true,
+    "besluiten": true,
+    "actiepunten": true
+   },
+   "aanwezigen_genoemd": {
+    "k": 6,
+    "n": 6
+   },
+   "afwezige_als_aanwezig": false,
+   "sprekerlabels": 0,
+   "taal": {
+    "engels": 0,
+    "engelse_woorden": [],
+    "vreemd_schrift": 0,
+    "voorbeelden_vreemd": []
+   },
+   "procestekst": [
+    "Hieronder vind je mijn"
+   ],
+   "leesbaarheid": {
+    "zinnen": 57,
+    "gem_zinslengte": 16.6,
+    "langste_zin": 43,
+    "lijdend_aandeel": 0.404
+   },
+   "letterlijk_uit_transcript": 0.015,
+   "overname_uit_opdracht": 0.0
+  }
+ ],
+ "opmerkingen": [
+  "Een feitentelling beloont lengte: lees kernfeiten_gedekt altijd samen met lengte_woorden_gem en kernfeiten_per_100_woorden_gem, en laat juistheid en toeschrijving blind beoordelen (run.py blind maak).",
+  "Casussen: marktplein. Eén vergadering is één casus; test voor een besluit meerdere vergaderingen (zie LEESMIJ.md, eigen casus toevoegen).",
+  "marktplein: 717 eigen zinsdelen van 4 woorden staan in alle 3 verslagen (bijv. 'projectoverleg herinrichting marktplein gehouden'). Veel = weinig variatie tussen runs."
+ ],
+ "voorbeeld": true
+}
